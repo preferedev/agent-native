@@ -1,5 +1,3 @@
-![](../assets/lessons/request.png)
-
 # Where did the save go?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](follow-data.md)

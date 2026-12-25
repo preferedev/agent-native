@@ -20,7 +20,7 @@ The original source code, code examples in the documentation, test cases, lab da
 
 ## Brand identity
 
-The Agent Native name, monogram, wordmarks, and trademarks are reserved. Neither license grants trademark rights. The [cover](assets/cover.png), [lesson headers](assets/lessons/), and other brand artwork are excluded from the grants above. All rights in that branding are reserved except as permitted by law. Replace those assets when distributing your own edition. You may identify Agent Native as the source of the licensed material.
+The Agent Native name, monogram, wordmarks, and trademarks are reserved. Neither license grants trademark rights. The [cover](assets/cover.png), [README illustrations and their source files](assets/readme/), and other brand artwork are excluded from the grants above. All rights in that branding are reserved except as permitted by law. Replace those assets when distributing your own edition. You may identify Agent Native as the source of the licensed material.
 
 ## Third-party material
 

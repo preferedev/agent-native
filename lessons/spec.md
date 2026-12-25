@@ -1,5 +1,3 @@
-![](../assets/lessons/spec.png)
-
 # A specification that survives the first exception
 
 [Course map](../CURRICULUM.md) · [Previous lesson](problem.md)

@@ -1,5 +1,3 @@
-![](../assets/lessons/decode-a-launch.png)
-
 # Who actually gets the recording?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](learning.md)

@@ -10,6 +10,12 @@ Start with what the learner needs to understand or be able to do when directing 
 
 A lesson can combine these approaches. The map names the main one. Keep an example in the explanation when it makes an idea click. Add an exercise only when doing it would reveal something the example cannot. Mark extra experiments as optional.
 
+## Write for an international audience
+
+Use US English and express prices in US dollars. Use fictional people and records. Keep personal details out of examples, screenshots, and commit metadata. Mention a location only when it affects the task, such as a neighborhood filter or a time zone calculation.
+
+Keep the same facts across the brief, sample data, worked answers, and tests. If a workshop changes price, check what the browser displays, what the filter includes, and what the lesson asks the reader to verify.
+
 ## Review the lesson
 
 Ask what a beginner could still misunderstand. If they think every asynchronous request runs in parallel, explain the dependency that forces one request to wait. If they understand the dependency but cannot tell whether their app is waiting, a timing trace could help. Only ask them to build a service if building it is itself the skill.
@@ -36,13 +42,15 @@ node labs/calendar/preview.mjs
 
 The starter’s January test should pass while the July preview displays 19:00. That discrepancy is the exercise. Try the [board checks](labs/board/README.md) in a disposable copy. The starter only filters by area. Keep learner solutions outside the supplied starter files.
 
-## Edition artwork
-
-The repository includes the finished artwork. No design tools are needed for reading or working on the labs. The covers use the supplied Agent Native brand kit. The lesson headers and teaching figures are rendered for this course.
-
-To regenerate the PNG files, supply the original local kit directory containing the fonts, logos, artwork, and color tokens. Use Node.js 22 or newer with `playwright-core` available and set `CHROME` to a Chromium executable if needed. Run `node tools/edition.cjs /path/to/kit`. Update the topic list when adding lessons. The course map sets their numbers. Keep the visual explanation available in the surrounding text or image description.
-
 The accounts lab intentionally ships a candidate that fails four checks. Run `node --test labs/studio/acceptance.mjs` to inspect them. Keep the original candidate intact.
+
+## Illustrations
+
+Start each lesson with its title. Add a figure when it helps a reader follow a process or compare outcomes. Include the same information in the text or image description.
+
+The [README illustrations](assets/readme/art/) are original SVGs. The [renderer](tools/edition.cjs) uses the kit’s fonts and color tokens to create the covers, previews, and teaching figures. The finished PNGs are included. Reading the course and running the labs require no design tools.
+
+To regenerate them, run `node tools/edition.cjs /path/to/kit` with Node.js 22 or newer and `playwright-core` available. The kit directory must contain `fonts/` and `tokens.json`. Set `CHROME` to your Chromium executable if needed.
 
 ## Licensing contributions
 

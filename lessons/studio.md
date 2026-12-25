@@ -1,5 +1,3 @@
-![](../assets/lessons/studio.png)
-
 # Would you authorize Friday’s reminders?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](ownership.md)

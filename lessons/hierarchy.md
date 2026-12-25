@@ -1,5 +1,3 @@
-![](../assets/lessons/hierarchy.png)
-
 # Which price will they remember?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](checkpoint.md)

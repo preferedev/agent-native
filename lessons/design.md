@@ -1,5 +1,3 @@
-![](../assets/lessons/design.png)
-
 # A visitor has one hand free
 
 [Course map](../CURRICULUM.md) · [Previous lesson](hierarchy.md)

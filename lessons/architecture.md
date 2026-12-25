@@ -1,5 +1,3 @@
-![](../assets/lessons/architecture.png)
-
 # When does a file stop being enough?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](request.md)

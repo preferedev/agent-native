@@ -1,5 +1,3 @@
-![](../assets/lessons/delegate.png)
-
 # One agent or three?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](tools.md)

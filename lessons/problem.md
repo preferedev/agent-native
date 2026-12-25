@@ -1,5 +1,3 @@
-![](../assets/lessons/problem.png)
-
 # Would you build the map?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](hour-late.md)

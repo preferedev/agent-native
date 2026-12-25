@@ -1,5 +1,3 @@
-![](../assets/lessons/ownership.png)
-
 # A good release breaks on Friday
 
 [Course map](../CURRICULUM.md) · [Previous lesson](signals.md)

@@ -1,5 +1,3 @@
-![](../assets/lessons/context.png)
-
 # The second session forgot why
 
 [Course map](../CURRICULUM.md) · [Previous lesson](brief.md)

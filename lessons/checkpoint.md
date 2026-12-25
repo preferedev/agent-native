@@ -1,5 +1,3 @@
-![](../assets/lessons/checkpoint.png)
-
 # Can you get back to the working version?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](architecture.md)

@@ -1,5 +1,3 @@
-![](../assets/lessons/hour-late.png)
-
 # The tests passed. You missed the show.
 
 [Course map](../CURRICULUM.md) · No setup required

@@ -1,5 +1,3 @@
-![](../assets/lessons/tools.png)
-
 # How much access does this task need?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](context.md)

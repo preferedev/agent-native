@@ -1,5 +1,3 @@
-![](../assets/lessons/review.png)
-
 # Which change would you merge?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](design.md)

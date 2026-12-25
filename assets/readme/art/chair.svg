@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" fill="#f5efdf" stroke="#191916" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(30)">
+      <rect width="4" height="4" stroke="none"/>
+      <circle cx="2" cy="2" r="1.4" fill="#191916" stroke="none"/>
+    </pattern>
+  </defs>
+  <path fill="#191916" d="m49 195 110 29 87-30-107-12Z"/>
+  <path d="M97 132 53 195m103-79 78 75m-30-60-44 87m-24-72 67 59" fill="none" stroke-width="10"/>
+  <path d="M82 131 132 44q8-14 24-11l66 10q16 3 12 20l-26 67" fill="none" stroke-width="12"/>
+  <path d="M82 131 132 44q8-14 24-11l66 10q16 3 12 20l-26 67" fill="none" stroke-width="4"/>
+  <path d="M124 66 141 26q3-7 15-9l71 11q15 4 15 13l-12 45q-2 7-14 7l-86-16q-9-2-6-11" fill="url(#dots)"/>
+  <path d="M119 63 138 23q3-7 13-6l74 11q10 2 7 10l-16 45q-2 7-11 5l-80-15q-10-2-6-10"/>
+  <path d="M139 56q30 9 64 11" fill="none" stroke-width="2.5"/>
+  <path d="m53 128 2 11q0 5 12 8l83 20q9 2 18-2l51-26q6-2 6-8v-9Z" fill="url(#dots)"/>
+  <path d="m57 125 60-23q9-3 20-1l80 14q16 4 4 11l-55 27q-8 4-17 2l-88-20q-15-4-4-10Z"/>
+  <circle cx="180" cy="152" r="4" stroke-width="2"/>
+</svg>

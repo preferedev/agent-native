@@ -1,5 +1,3 @@
-![](../assets/lessons/waiting.png)
-
 # Eight seconds for three answers
 
 [Course map](../CURRICULUM.md) · [Previous lesson](verification.md)

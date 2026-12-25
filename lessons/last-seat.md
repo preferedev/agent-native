@@ -1,5 +1,3 @@
-![](../assets/lessons/last-seat.png)
-
 # Who gets the last seat?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](waiting.md)

@@ -33,7 +33,7 @@ home = docs[root / "README.md"]
 check(f">{len(route)} lessons</a>" in home, "Update the lesson count on the cover.")
 for i, slug in enumerate(route):
     text = docs.get(root / "lessons" / (slug + ".md"), "")
-    check(text.startswith(f"![](../assets/lessons/{slug}.png)\n"), f"{slug}: check the lesson header")
+    check(text.startswith("# "), f"{slug}: start with the lesson title")
     previous = re.findall(r"\[Previous lesson\]\((.+?)\.md\)", text)
     following = re.findall(r"\[Next lesson · .+?\]\((.+?)\.md\)", text)
     check(previous == route[max(0, i-1):i], f"{slug}: check the previous lesson")

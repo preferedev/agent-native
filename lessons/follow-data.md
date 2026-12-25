@@ -1,5 +1,3 @@
-![](../assets/lessons/follow-data.png)
-
 # Is an unknown price free?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](delegate.md)

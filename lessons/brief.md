@@ -1,5 +1,3 @@
-![](../assets/lessons/brief.png)
-
 # The cheapest message can start an expensive run
 
 [Course map](../CURRICULUM.md) · [Previous lesson](evaluation.md)

@@ -13,9 +13,9 @@
   <a href="PROGRESS.md">Notebook</a>
 </p>
 
-**Agent Native** is a free, open-source course in building software with coding agents. Learn how to choose what to build, direct the work, and judge whether a product is ready for real users.
+**Agent Native** is a free, open-source course on directing coding agents. Learn to turn a user’s problem into a clear brief, give an agent the access it needs, and judge the result before you ship.
 
-No programming background required. Read at your own pace, right here on GitHub.
+No programming experience required. Learn at your own pace, right here on GitHub.
 
 ## Your agent says it’s ready. Would you ship it?
 
@@ -33,12 +33,12 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 </details>
 
 <p align="center">
-  <a href="lessons/hour-late.md"><img width="32%" alt="Debugging · The tests passed" src="assets/readme/debug.png"></a>
-  <a href="lessons/decode-a-launch.md"><img width="32%" alt="Privacy · Who gets the audio?" src="assets/readme/privacy.png"></a>
-  <a href="lessons/last-seat.md"><img width="32%" alt="Concurrency · One seat, two tickets" src="assets/readme/seats.png"></a>
+  <a href="lessons/hour-late.md"><img width="32%" alt="An hour late" src="assets/readme/debug.png"></a>
+  <a href="lessons/decode-a-launch.md"><img width="32%" alt="Who gets the audio?" src="assets/readme/privacy.png"></a>
+  <a href="lessons/last-seat.md"><img width="32%" alt="One seat, two tickets" src="assets/readme/seats.png"></a>
 </p>
 
-## Inside the field guide
+## Course map
 
 Seven parts, 27 lessons, three labs. Follow the sequence or go straight to a decision you’re facing.
 
@@ -50,7 +50,7 @@ Seven parts, 27 lessons, three labs. Follow the sequence or go straight to a dec
 | [04 · Software fundamentals](lessons/follow-data.md) | Trace a request, choose storage, and recover a working version. |
 | [05 · Design and review](lessons/hierarchy.md) | Critique an interface, inspect a change, and challenge a passing test. |
 | [06 · Reliability and access](lessons/waiting.md) | Reason about slow requests, double bookings, and private data. |
-| [07 · Release and ownership](lessons/release.md) | Ship a product, detect a failure, and make a release decision. |
+| [07 · Release and ownership](lessons/release.md) | Plan a rollout, spot a failure, and recover a working version. |
 
 [Full curriculum](CURRICULUM.md) · [Field guide](references/field-guide.md) · [Model comparison](field-notes/2026-12-25.md)
 
@@ -58,11 +58,11 @@ Seven parts, 27 lessons, three labs. Follow the sequence or go straight to a dec
 
 ### [Build an events board](labs/board/README.md)
 
-A drawing class offers free admission and charges $30 for materials. Design a filter someone can trust before spending an hour on a bus. You’ll work with an agent on a small browser app, test it with a visitor, and deliver a working version.
+A drawing class advertises free admission but requires $30 in materials. Should it appear in a search for free events? Define the rule, direct an agent to implement it, and watch someone use the filter.
 
 ### [Review a billing system](lessons/studio.md)
 
-A studio’s new report flags $3,100 in overdue invoices. Some customers have paid, others have open disputes, and the bank feed can go stale. Decide which customers belong on the list and whether the system should be allowed to contact anyone.
+A studio’s billing tool flags $3,100 in overdue invoices. A payment is pending, a customer disputes a charge, and the bank feed can go stale. Audit the report and decide which actions, if any, the agent should be allowed to take.
 
 The events board runs in a browser. The [calendar](labs/calendar/README.md) and [billing](labs/studio/README.md) labs use Node.js 22 or newer. Both include worked examples you can read without installing anything.
 
@@ -86,8 +86,6 @@ Open the [tutor guide](skills/agent-native/SKILL.md) with your coding agent or p
 The [research library](references/README.md) pairs the lessons with engineering incident reports, books, open courses, and timestamped talks by Lauren Tan, Lydia Hallie, and Y Combinator’s Gustaf Alströmer.
 
 Found a case our explanation misses? [Open an issue](https://github.com/preferedev/agent-native/issues/new) with the lesson, the example, and what you expected. Read the [contributor guide](CONTRIBUTING.md) to propose a change.
-
-[![Agent Native · Return to the course map](assets/readme/colophon.png)](CURRICULUM.md)
 
 <p align="center">
   <a href="LICENSES/CC-BY-4.0.txt">CC BY 4.0</a> &nbsp; · &nbsp;

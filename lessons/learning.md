@@ -1,5 +1,3 @@
-![](../assets/lessons/learning.png)
-
 # What a model learns from examples
 
 [Course map](../CURRICULUM.md) · [Previous lesson](model-agent.md)

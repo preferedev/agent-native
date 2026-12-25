@@ -1,5 +1,3 @@
-![](../assets/lessons/permissions.png)
-
 # The draft is hidden. Who can read it?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](delivery.md)

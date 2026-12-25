@@ -1,5 +1,3 @@
-![](../assets/lessons/model-agent.png)
-
 # Did it open the file?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](spec.md)

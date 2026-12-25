@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" stroke="#191916" stroke-width="4" fill="#f5efdf" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(30)">
+      <rect width="4" height="4" stroke="none"/>
+      <circle cx="2" cy="2" r="1.4" fill="#191916" stroke="none"/>
+    </pattern>
+    <path id="hours" d="M0-57v8" stroke-width="5"/>
+    <g id="bell">
+      <path d="M88 74V24" stroke-width="6"/>
+      <rect x="81" y="14" width="14" height="12" rx="3"/>
+      <path d="M51 53C51 8 126 8 126 53Z" fill="url(#dots)"/>
+      <path d="M51 53Q56 18 93 22Q111 27 111 53Z"/>
+      <path d="M54 55h68" stroke-width="7"/>
+    </g>
+  </defs>
+  <ellipse cx="150" cy="212" rx="96" ry="10" fill="#191916"/>
+  <g transform="rotate(-4 140 130)">
+    <path d="m92 167-14 42 12 3 23-32m49 1 16 38 13-2-6-46" fill="#191916"/>
+    <path d="M137 57V25m-10 0h20" stroke-width="8"/>
+    <use href="#bell" transform="rotate(-32 88 53)"/>
+    <use href="#bell" transform="translate(275) scale(-1 1) rotate(-32 88 53)"/>
+    <circle cx="150" cy="123" r="82" fill="url(#dots)"/>
+    <circle cx="133" cy="123" r="82"/>
+    <circle cx="133" cy="123" r="68" stroke-width="6"/>
+    <g transform="translate(133 123)">
+      <use href="#hours"/><use href="#hours" transform="rotate(30)"/><use href="#hours" transform="rotate(60)"/>
+      <use href="#hours" transform="rotate(90)"/><use href="#hours" transform="rotate(120)"/><use href="#hours" transform="rotate(150)"/>
+      <use href="#hours" transform="rotate(180)"/><use href="#hours" transform="rotate(210)"/><use href="#hours" transform="rotate(240)"/>
+      <use href="#hours" transform="rotate(270)"/><use href="#hours" transform="rotate(300)"/><use href="#hours" transform="rotate(330)"/>
+      <path d="M-29-18 0 0l35-22" fill="none" stroke-width="8"/>
+      <path d="m-7-6 41 37" stroke-width="2.2"/>
+      <circle r="5"/>
+    </g>
+  </g>
+</svg>

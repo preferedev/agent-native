@@ -1,5 +1,3 @@
-![](../assets/lessons/release.png)
-
 # What are you willing to put online?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](permissions.md)

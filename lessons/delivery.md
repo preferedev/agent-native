@@ -1,5 +1,3 @@
-![](../assets/lessons/delivery.png)
-
 # The email was sent. The request timed out.
 
 [Course map](../CURRICULUM.md) · [Previous lesson](last-seat.md)

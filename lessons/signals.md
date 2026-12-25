@@ -1,5 +1,3 @@
-![](../assets/lessons/signals.png)
-
 # The dashboard is green. Customers disagree.
 
 [Course map](../CURRICULUM.md) · [Previous lesson](release.md)

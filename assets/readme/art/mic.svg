@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" stroke="#191916" stroke-width="4" fill="#f5efdf" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(30)">
+      <rect width="4" height="4" stroke="none"/>
+      <circle cx="2" cy="2" r="1.5" fill="#191916" stroke="none"/>
+    </pattern>
+  </defs>
+  <ellipse cx="156" cy="215" rx="88" ry="10" fill="#191916"/>
+  <path d="M134 183Q181 159 226 180C261 196 216 211 232 215" fill="none" stroke-width="6"/>
+  <path d="M67 211v-9h134v9C201 227 67 227 67 211" fill="url(#mesh)"/>
+  <ellipse cx="134" cy="202" rx="67" ry="13"/>
+  <ellipse cx="134" cy="200" rx="26" ry="5" fill="#191916"/>
+  <rect x="124" y="152" width="20" height="49" rx="4"/>
+  <path d="M138 162v35" stroke-width="5"/>
+  <path d="M68 78v25a66 63 0 0 0 132 0V78h-12v25a54 51 0 0 1-108 0V78Z"/>
+  <rect x="61" y="80" width="146" height="15" rx="5" fill="url(#mesh)"/>
+  <g transform="rotate(13 134 87)">
+    <rect x="88" y="13" width="92" height="128" rx="43" fill="url(#mesh)"/>
+    <rect x="88" y="13" width="75" height="128" rx="37"/>
+    <path d="M116 18v13m11-15v14m11-10v11m-22 92v13m11-12v14m11-15v10" stroke-width="6"/>
+    <path d="M98 44h17m18 0h18M96 55h19m18 0h20M96 66h19m18 0h20M96 77h19m18 0h20M96 88h19m18 0h20M96 99h19m18 0h20M99 110h16m18 0h17" stroke-width="6"/>
+    <circle cx="171" cy="80" r="8"/>
+  </g>
+</svg>

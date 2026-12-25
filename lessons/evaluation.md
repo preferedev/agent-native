@@ -1,5 +1,3 @@
-![](../assets/lessons/evaluation.png)
-
 # Would you switch to the model with 98% accuracy?
 
 [Course map](../CURRICULUM.md) · [Previous lesson](decode-a-launch.md)
