@@ -50,4 +50,4 @@ The next lesson checks how a visitor actually moves through the result. A visual
 
 [GOV.UK spacing guidance](https://design-system.service.gov.uk/styles/spacing/) · [W3C on minimum contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) · [Design sources](../references/README.md)
 
-[Next lesson · A visitor has one hand free](design.md)
+[Next lesson · Which camera would you take home?](pickup.md)

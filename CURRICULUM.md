@@ -71,7 +71,9 @@ Judge the screen, the implementation, and the evidence offered for each.
 | Lesson | Format | Focus |
 | --- | --- | --- |
 | [Which price will they remember?](lessons/hierarchy.md) | Concept | See how type and spacing can change the apparent price. |
+| [Which camera would you take home?](lessons/pickup.md) | Hands-on | Compare two layouts for the same records and defend a visual change. |
 | [A visitor has one hand free](lessons/design.md) | Hands-on | Watch a visitor use the board and check the controls. |
+| [Where did the button go?](lessons/focus.md) | Investigation | Follow focus, feedback, and repeated input through a failed hold. |
 | [Which change would you merge?](lessons/review.md) | Decision | Predict how a new fee will affect two competing designs. |
 | [All 42 tests passed. Which risk is left?](lessons/verification.md) | Decision | Choose a check that will catch the actual failure. |
 | [All the calculations pass. Why is the tray short?](lessons/handoff.md) | Investigation | Reproduce a stale estimate and hand the evidence to a new agent. |
@@ -84,6 +86,7 @@ Reason about overlapping work, shared data, missing replies, and who can act.
 | --- | --- | --- |
 | [Eight seconds for three answers](lessons/waiting.md) | Concept | Distinguish independent waits from real dependencies. |
 | [Who gets the last seat?](lessons/last-seat.md) | Concept | Understand why two bookings can succeed for one seat. |
+| [Two confirmations, one camera](lessons/claims.md) | Investigation | Compare confirmations with the final record under two competing writes. |
 | [The email was sent. The request timed out.](lessons/delivery.md) | Concept | Handle an operation that may have succeeded before a timeout. |
 | [The draft is hidden. Who can read it?](lessons/permissions.md) | Decision | Identify the privacy failure hidden by a correct-looking interface. |
 

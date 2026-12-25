@@ -1,6 +1,6 @@
 # Which change would you merge?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](design.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](focus.md)
 
 An organizer adds a mandatory booking fee. Your job is to keep the cost label and the free filter consistent. The agent offers two approaches.
 

@@ -41,4 +41,4 @@ The service can give each booking attempt an identifier. When the same signed-in
 
 [Explore database constraints in PostgreSQL](https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-UNIQUE-CONSTRAINTS)
 
-[Next lesson · The email was sent. The request timed out.](delivery.md)
+[Next lesson · Two confirmations, one camera](claims.md)

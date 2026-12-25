@@ -1,0 +1,35 @@
+* { box-sizing: border-box }
+:root { font: 100%/1.45 system-ui, sans-serif; color: #191916; background: #f6f4ed }
+main { width: min(56rem, 90%); margin: 1.5rem auto 4rem }
+aside, aside div { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap }
+aside { justify-content: space-between }
+button, select, summary { min-height: 2.75rem; cursor: pointer; font: inherit }
+button, select { appearance: auto; color: inherit; background: transparent; border: 1px solid #76766f; border-radius: .35rem; padding: .5rem .85rem }
+button:hover, summary:hover { text-decoration: underline }
+:focus-visible { outline: 3px solid #2654ae; outline-offset: 4px }
+header { margin: 3rem 0 1.5rem; max-width: 41rem }
+h1 { font: normal clamp(2rem, 8vw, 4.5rem)/1 Georgia, serif; letter-spacing: -.045em }
+h1, h2, p { margin: 0 }
+header p { margin-top: .9rem; font-size: 1.125rem }
+.demo, .description, details p { color: #53554d }
+.demo { font-size: .925rem; margin-bottom: 1rem }
+#kits { display: grid; gap: 1rem }
+article { padding: 1.25rem; background: #fffefa; display: grid; gap: .5rem; overflow-wrap: anywhere }
+h2 { font-size: 1.15rem; line-height: 1.25 }
+.action { display: flex; flex-direction: column; align-items: start; gap: .5rem }
+.action button { background: #344e39; color: white; border-color: transparent; font-weight: 600 }
+.action button[aria-disabled=true] { color: #44483e; background: #eceee7; cursor: default; text-decoration: none }
+#kits[data-layout="pickup"] { gap: .5rem }
+[data-layout="pickup"] .name { font-size: 1.5rem; font-weight: 500; letter-spacing: -.035em }
+[data-layout="pickup"] .code { display: block; font: 600 1rem/1.75 ui-monospace, monospace; color: #405443 }
+[data-layout="pickup"] .status { font-weight: 600 }
+.message:not(:empty) { margin-top: .25rem; font-weight: 600 }
+details { margin-top: 2rem }
+summary { font-weight: 600 }
+details p { max-width: 38rem; margin: .5rem 0 1rem }
+@media (min-width: 48rem) {
+  [data-layout="catalog"] { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+  [data-layout="catalog"] article { grid-template-rows: auto 1fr auto }
+  [data-layout="pickup"] article { grid-template-columns: minmax(0, 1fr) 13rem; gap: .35rem 2rem; align-items: center }
+  [data-layout="pickup"] .action { grid-column: 2; grid-row: 1 / span 2 }
+}

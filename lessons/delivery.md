@@ -1,6 +1,6 @@
 # The email was sent. The request timed out.
 
-[Course map](../CURRICULUM.md) · [Previous lesson](last-seat.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](claims.md)
 
 The studio has approved a reminder for invoice B. Its service asks a delivery provider to send the message. After ten seconds the service stops waiting. The screen says “Failed.” Maya presses Send again.
 

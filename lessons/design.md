@@ -1,6 +1,6 @@
 # A visitor has one hand free
 
-[Course map](../CURRICULUM.md) · [Previous lesson](hierarchy.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](pickup.md)
 
 Someone is on a bus. They have thirty seconds to find a free event in Park Slope. Give them your board and that task. Avoid saying the name of the filter.
 
@@ -40,4 +40,4 @@ A keyboard check and a narrow window cover only part of accessibility. Avoid cla
 
 [W3C form labels](https://www.w3.org/WAI/tutorials/forms/labels/) · [W3C guidance on reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) · [Observing a usability test](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing)
 
-[Next lesson · Which change would you merge?](review.md)
+[Next lesson · Where did the button go?](focus.md)

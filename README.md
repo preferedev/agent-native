@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="lessons/hour-late.md"><strong>Start here</strong></a> &nbsp; · &nbsp;
-  <a href="CURRICULUM.md">42 lessons</a> &nbsp; · &nbsp;
+  <a href="CURRICULUM.md">45 lessons</a> &nbsp; · &nbsp;
   <a href="PROGRESS.md">Notebook</a>
 </p>
 
@@ -40,7 +40,7 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 
 ## Course map
 
-Eight parts, 42 lessons, four labs. Finish by building a product for someone else and handling their first change request.
+Eight parts, 45 lessons, five labs. Finish by building a product for someone else and handling their first change request.
 
 | Part | What you’ll learn |
 | :--- | :--- |
@@ -57,7 +57,7 @@ Eight parts, 42 lessons, four labs. Finish by building a product for someone els
 
 ## Projects
 
-The print desk and events board run in a browser. The [calendar](labs/calendar/README.md) and [billing](labs/studio/README.md) labs use Node.js 22 or newer. Both include worked examples you can read without installing anything.
+The print desk, equipment desk, and events board run in a browser. The [calendar](labs/calendar/README.md) and [billing](labs/studio/README.md) labs use Node.js 22 or newer. Both include worked examples you can read without installing anything.
 
 ### [Start a print tool from an empty folder](labs/print-desk/README.md)
 
@@ -66,6 +66,10 @@ Two copies of a three-page guide need four sheets when printed double-sided. Bui
 ### [Build an events board](labs/board/README.md)
 
 A drawing class advertises free admission but requires $30 in materials. Should it appear in a search for free events? Define the rule, direct an agent to implement it, and watch someone use the filter.
+
+### [Run the equipment desk](labs/equipment/README.md)
+
+Compare two layouts for the same cameras. Follow a keyboard user through a failed hold, then use an optional Python experiment to see how two borrowers can claim the last kit.
 
 ### [Review a billing system](lessons/studio.md)
 

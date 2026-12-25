@@ -51,7 +51,9 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 ### Design and engineering review
 
 - [ ] [Which price will they remember?](lessons/hierarchy.md)
+- [ ] [Which camera would you take home?](lessons/pickup.md)
 - [ ] [A visitor has one hand free](lessons/design.md)
+- [ ] [Where did the button go?](lessons/focus.md)
 - [ ] [Which change would you merge?](lessons/review.md)
 - [ ] [All 42 tests passed. Which risk is left?](lessons/verification.md)
 - [ ] [All the calculations pass. Why is the tray short?](lessons/handoff.md)
@@ -60,6 +62,7 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 
 - [ ] [Eight seconds for three answers](lessons/waiting.md)
 - [ ] [Who gets the last seat?](lessons/last-seat.md)
+- [ ] [Two confirmations, one camera](lessons/claims.md)
 - [ ] [The email was sent. The request timed out.](lessons/delivery.md)
 - [ ] [The draft is hidden. Who can read it?](lessons/permissions.md)
 
