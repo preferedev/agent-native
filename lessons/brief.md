@@ -29,6 +29,18 @@ The private chat adds risk. The map transcript solves a different problem. The a
 
 </details>
 
+## Spend effort where the answer could change
+
+Consider three requests for the same project.
+
+**Rename a button.** “Change the visible label from Clear to Clear filters. Keep its behavior.” A plan and three independent reviews would probably cost more than the edit. A quick keyboard check can confirm the button still works.
+
+**Change eligibility.** “Only show events with no required fees.” The difficult work is agreeing on the cases. An extra turn spent clarifying unknown costs prevents a plausible but misleading solution.
+
+**Add paid reservations.** The agent needs to understand what happens when confirmation arrives late, a seat disappears, or a visitor presses twice. Ask for a design review before committing to an implementation. Involve someone with relevant experience before taking real payments.
+
+The shortest brief is appropriate for the first task. The third task can justify a longer planning session even if both requests fit in one sentence.
+
 ## Compare two bills
 
 These are fictional totals across all calls. For this exercise, input costs $2 per million tokens and output costs $10 per million. Ignore caching, tool charges, and subscriptions.

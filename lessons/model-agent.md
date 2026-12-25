@@ -14,6 +14,21 @@ Your private copy of the events board could have changed ten seconds ago. The mo
 
 A coding agent can ask a tool to read the file, use the result to choose a next step, and check its work. That cycle can repeat until the task ends or it hits a limit. What the agent can do depends on the tools and permissions it has.
 
+## What happens during one turn
+
+Suppose the agent has permission to inspect the project. A single message from you can lead to several model calls. Here is a simplified example of the activity a tool log could show.
+
+| Step | Observable activity | What becomes possible |
+| --- | --- | --- |
+| 1 | Search the project for “Sketch night.” | Locate the event record. |
+| 2 | Read the record. Entry is zero. Materials cost $30. | Distinguish the two charges. |
+| 3 | Find the function that produces the price label. | Establish whether the app counts both fees. |
+| 4 | Open the page and read the row. | Compare what a visitor sees with the stored facts. |
+
+Between steps, the tool returns information to the agent. The model can choose a different action in response. If the first search finds two files, the next step might be to inspect which one the page loads. If the tool reports access denied, repeating the same search cannot establish the price.
+
+A fixed workflow can run all four checks in the same order every time. An agent earns its extra cost when it has to choose the next step based on what it finds. Once you know exactly which check catches the bug, keeping that check as an ordinary automated test makes future runs cheaper and more predictable.
+
 ## A good answer from the wrong file
 
 Imagine you edit the materials fee in your own copy of the board. The course starter still says $30. Your version now says $15.
