@@ -1,6 +1,4 @@
----
-id: architecture
----
+![](../assets/lessons/architecture.png)
 
 # When does a file stop being enough?
 

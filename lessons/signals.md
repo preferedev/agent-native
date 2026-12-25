@@ -1,6 +1,4 @@
----
-id: signals
----
+![](../assets/lessons/signals.png)
 
 # The dashboard is green. Customers disagree.
 

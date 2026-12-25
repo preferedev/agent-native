@@ -26,7 +26,7 @@ Put model news in a dated note. Distinguish release facts, provider claims, and 
 
 ## Check the course
 
-Each lesson has a stable ID matching its filename. Add its title and place in the sequence to the [map](CURRICULUM.md) and [notebook](PROGRESS.md). Check both neighbors. Run the following from the repository root with Python 3 and Node.js 22 or newer.
+The filename without its extension is the stable lesson ID. Keep it when editing a title. Add its title and place in the sequence to the [map](CURRICULUM.md) and [notebook](PROGRESS.md). Check both neighbors. Run the following from the repository root with Python 3 and Node.js 22 or newer.
 
 ```sh
 python3 tools/check-course.py
@@ -35,3 +35,11 @@ node labs/calendar/preview.mjs
 ```
 
 The starter’s January test should pass while the July preview displays 19:00. That discrepancy is the exercise. Try the [board checks](labs/board/README.md) in a disposable copy. The starter only filters by area. Keep learner solutions outside the supplied starter files.
+
+## Edition artwork
+
+The repository includes the finished artwork. No design tools are needed for reading or working on the labs. The covers use the supplied Agent Native brand kit. The lesson headers and teaching figures are rendered for this course.
+
+To regenerate the PNG files, supply the original local kit directory containing the fonts, logos, artwork, and color tokens. Use Node.js 22 or newer with `playwright-core` available and set `CHROME` to a Chromium executable if needed. Run `node tools/edition.cjs /path/to/kit`. Update the topic list when adding lessons. The course map sets their numbers. Keep the visual explanation available in the surrounding text or image description.
+
+The accounts lab intentionally ships a candidate that fails four checks. Run `node --test labs/studio/acceptance.mjs` to inspect them. Keep the original candidate intact.

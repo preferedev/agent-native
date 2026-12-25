@@ -1,6 +1,4 @@
----
-id: model-agent
----
+![](../assets/lessons/model-agent.png)
 
 # Did it open the file?
 

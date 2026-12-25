@@ -1,6 +1,4 @@
----
-id: delegate
----
+![](../assets/lessons/delegate.png)
 
 # One agent or three?
 

@@ -31,7 +31,7 @@ check(route == notes, "Notebook and map have different lesson orders.")
 
 for i, slug in enumerate(route):
     text = docs.get(root / "lessons" / (slug + ".md"), "")
-    check(text.startswith(f"---\nid: {slug}\n---\n"), f"{slug}: check the lesson ID")
+    check(text.startswith(f"![](../assets/lessons/{slug}.png)\n"), f"{slug}: check the lesson header")
     previous = re.findall(r"\[Previous lesson\]\((.+?)\.md\)", text)
     following = re.findall(r"\[Next lesson · .+?\]\((.+?)\.md\)", text)
     check(previous == route[max(0, i-1):i], f"{slug}: check the previous lesson")

@@ -1,6 +1,4 @@
----
-id: verification
----
+![](../assets/lessons/verification.png)
 
 # All 42 tests passed. Which risk is left?
 

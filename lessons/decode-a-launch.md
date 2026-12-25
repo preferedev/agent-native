@@ -1,6 +1,4 @@
----
-id: decode-a-launch
----
+![](../assets/lessons/decode-a-launch.png)
 
 # Who actually gets the recording?
 

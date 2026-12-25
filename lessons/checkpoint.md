@@ -1,6 +1,4 @@
----
-id: checkpoint
----
+![](../assets/lessons/checkpoint.png)
 
 # Can you get back to the working version?
 

@@ -1,6 +1,4 @@
----
-id: release
----
+![](../assets/lessons/release.png)
 
 # What are you willing to put online?
 

@@ -1,6 +1,4 @@
----
-id: learning
----
+![](../assets/lessons/learning.png)
 
 # What a model learns from examples
 

@@ -1,6 +1,4 @@
----
-id: tools
----
+![](../assets/lessons/tools.png)
 
 # How much access does this task need?
 

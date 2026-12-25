@@ -1,6 +1,4 @@
----
-id: hierarchy
----
+![](../assets/lessons/hierarchy.png)
 
 # Which price will they remember?
 
@@ -8,9 +6,7 @@ id: hierarchy
 
 A designer gives you two versions of the same listing. Both contain the title, start time, location, admission fee, and mandatory materials fee. Only one makes it easy to decide whether to get on the bus.
 
-**Version A.** “Free” occupies the price position. A line below the description says “Materials required, $30.”
-
-**Version B.** The price position says “$30 total.” Immediately below it, “Entry is free. Materials cost $30.”
+![Two versions of Sketch night. The first emphasizes Free and puts the mandatory $30 fee in small text. The second leads with $30 total and explains that entry is free.](../assets/figures/hierarchy.png)
 
 Cover the rest of the screen after glancing at each version. Which amount did you remember? If it was zero, all the information was present and the design still made the wrong claim.
 

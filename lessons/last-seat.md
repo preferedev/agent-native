@@ -1,6 +1,4 @@
----
-id: last-seat
----
+![](../assets/lessons/last-seat.png)
 
 # Who gets the last seat?
 

@@ -1,12 +1,16 @@
+![Agent Native field guide. Building software with AI agents. Edition 01.](assets/cover.png)
+
 # Agent Native
 
-Understand how software works so you can direct coding agents, recognize weak solutions, and ship a product you trust.
+A free, self-paced course in directing coding agents and shipping software you can stand behind. No programming background required.
+
+[Start reading](lessons/hour-late.md) · [Course map](CURRICULUM.md) · [Projects](labs/board/README.md) · [Sources and talks](references/README.md)
 
 Your agent says the app is ready. The tests pass. A visitor taps **Add to calendar** and turns up an hour late.
 
 **[What do you tell the agent next?](lessons/hour-late.md)**
 
-The first lesson works here on GitHub. You can start without a coding background, an account, or a paid model. Work at your own pace.
+You can read the full course on GitHub without a subscription. Each lesson explains what the agent can do, what you need to understand, or how to judge the result.
 
 ## Two products, different stakes
 
@@ -34,4 +38,4 @@ If you want an agent to tutor you, try this request.
 
 > Explain the idea in plain language and show how it affects a builder’s choices. If there’s a trade-off, let me think it through before giving your view. For hands-on work, help me verify the result. Ask before changing files.
 
-[All lessons](CURRICULUM.md) · [Practice project](labs/board/README.md) · [Assessment](PROGRESS.md) · [Talks, courses, and sources](references/README.md) · [Writing a lesson](CONTRIBUTING.md)
+[Track your progress](PROGRESS.md) · [Independent review](lessons/studio.md) · [Writing a lesson](CONTRIBUTING.md)

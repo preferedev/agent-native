@@ -1,6 +1,4 @@
----
-id: evaluation
----
+![](../assets/lessons/evaluation.png)
 
 # Would you switch to the model with 98% accuracy?
 
@@ -22,6 +20,8 @@ Here are the complete counts for this fictional comparison. Both systems must ch
 | Correctly withheld a paid event | 88 | 90 |
 
 A gives visitors more options. Two of its twelve recommendations break the promise. B shows only six events. All six really are free.
+
+![A published 12 recommendations, including two paid events. B published six, all free, and missed four.](../assets/figures/evaluation.png)
 
 Two useful questions have technical names.
 

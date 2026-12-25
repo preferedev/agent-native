@@ -1,6 +1,4 @@
----
-id: design
----
+![](../assets/lessons/design.png)
 
 # A visitor has one hand free
 

@@ -1,6 +1,4 @@
----
-id: hour-late
----
+![](../assets/lessons/hour-late.png)
 
 # The tests passed. You missed the show.
 
@@ -37,6 +35,8 @@ Six plus four gives **10 pm UTC**. The July file already says 11 pm UTC. The cal
 The two rows suggest a fixed offset. We can check that guess by reading the [small export function](../labs/calendar/export.mjs). Look for the five-hour offset. Now compare it with the two offsets in the [saved events](../labs/calendar/events.mjs).
 
 </details>
+
+![In July, 6 pm New York time becomes 10 pm UTC. The exported value is an hour late.](../assets/figures/calendar.png)
 
 ## What did the green check prove?
 

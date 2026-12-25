@@ -1,6 +1,4 @@
----
-id: review
----
+![](../assets/lessons/review.png)
 
 # Which change would you merge?
 

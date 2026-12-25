@@ -1,6 +1,4 @@
----
-id: context
----
+![](../assets/lessons/context.png)
 
 # The second session forgot why
 

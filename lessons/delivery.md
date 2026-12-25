@@ -1,6 +1,4 @@
----
-id: delivery
----
+![](../assets/lessons/delivery.png)
 
 # The email was sent. The request timed out.
 
@@ -11,6 +9,8 @@ The studio has approved a reminder for invoice B. Its service asks a delivery pr
 A customer receives two emails.
 
 The timeout establishes that the studio did not receive a usable answer before its deadline. The provider may already have accepted the first request. That gap between what happened and what the caller knows drives much of the design of reliable systems.
+
+![The provider accepts a job two seconds after the request. The reply is lost, and eight seconds later the studio times out.](../assets/figures/delivery.png)
 
 ## Three histories with the same symptom
 

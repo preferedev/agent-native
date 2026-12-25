@@ -1,6 +1,4 @@
----
-id: brief
----
+![](../assets/lessons/brief.png)
 
 # The cheapest message can start an expensive run
 

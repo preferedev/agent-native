@@ -1,6 +1,4 @@
----
-id: request
----
+![](../assets/lessons/request.png)
 
 # Where did the save go?
 
@@ -30,6 +28,8 @@ A browser’s Network panel records requests made while you use a page. In this 
 **GET** asks for a representation of a resource. **PATCH** asks the server to change part of one. The path identifies which resource the operation addresses. The response contains a status code and can also include data. The HTTP status code `200` means the server reports success. The price field tells you what the event costs.
 
 Both calls succeeded. They also refer to different revisions and different audiences. The organizer saved a draft. The public page correctly returned the published revision. Clearing the cache would give the public page another chance to read revision 41.
+
+![The editor saves draft revision 42 at $20 while visitors see published revision 41 at $30.](../assets/figures/request.png)
 
 A better product change might be to replace “Saved” with “Draft saved. Publish to update the public listing.” That depends on whether the draft step is intentional.
 

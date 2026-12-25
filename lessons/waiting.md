@@ -1,6 +1,4 @@
----
-id: waiting
----
+![](../assets/lessons/waiting.png)
 
 # Eight seconds for three answers
 
@@ -21,6 +19,8 @@ Whether two requests can make progress at the same time depends on what each one
 | Parking note for the first event | 1 second | Venue ID from the events response |
 
 ## Three ways to spend the same eight seconds of work
+
+![Serial requests take eight seconds. When Events and Access start together and Parking waits just for Events, all three finish in four seconds.](../assets/figures/waiting.png)
 
 **Eight seconds.** The browser asks for events, waits for the response, asks for access information, waits again, and then asks for parking. Each individual call can be asynchronous while the whole sequence still makes the visitor wait.
 

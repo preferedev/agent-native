@@ -1,6 +1,4 @@
----
-id: problem
----
+![](../assets/lessons/problem.png)
 
 # Would you build the map?
 

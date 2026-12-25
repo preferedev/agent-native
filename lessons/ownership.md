@@ -1,6 +1,4 @@
----
-id: ownership
----
+![](../assets/lessons/ownership.png)
 
 # A good release breaks on Friday
 

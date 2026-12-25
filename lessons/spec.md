@@ -1,6 +1,4 @@
----
-id: spec
----
+![](../assets/lessons/spec.png)
 
 # A specification that survives the first exception
 

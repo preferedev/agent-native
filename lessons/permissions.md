@@ -1,6 +1,4 @@
----
-id: permissions
----
+![](../assets/lessons/permissions.png)
 
 # The draft is hidden. Who can read it?
 

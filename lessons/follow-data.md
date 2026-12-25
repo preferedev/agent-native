@@ -1,6 +1,4 @@
----
-id: follow-data
----
+![](../assets/lessons/follow-data.png)
 
 # Is an unknown price free?
 
