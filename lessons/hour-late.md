@@ -4,7 +4,7 @@ id: hour-late
 
 # The tests passed. You missed the show.
 
-[Course home](../README.md) · No setup required
+[Course map](../CURRICULUM.md) · No setup required
 
 You and a coding agent built a site that lists local events. A visitor taps **Add to calendar** for a 6 pm sketch night in New York. Their calendar says 7 pm. They arrive as everyone is packing up.
 
@@ -76,4 +76,4 @@ First check the stored record and the location used by the listing. The symptom 
 
 **Save your work.** Keep your revised message and one sentence explaining why the original test could pass. You’re ready to move on when you can name the first wrong value and a check that would have caught it.
 
-[Next lesson · Who actually gets the recording?](decode-a-launch.md)
+[Next lesson · Would you build the map?](problem.md)

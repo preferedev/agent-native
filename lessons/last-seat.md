@@ -4,11 +4,11 @@ id: last-seat
 
 # Who gets the last seat?
 
-[Course home](../README.md) · [Previous lesson](decode-a-launch.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](waiting.md)
 
 Sketch night has one seat left. Maya and Leo tap **Reserve** on different phones. Both get a confirmation. The organizer has one chair.
 
-The agent offers to disable the button after the first tap. **Would you approve the fix?** Sketch what each phone knows when the button is pressed.
+The agent offers to disable the button after the first tap. **Would you approve the fix?** Describe what each phone knows when the button is pressed.
 
 ## Follow the two requests
 
@@ -77,4 +77,6 @@ Maya needs her original confirmation. The service could recognize the repeat req
 
 **Save your work.** Keep your rule, a test that checks it and the reason a button alone cannot protect a shared seat.
 
-[Explore database constraints in PostgreSQL](https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-UNIQUE-CONSTRAINTS) · [Course map](../CURRICULUM.md)
+[Explore database constraints in PostgreSQL](https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-UNIQUE-CONSTRAINTS)
+
+[Next lesson · The draft is hidden. Who can read it?](permissions.md)

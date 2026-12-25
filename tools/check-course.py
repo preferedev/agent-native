@@ -1,0 +1,56 @@
+"""Check the tracked Markdown route without reading private learner notes."""
+
+from pathlib import Path
+import re
+import subprocess
+
+root = Path(__file__).resolve().parents[1]
+files = subprocess.check_output(
+    ["git", "ls-files", "-z"], cwd=root, text=True
+).strip("\0").split("\0")
+tracked = {root / name for name in files}
+docs = {p: p.read_text() for p in tracked if p.suffix == ".md"}
+errors = []
+
+
+def check(condition, message):
+    if not condition:
+        errors.append(message)
+
+
+def lesson_links(page, pattern):
+    return re.findall(pattern + r"\]\(lessons/([a-z0-9-]+)\.md\)", docs[root / page], re.M)
+
+
+route = lesson_links("CURRICULUM.md", r"^\| \[.+?")
+notes = lesson_links("PROGRESS.md", r"^- \[ \] \[.+?")
+lessons = {p.stem for p in docs if p.parent == root / "lessons"}
+check(bool(route) and len(route) == len(lessons) and set(route) == lessons,
+      "The map must include each lesson exactly once.")
+check(route == notes, "Notebook and map have different lesson orders.")
+
+for i, slug in enumerate(route):
+    text = docs.get(root / "lessons" / (slug + ".md"), "")
+    check(text.startswith(f"---\nid: {slug}\n---\n"), f"{slug}: check the lesson ID")
+    previous = re.findall(r"\[Previous lesson\]\((.+?)\.md\)", text)
+    following = re.findall(r"\[Next lesson · .+?\]\((.+?)\.md\)", text)
+    check(previous == route[max(0, i-1):i], f"{slug}: check the previous lesson")
+    check(following == route[i+1:i+2], f"{slug}: check the next lesson")
+
+links = 0
+for path, text in docs.items():
+    name = path.relative_to(root)
+    check(len(re.findall(r"^# ", text, re.M)) == 1, f"{name}: expected one title")
+    check(text.count("<details>") == text.count("</details>") == text.count("<summary>"),
+          f"{name}: check the answer sections")
+    for link in re.findall(r"\]\(([^)]+)\)", text):
+        if link.startswith(("https://", "http://", "#")):
+            continue
+        target = (path.parent / link.split("#")[0]).resolve()
+        check(target in tracked or any(target in p.parents for p in tracked),
+              f"{name}: missing link target {link}")
+        links += 1
+
+if errors:
+    raise SystemExit("\n".join(errors))
+print(f"Checked {len(route)} lessons, {len(docs)} Markdown files, and {links} local links.")

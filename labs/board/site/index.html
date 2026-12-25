@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Friday in Brooklyn</title>
+  <script src="events.js" defer></script>
+  <script src="board.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Friday in Brooklyn</h1>
+    <p>Fictional listings for a practice project. Times are local to New York. Prices are in US dollars.</p>
+    <label for="district">Area</label>
+    <select id="district">
+      <option value="">All areas</option>
+      <option>Williamsburg</option>
+      <option>Park Slope</option>
+    </select>
+    <button type="button" id="reset">Clear filters</button>
+    <p role="status" id="count"></p>
+    <ul id="results"></ul>
+    <noscript>Turn on JavaScript to see the events.</noscript>
+  </main>
+</body>
+</html>

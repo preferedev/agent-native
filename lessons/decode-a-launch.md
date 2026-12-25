@@ -4,7 +4,7 @@ id: decode-a-launch
 
 # Who actually gets the recording?
 
-[Course home](../README.md) · [Previous lesson](hour-late.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](model-agent.md)
 
 *You need a browser and somewhere to jot down three sentences. No account, installation, money, or audio upload required.*
 
@@ -43,6 +43,12 @@ Open these four pages. You’re looking for one clue on each.
 **YC** means Y Combinator, a startup accelerator. **W20** means Replicate was in its Winter 2020 batch. That tells you something about the company’s history. It gives you no assurance about this app’s privacy.
 
 </details>
+
+## Could you reuse it?
+
+A public link lets you read a project. An open-source license grants rights under specific conditions. Open weights means you can obtain the learned parameters. The code, weights, and hosted service can each have their own terms.
+
+Check the license section of the GitHub project and the license field on the Hugging Face card. Record which artifact each statement covers. What else would you check before offering a hosted transcription product? The company’s YC profile cannot answer that question.
 
 ## Reply to your friend
 
@@ -91,4 +97,4 @@ The promise was about where recordings travel. A promise about how long a provid
 
 *Keep your three-sentence recommendation. On the next launch you see, try the same exercise with one unfamiliar claim.*
 
-[Next lesson · Who gets the last seat?](last-seat.md)
+[Next lesson · The cheapest message can start an expensive run](brief.md)

@@ -1,53 +1,53 @@
 # Course map
 
-[Course home](README.md) · [Start learning](lessons/hour-late.md)
+[Start with the calendar incident](lessons/hour-late.md) · [Keep your place](PROGRESS.md)
 
-An **agentic builder** can decide what’s worth building, direct an agent efficiently, understand the system it creates, and judge whether real people can use it safely. The agent can write the code. The builder owns the decisions and the outcome.
+An agentic builder can take a real problem, direct an agent, and check the product before someone depends on it. The lessons below follow a suggested order. A lesson is complete when you can show the work in the last column.
 
-No programming experience required. Learn technical concepts through the choices they help you make. You’ll read small changes, diagrams, logs and test results without memorizing commands or reviewing thousands of lines by hand.
+Open the [events board](labs/board/README.md) when you reach the visitor interview. Keep that copy through release. The calendar, voice recording, and booking cases give you new problems to solve without adding those features to the board.
 
-## Ready to try
+## Make a product decision
 
-1. [The tests passed. You missed the show.](lessons/hour-late.md) with an [optional calendar lab](labs/calendar/README.md)
-2. [Who actually gets the recording?](lessons/decode-a-launch.md)
-3. [Who gets the last seat?](lessons/last-seat.md)
+| Lesson | Practice | Keep |
+| --- | --- | --- |
+| [The tests passed. You missed the show.](lessons/hour-late.md) | Ask for the first wrong value before authorizing a rewrite. | My revised debugging request and the missing test |
+| [Would you build the map?](lessons/problem.md) | Interview a visitor and turn a complaint into a release criterion. | A rule for missing fees and one feature I cut |
 
-## Planned V1 coverage
+## Understand your tools
 
-These are learning goals for the full course. The opening lessons introduce several of them. Each topic will be taught through a decision or working change. The events board is a running example you can replace with a project of your own.
+| Lesson | Practice | Keep |
+| --- | --- | --- |
+| [Did it open the file?](lessons/model-agent.md) | Distinguish a model’s answer from evidence of a tool run. | The file path and record behind a claim |
+| [Who actually gets the recording?](lessons/decode-a-launch.md) | Follow a claim across GitHub, Hugging Face, and Y Combinator. | A three-sentence privacy recommendation |
+| [The cheapest message can start an expensive run](lessons/brief.md) | Choose context, estimate the cost of retries, and set a stopping point. | A short brief and a reason to stop |
+| [Can you get back to the working version?](lessons/checkpoint.md) | Make a reversible change in a working copy. | A known working version and a recovery check |
 
-### Decide what to build
+## Direct and review the build
 
-- **Who needs this?** Watch someone find an event on their phone. Identify one real frustration, define what success looks like and reject an unnecessary feature.
-- **What makes a design feel good?** Compare two versions of the same screen. Use hierarchy, spacing, typography, contrast and plain language to make the next action obvious. Try the result on a narrow screen and with a keyboard.
+| Lesson | Practice | Keep |
+| --- | --- | --- |
+| [Is an unknown price free?](lessons/follow-data.md) | Trace a value through a list, a condition, and a displayed result. | A record that exposes the broken rule |
+| [A visitor has one hand free](lessons/design.md) | Watch someone use the controls and give a precise critique. | A usability finding and a change I can check |
+| [Which change would you merge?](lessons/review.md) | Compare implementations and identify a misleading passing test. | A review comment grounded in behavior |
+| [One agent or three?](lessons/delegate.md) | Decide when an independent agent is worth the cost. | A job I can delegate separately and one decision I keep |
 
-### Understand your tools
+## Reason about a bigger system
 
-- **What’s doing the work?** Learn how models learn patterns from examples, how they generate responses and why a confident answer can be wrong. Trace one request from an agent workspace such as T3 Code through a coding agent to a model and back to a file change.
-- **How do builders find their way around?** Build on [the launch post exercise](lessons/decode-a-launch.md). Find the project on GitHub (GH), inspect the model card on Hugging Face (HF) and look up the company in Y Combinator’s (YC) directory. Explain what each source tells you. Check whether the code and the model weights have different licenses.
-- **Can you undo a bad change?** Learn how Git records project history and GitHub hosts collaboration. Ask the agent to make a checkpoint, work on a branch, show the changes in a pull request and restore the working version.
+| Lesson | Practice | Keep |
+| --- | --- | --- |
+| [Eight seconds for three answers](lessons/waiting.md) | Decide which requests can overlap and handle a partial failure. | A timing prediction and a delayed-response test |
+| [Who gets the last seat?](lessons/last-seat.md) | Trace two simultaneous bookings and protect a shared rule. | A rule and a test that would expose double booking |
+| [The draft is hidden. Who can read it?](lessons/permissions.md) | Decide what can reach the browser and what a server must enforce. | An access decision for each practice account |
 
-### Direct agents efficiently
+## Release and take responsibility
 
-- **What does the agent need?** Give it a goal, a failing example, relevant files and a way to check success. Decide what it may change and which actions need approval.
-- **When is another prompt a waste?** Compare two attempts at the calendar bug. Look at tokens, cost, time, unrelated edits and whether the fix holds up. Practice narrowing a request, supplying missing evidence and stopping an unproductive loop.
-- **When do more agents help?** Try an independent review while another agent checks the interface. Decide which tasks can run in parallel, where changes could conflict and when one agent is enough.
-
-### Understand the software you ship
-
-- **Where does the event time come from?** Follow a record from a database through a backend API to the screen. Learn lists, dictionaries, types, functions and state by tracing what changes at each step.
-- **Why does the page feel slow?** Visualize asynchronous requests. Identify which requests can overlap, what must wait and what the user sees when a request fails.
-- **How much system design do you need?** Sketch the simplest architecture that serves your users. In a practice booking app, have two people try to claim the last seat. Explore how the database can enforce the rule even when both requests arrive together.
-- **Can someone see another person’s data?** Use two fake accounts in a practice app. Check whether the server protects a private draft even when the interface hides it. Learn the difference between signing in and having permission.
-
-### Verify, ship and maintain
-
-- **Do the tests prove the fix?** Reproduce the bug, check that a test catches it before the change and watch it pass afterward. Review the relevant change and question unnecessary dependencies or large rewrites.
-- **Is it ready for users?** Deploy a small product, check secrets and operating costs, and watch someone use it without coaching. Decide what needs fixing before wider release.
-- **What happens after launch?** Use logs and feedback to diagnose a failure, rehearse a rollback on a preview and verify that the previous version works.
+| Lesson | Practice | Keep |
+| --- | --- | --- |
+| [What are you willing to put online?](lessons/release.md) | Hand off the exact files you checked and get someone to try them. | My release version, evidence, and remaining risks |
+| [A good release breaks on Friday](lessons/ownership.md) | Recover a broken release and handle a change in requirements. | A recovery rehearsal and a working update |
 
 ## What counts as finishing?
 
-Ship a small working product that someone else can use. Choose your own idea or use the events board. Show which feature you cut, explain how data moves through the system, and demonstrate how you verified the main user flow. Then respond to a new bug or user request without losing what already works.
+Deliver a working board or a comparable small product. Another person should be able to use it, repeat a check, and tell you where they got stuck. Handle a changed requirement and demonstrate recovery. Use the [assessment](PROGRESS.md) to identify any missing evidence.
 
-A beginner should also be able to read an unfamiliar launch post, explain what the tools do and find evidence for a claim they’re unsure about.
+[Optional calendar lab](labs/calendar/README.md) · [Compare models on a real bug](field-notes/2026-12-25.md) · [Further practice](references/README.md)

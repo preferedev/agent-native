@@ -1,31 +1,33 @@
 # Agent Native
 
-Learn to build and ship software with AI agents, at your own pace. No programming background required.
+Build and ship your first small product with a coding agent. Learn how to decide what to build, explain what went wrong, and tell whether the fix worked.
 
-Your agent says the app is ready. The tests pass. A visitor taps **Add to calendar** and turns up an hour late. What do you ask the agent to do next?
+Your agent says the app is ready. The tests pass. A visitor taps **Add to calendar** and turns up an hour late.
 
-**[Try the first lesson →](lessons/hour-late.md)**
+**[What do you tell the agent next?](lessons/hour-late.md)**
 
-The opening lessons work right here on GitHub. You can practice with the supplied examples for free or bring a coding agent and try the [optional lab](labs/calendar/README.md).
+The first lesson works here on GitHub. You can start without a coding background, an account, or a paid model. Work at your own pace.
 
-## Available now
+## What you’ll build
 
-| Lesson | What you’ll practice |
-| --- | --- |
-| [The tests passed. You missed the show.](lessons/hour-late.md) | Pinpoint a bug, stop an unnecessary rewrite and ask for evidence. |
-| [Who actually gets the recording?](lessons/decode-a-launch.md) | Decode a launch post using GitHub, Hugging Face and Y Combinator. Decide whether you can trust the product with private audio. |
-| [Who gets the last seat?](lessons/last-seat.md) | Trace two bookings through a system and challenge a fix that only works on one phone. |
+A visitor in Brooklyn has no money for entry or materials. A drawing class offers free entry but requires $30 for materials. Your job is to help them find something they can attend.
 
-## How to learn here
+The [practice project](labs/board/README.md) opens in a browser without a server. It starts with an area selector. You decide what qualifies as free, direct the change, and check the result with someone else. Then a new fee rule arrives.
 
-Make your own call before opening each answer. Try directing the agent in your own words. Keep one decision and a piece of evidence from each lesson in [your private notes](PROGRESS.md). Come back whenever you like.
+## Pick a starting point
 
-If you use an agent as a tutor, try asking it to do this.
+- **New to coding agents?** Start with [the calendar incident](lessons/hour-late.md). Follow the next lesson link at the bottom of each page.
+- **Already shipping prototypes?** Take the [release checks](labs/board/README.md) first. Use the [course map](CURRICULUM.md) to fill in whatever you cannot yet explain or verify.
+- **Confused by launch posts?** [Follow a real model across GitHub, Hugging Face, and YC](lessons/decode-a-launch.md). Then [decide whether a new model is worth switching to](field-notes/2026-12-25.md).
 
-> Walk me through the first lesson one decision at a time. Let me make a prediction before showing the answer. Explain unfamiliar words using the example. When I say I’m done, change one detail and see if I can apply what I learned.
+## How to practice
 
-## Where this leads
+Make a prediction before opening each answer. Try the change, inspect the evidence, and keep the decision in [your notebook](PROGRESS.md). No daily schedule or deadline.
 
-The goal is to ship a small product someone else can use, explain how it works and fix it when something breaks. This is an early GitHub edition. The [full course map](CURRICULUM.md) distinguishes the lessons above from planned material.
+The worked cases let you practice judgment without a subscription. To finish a working product, use a coding agent that can edit your local copy or make the changes yourself. The optional calendar lab uses Node.js. The main project needs only a browser to run.
 
-[Research library](references/README.md)
+If you want an agent to tutor you, open a lesson and send it this request.
+
+> Ask me for one decision at a time. Let me predict the result before you explain it. Give one hint if I get stuck. Ask me what evidence would change my mind. Save the final answer until I’ve tried the exercise. Do not change files without my approval.
+
+[All lessons](CURRICULUM.md) · [Practice project](labs/board/README.md) · [Assessment](PROGRESS.md) · [Talks, courses, and sources](references/README.md) · [Writing a lesson](CONTRIBUTING.md)
