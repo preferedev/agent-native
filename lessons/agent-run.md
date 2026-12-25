@@ -63,4 +63,4 @@ The first investigation has taught you which part of the work is stable enough t
 
 [Anthropic on workflows and agents](https://www.anthropic.com/engineering/building-effective-agents) · [MIT’s agentic coding lecture](https://missing.csail.mit.edu/2026/agentic-coding/) · [A reusable handoff](../toolkit/handoff.md)
 
-[Next lesson · The second session forgot why](context.md)
+[Next lesson · One corrected file changes the verdict](reconcile.md)

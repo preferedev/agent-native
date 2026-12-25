@@ -65,4 +65,4 @@ Before connecting a real service, inspect the provider, account, requested opera
 
 [MCP architecture](https://modelcontextprotocol.io/docs/learn/architecture) · [Tool discovery and invocation](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) · [JSON Schema object fields](https://json-schema.org/understanding-json-schema/reference/object) · [Agent Skills specification](https://agentskills.io/specification)
 
-[Next lesson · One agent or three?](delegate.md)
+[Next lesson · Should an agent run the desk every morning?](workflow.md)

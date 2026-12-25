@@ -8,6 +8,8 @@ Choose the symptom closest to your problem. Before opening the explanation, name
 | --- | --- | --- |
 | [A calendar reminder is an hour late](../lessons/hour-late.md) | [Run the exporter](../labs/calendar/README.md) for two seasons. | What if the time is already wrong on the listing? |
 | [The assistant cites a retired rule](../lessons/search-trial.md) | [Rank eight policies](search/README.md) by word matches or embeddings. | The question has no supported answer. |
+| [Two contradictory policies tie](../lessons/modelcard.md) | [Compare the truncated input IDs](search/limit.py) with the uncut rules. | Move the decisive word to the beginning. |
+| [The totals agree after a correction](../lessons/reconcile.md) | [Compare two reports](requests/verify.py) against the same daily snapshots. | The desk allows requests to reopen. |
 | [One lookup appears on several calls](../lessons/context-cost.md) | [Count the supplied text](context/README.md) for the same three calls. | The selected passage answers yesterday’s question. |
 | [Both branches passed but the product broke](../lessons/combined-change.md) | [Replay two changes in a temporary repository](merge.py). | The catalog adds an unfamiliar state. |
 | [A paid workshop appears under Free](../lessons/follow-data.md) | [Compare two filters](../labs/board/findings.md) on the same records. | The organizer confirms the missing fee is zero. |

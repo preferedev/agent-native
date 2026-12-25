@@ -32,4 +32,4 @@ The launch post gives her a good reason to pause. A promise that the cloud provi
 
 If the founder offers an offline mode, a successful test with Wi-Fi turned off settles only part of the question. An app can queue uploads and send them when the laptop reconnects. That’s why a useful agent investigation would follow a synthetic recording through capture, storage, and reconnection before anyone trusts the app with real interviews.
 
-[Next lesson · Would you switch to the model with 98% accuracy?](evaluation.md)
+[Next lesson · Can the model see the word “never”?](modelcard.md)

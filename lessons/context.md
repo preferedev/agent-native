@@ -1,6 +1,6 @@
 # The second session forgot why
 
-[Course map](../CURRICULUM.md) · [Previous lesson](agent-run.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](reconcile.md)
 
 On Monday an agent correctly excluded unknown fees. On Friday a new session “simplifies” the code by assigning zero to every missing cost. The tests stay green.
 

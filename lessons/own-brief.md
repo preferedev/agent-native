@@ -8,7 +8,7 @@ Keep the first version small enough to hand to someone else. You’ll need it ag
 
 ## Find the last time something went wrong
 
-Ask someone to walk you through a recent task. If they normally use confidential material, ask them to invent a harmless example. Take notes with permission. Keep them outside your project folder.
+Use the [observation sheet](../toolkit/discovery.md) if useful. Ask someone to walk you through a recent task. If they normally use confidential material, ask them to invent a harmless example. Take notes with permission. Keep them outside your project folder.
 
 Try “What did you have to check twice?” Then watch the next action. Did they consult a second document, call someone, or redo work? What made the consequences matter? Ask them to show you an ordinary case that goes smoothly, too. That gives you a useful comparison.
 

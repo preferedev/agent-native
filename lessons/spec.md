@@ -1,6 +1,6 @@
 # A specification that survives the first exception
 
-[Course map](../CURRICULUM.md) · [Previous lesson](problem.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](evidence.md)
 
 At 10 in the morning the organizer says “Make a list of everyone who still owes us money.” At 4 in the afternoon your agent shows you an email campaign ready to send.
 

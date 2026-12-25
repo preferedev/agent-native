@@ -19,6 +19,7 @@ Work out what the person actually needs and how much authority the agent should 
 | --- | --- | --- |
 | [The tests passed. You missed the show.](lessons/hour-late.md) | Decision | Find the first wrong value before approving a rewrite. |
 | [Would you build the map?](lessons/problem.md) | Decision | Use evidence from a visitor to reject a plausible feature. |
+| [What would make you abandon the feature?](lessons/evidence.md) | Decision | Separate observations from assumptions and choose a cheaper way to test a proposal. |
 | [A specification that survives the first exception](lessons/spec.md) | Decision | Turn an ambiguous billing request into a specification with limits. |
 
 ## 02 · Models and evidence
@@ -33,6 +34,7 @@ Understand the difference between predicting an answer, looking up a fact, and r
 | [Which policy did the model receive?](lessons/retrieval.md) | Concept | Follow a policy through search, selection, and generation. |
 | [What if none of the search results answer the question?](lessons/search-trial.md) | Investigation | Compare keyword and embedding search, including an unanswerable question. |
 | [Who actually gets the recording?](lessons/decode-a-launch.md) | Concept | Trace a model across GitHub, Hugging Face, Replicate, and YC. |
+| [Can the model see the word “never”?](lessons/modelcard.md) | Investigation | Read a model card, trace usage rights, and reproduce the loss of a decisive word. |
 | [Would you switch to the model with 98% accuracy?](lessons/evaluation.md) | Decision | Read the errors behind a score and compare the cost of accepted work. |
 | [Can you afford a second attempt?](lessons/trials.md) | Decision | Choose between repeated attempts, consistent performance, and review cost. |
 
@@ -45,10 +47,12 @@ Keep control of the work when sessions get long, tools can act, and different ag
 | [The cheapest message can start an expensive run](lessons/brief.md) | Decision | Choose the context, budget, and stopping point for a change. |
 | [What can your agent see?](lessons/first-session.md) | Hands-on | Open an empty workspace and verify a local edit. |
 | [When should you interrupt an agent?](lessons/agent-run.md) | Investigation | Decide which tool call changed the evidence and when to stop. |
+| [One corrected file changes the verdict](lessons/reconcile.md) | Hands-on | Redirect an investigation and challenge a fresh session with changed evidence. |
 | [The second session forgot why](lessons/context.md) | Concept | Decide which information belongs in a chat, a file, or a test. |
 | [Why did one lookup cost three times?](lessons/context-cost.md) | Investigation | Measure repeated input and identify what a cheaper request leaves out. |
 | [How much access does this task need?](lessons/tools.md) | Decision | Separate a procedure from the permissions it needs. |
 | [What happens when you connect a tool?](lessons/connectors.md) | Concept | Follow one lookup across the host, connector, service and final answer. |
+| [Should an agent run the desk every morning?](lessons/workflow.md) | Decision | Choose which steps an agent may plan and which should run the same way every time. |
 | [One agent or three?](lessons/delegate.md) | Decision | Recognize work that can proceed independently. |
 | [Both branches passed. What did the merge break?](lessons/combined-change.md) | Investigation | Reproduce a clean Git merge that breaks a shared business rule. |
 

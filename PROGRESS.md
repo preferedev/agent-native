@@ -30,6 +30,7 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 
 - [ ] [The tests passed. You missed the show.](lessons/hour-late.md)
 - [ ] [Would you build the map?](lessons/problem.md)
+- [ ] [What would make you abandon the feature?](lessons/evidence.md)
 - [ ] [A specification that survives the first exception](lessons/spec.md)
 
 ### Models and evidence
@@ -40,6 +41,7 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 - [ ] [Which policy did the model receive?](lessons/retrieval.md)
 - [ ] [What if none of the search results answer the question?](lessons/search-trial.md)
 - [ ] [Who actually gets the recording?](lessons/decode-a-launch.md)
+- [ ] [Can the model see the word “never”?](lessons/modelcard.md)
 - [ ] [Would you switch to the model with 98% accuracy?](lessons/evaluation.md)
 - [ ] [Can you afford a second attempt?](lessons/trials.md)
 
@@ -48,10 +50,12 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 - [ ] [The cheapest message can start an expensive run](lessons/brief.md)
 - [ ] [What can your agent see?](lessons/first-session.md)
 - [ ] [When should you interrupt an agent?](lessons/agent-run.md)
+- [ ] [One corrected file changes the verdict](lessons/reconcile.md)
 - [ ] [The second session forgot why](lessons/context.md)
 - [ ] [Why did one lookup cost three times?](lessons/context-cost.md)
 - [ ] [How much access does this task need?](lessons/tools.md)
 - [ ] [What happens when you connect a tool?](lessons/connectors.md)
+- [ ] [Should an agent run the desk every morning?](lessons/workflow.md)
 - [ ] [One agent or three?](lessons/delegate.md)
 - [ ] [Both branches passed. What did the merge break?](lessons/combined-change.md)
 

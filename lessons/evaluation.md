@@ -1,6 +1,6 @@
 # Would you switch to the model with 98% accuracy?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](decode-a-launch.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](modelcard.md)
 
 You have one afternoon to decide which system will review the marketplace’s listings. An agent has run two versions against the same 100 descriptions. A person checked the answers beforehand. Ten events qualify as free. The other ninety require payment.
 

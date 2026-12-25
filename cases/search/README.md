@@ -41,3 +41,15 @@ In your disposable copy, change only the desk on â€œCan I keep my gear longer?â€
 Restore the desk. Add a new lost-tripod policy only if you can also write an expected answer and a case it should exclude. For example, a waiver for a damaged tripod tells you nothing about one that was lost.
 
 Restore the original JSON files before comparing scores. If you want to test a method beyond these examples, set aside new questions before changing the method. The sample is too small to rank search products.
+
+## When both policies look identical
+
+For [the input limit investigation](../../lessons/modelcard.md), include [limit.py](limit.py) beside the original comparison script. Use the same environment, tokenizer and model directory.
+
+```sh
+env/bin/python limit.py model
+```
+
+The constructed documents put opposing rules after a repeated paragraph. We measured lengths of 345 and 346 positions before truncation. With the 256-position limit, the two ID sequences matched exactly. The two rules alone yielded different inputs. The model ran locally on CPU. Rounded similarity scores can vary with the runtime. Input equality can be checked directly.
+
+To change the position of the rule, replace `prefix + rule` with `rule + prefix` in a copy. The equality check should stop the script before scoring. Return to the original file to reset.

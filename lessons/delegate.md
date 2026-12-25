@@ -1,6 +1,6 @@
 # One agent or three?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](connectors.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](workflow.md)
 
 You have a working filter. An agent proposes three workers. One will add a checkbox, another will change the price calculation, and a third will rewrite the board while the first two work.
 
