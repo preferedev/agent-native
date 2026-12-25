@@ -47,4 +47,4 @@ The same reasoning applies to an editor who lost access this morning. The next r
 
 [OWASP authorization guidance](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
 
-[Next lesson · What are you willing to put online?](release.md)
+[Next lesson · Why does the desk still have my ID?](lifecycle.md)

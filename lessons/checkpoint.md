@@ -1,6 +1,6 @@
 # Can you get back to the working version?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](architecture.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](query.md)
 
 Your area selector works. Your next change might break it. Before delegating that change, open the [starter](../labs/board/README.md) and pick Park Slope. Write down the two events you see.
 

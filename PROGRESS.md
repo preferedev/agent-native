@@ -62,6 +62,8 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 - [ ] [Why did Reset remember the hold?](lessons/state.md)
 - [ ] [Where did the save go?](lessons/request.md)
 - [ ] [When does a file stop being enough?](lessons/architecture.md)
+- [ ] [What does one row mean?](lessons/schema.md)
+- [ ] [Does showing twenty rows make the search cheap?](lessons/query.md)
 - [ ] [Can you get back to the working version?](lessons/checkpoint.md)
 - [ ] [What did the install change?](lessons/packages.md)
 - [ ] [Three pages, two copies, how many sheets?](lessons/sheets.md)
@@ -84,6 +86,7 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 - [ ] [Two confirmations, one camera](lessons/claims.md)
 - [ ] [The email was sent. The request timed out.](lessons/delivery.md)
 - [ ] [The draft is hidden. Who can read it?](lessons/permissions.md)
+- [ ] [Why does the desk still have my ID?](lessons/lifecycle.md)
 
 ### Release and ownership
 
@@ -92,6 +95,7 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 - [ ] [The new cover is live. Why do I still see the old one?](lessons/stale-release.md)
 - [ ] [The dashboard is green. Customers disagree.](lessons/signals.md)
 - [ ] [A good release breaks on Friday](lessons/ownership.md)
+- [ ] [The backup worked. Can the desk reopen?](lessons/restore.md)
 - [ ] [Would you authorize Friday’s reminders?](lessons/studio.md)
 
 ### Independent project

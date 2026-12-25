@@ -48,7 +48,7 @@ Use a disposable environment. Keep the actual release and real data out of the d
 3. Restore a separate known-good version using your saved files or version history. Run the original task again. Check the version identifier too.
 4. Explain what the restored version loses. If you restored the first release, the second request may still be outstanding.
 
-Rolling code back cannot retract a delivered message or necessarily restore data written in a changed format. If you used persistent storage, test with disposable records. Identify what would need separate recovery. Leave live recovery unverified unless you actually performed it.
+Rolling code back cannot retract a delivered message or necessarily restore data written in a changed format. If you used persistent storage, run a [recovery drill](../toolkit/recovery.md) with disposable records. Identify what would need separate recovery. Leave live recovery unverified unless you actually performed it.
 
 ## Ask for an independent review
 

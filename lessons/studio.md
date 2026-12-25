@@ -1,6 +1,6 @@
 # Would you authorize Friday’s reminders?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](ownership.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](restore.md)
 
 The studio from the [specification lesson](spec.md) is ready to pilot a private report. Maya has ten minutes before a staff meeting. She wants a shortlist she can trust.
 

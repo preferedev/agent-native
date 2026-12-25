@@ -1,6 +1,6 @@
 # What are you willing to put online?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](permissions.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](lifecycle.md)
 
 A friend wants to try your version of the [events board](../labs/board/README.md). Your agent offers to publish the whole project folder. It contains an interview transcript, an old copy of the board, and a file with a private key.
 

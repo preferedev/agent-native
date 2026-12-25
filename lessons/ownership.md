@@ -44,4 +44,4 @@ An organizer introduces optional donations. Someone requests a free listing for 
 
 [Git revert](https://git-scm.com/docs/git-revert) · [Assess your release](../PROGRESS.md)
 
-[Next lesson · Would you authorize Friday’s reminders?](studio.md)
+[Next lesson · The backup worked. Can the desk reopen?](restore.md)

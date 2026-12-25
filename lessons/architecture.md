@@ -59,4 +59,4 @@ For the original course board, a file is adequate. For reservations, the hard qu
 
 [PostgreSQL on constraints](https://www.postgresql.org/docs/current/ddl-constraints.html) · [How indexes affect reads and writes](https://www.postgresql.org/docs/current/indexes-intro.html) · [Related reading on data systems](../references/README.md)
 
-[Next lesson · Can you get back to the working version?](checkpoint.md)
+[Next lesson · What does one row mean?](schema.md)
