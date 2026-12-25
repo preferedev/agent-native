@@ -1,0 +1,10 @@
+# Research copies and private learner work
+*.[pP][dD][fF]
+*.epub
+/private/
+/progress.md
+/labs/practice/
+
+.env
+.env.*
+.DS_Store
