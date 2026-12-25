@@ -39,3 +39,7 @@ If you want an agent to tutor you, try this request.
 > Explain the idea in plain language and show how it affects a builder’s choices. If there’s a trade-off, let me think it through before giving your view. For hands-on work, help me verify the result. Ask before changing files.
 
 [Track your progress](PROGRESS.md) · [Independent review](lessons/studio.md) · [Writing a lesson](CONTRIBUTING.md)
+
+## License
+
+Lessons and teaching figures use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Code and examples use [MIT](LICENSES/MIT.txt). The brand is reserved. [Reuse and attribution](LICENSE.md)

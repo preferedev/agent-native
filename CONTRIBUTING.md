@@ -43,3 +43,7 @@ The repository includes the finished artwork. No design tools are needed for rea
 To regenerate the PNG files, supply the original local kit directory containing the fonts, logos, artwork, and color tokens. Use Node.js 22 or newer with `playwright-core` available and set `CHROME` to a Chromium executable if needed. Run `node tools/edition.cjs /path/to/kit`. Update the topic list when adding lessons. The course map sets their numbers. Keep the visual explanation available in the surrounding text or image description.
 
 The accounts lab intentionally ships a candidate that fails four checks. Run `node --test labs/studio/acceptance.mjs` to inspect them. Keep the original candidate intact.
+
+## Licensing contributions
+
+Only submit material you can license under the [project terms](LICENSE.md). Original educational content uses CC BY 4.0. Code and software examples use MIT. Keep third-party material under its own terms and link to the source.
