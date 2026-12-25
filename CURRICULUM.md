@@ -1,6 +1,6 @@
 # Course map
 
-[First lesson](lessons/hour-late.md) · [Optional notebook](PROGRESS.md) · [Case library](cases/README.md) · [Sources](references/README.md)
+[First lesson](lessons/hour-late.md) · [Optional notebook](PROGRESS.md) · [Case library](cases/README.md) · [Toolkit](toolkit/README.md) · [Sources](references/README.md)
 
 Start at the first lesson or choose a project. You can read the worked examples without installing software.
 
@@ -69,6 +69,7 @@ Follow a fact through a working product, then decide how much infrastructure the
 | [When does a file stop being enough?](lessons/architecture.md) | Decision | Compare static files, databases, indexes, and shared writes. |
 | [What does one row mean?](lessons/schema.md) | Decision | Translate a lending policy into relationships and predict which writes to reject. |
 | [Does showing twenty rows make the search cheap?](lessons/query.md) | Investigation | Read a query plan and weigh faster lookups against extra storage and maintenance. |
+| [Who pays when nobody opens the app?](lessons/costs.md) | Decision | Trace a hosted product from its domain to the services that bill for it. |
 | [Can you get back to the working version?](lessons/checkpoint.md) | Hands-on | Save a working version, inspect a diff, and undo an edit. |
 | [What did the install change?](lessons/packages.md) | Investigation | Inspect a real manifest and lockfile, then catch a test of yesterday’s build. |
 | [Three pages, two copies, how many sheets?](lessons/sheets.md) | Hands-on | Turn a print order into a function contract and test it independently. |
@@ -111,6 +112,7 @@ Deliver the product, recognize failures, and take responsibility for a second sy
 | [Is this preview safe to try?](lessons/preview.md) | Decision | Review a pull request, check the build, and identify what a preview can change. |
 | [The new cover is live. Why do I still see the old one?](lessons/stale-release.md) | Investigation | Distinguish a cached response from a missing or outdated release. |
 | [The dashboard is green. Customers disagree.](lessons/signals.md) | Concept | Distinguish a healthy request from a trustworthy report. |
+| [The old release no longer starts](lessons/migration.md) | Investigation | Run old and new code against one database before promising rollback. |
 | [A good release breaks on Friday](lessons/ownership.md) | Hands-on | Rehearse recovery and adapt a live feature to a change. |
 | [The backup worked. Can the desk reopen?](lessons/restore.md) | Investigation | Restore a real snapshot and reconcile a missing hold and a canceled ticket. |
 | [Would you authorize Friday’s reminders?](lessons/studio.md) | Decision | Audit the studio report, direct a repair, and set a release boundary. |

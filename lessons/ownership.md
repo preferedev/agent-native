@@ -1,6 +1,6 @@
 # A good release breaks on Friday
 
-[Course map](../CURRICULUM.md) · [Previous lesson](signals.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](migration.md)
 
 The board worked yesterday. Today, visitors report that every filter combination returns no matches. Your agent wants to rebuild the search feature.
 

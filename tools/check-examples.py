@@ -59,6 +59,7 @@ if __name__ == "__main__":
     baseline = run(sys.executable, "cases/search/compare.py")
     require("4 5 out of 7" in baseline and "F F expected no source" in baseline,
             "Check the search baseline.")
-    for case in ["cases/requests/verify.py", "cases/merge.py", "labs/equipment/claims.py", "cases/query.py", "cases/restore.py"]:
+    for case in ["cases/requests/verify.py", "cases/merge.py", "labs/equipment/claims.py", "cases/query.py",
+                 "cases/migration.py", "cases/restore.py"]:
         print(run(sys.executable, case))
     print(run("node", "cases/replies.mjs"))

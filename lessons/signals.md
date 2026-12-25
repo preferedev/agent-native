@@ -52,4 +52,4 @@ If the two versions read different moments of live data, the comparison may blam
 
 [Google SRE on monitoring](https://sre.google/sre-book/monitoring-distributed-systems/) · [How to use a canary release](https://sre.google/workbook/canarying-releases/)
 
-[Next lesson · A good release breaks on Friday](ownership.md)
+[Next lesson · The old release no longer starts](migration.md)

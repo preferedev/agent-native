@@ -36,7 +36,7 @@ For a public link, the following route uses GitHub Pages. You’ll need a GitHub
 
 This project can use static hosting because the browser reads public files. It makes no paid model requests. Check your host’s limits and any charges before adding storage, authentication, or a live feed.
 
-**Keep a release note.** Include the delivered version, who tried it, what passed, and what remains unknown. If you held the release, record what must change, then try again.
+**Keep a [release note](../toolkit/release.md).** Include the delivered version, who tried it, what passed, and what remains unknown. If you held the release, record what must change, then try again.
 
 [GitHub Pages publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 

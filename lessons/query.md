@@ -44,4 +44,4 @@ If most people browse across all areas in time order, the second index deserves 
 
 [SQLite query planning](https://www.sqlite.org/queryplanner.html) · [Reading query plans](https://www.sqlite.org/eqp.html) · [Progress callbacks](https://www.sqlite.org/c3ref/progress_handler.html)
 
-[Next lesson · Can you get back to the working version?](checkpoint.md)
+[Next lesson · Who pays when nobody opens the app?](costs.md)

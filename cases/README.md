@@ -20,6 +20,7 @@ Choose the symptom closest to your problem. Before opening the explanation, name
 | [The test passed against old output](../lessons/packages.md) | [Build a small page offline](build/README.md), then edit its input. | The new deadline is intentional. |
 | [Old search results reappear](../lessons/replies.md) | [Replay three replies](replies.mjs) in reverse order. | The oldest reply is an error. |
 | [A short page still scans the table](../lessons/query.md) | [Compare query plans](query.py) on 20,000 generated sessions. | Swap the order of the indexed columns. |
+| [The old version fails after rollback](../lessons/migration.md) | [Switch readers during a database change](migration.py). | The new value contains half hours. |
 | [The backup revives a canceled ticket](../lessons/restore.md) | [Restore a SQLite snapshot](restore.py) and inspect each hold. | Only a request receipt survives. |
 | [A published image looks old](../lessons/stale-release.md) | Inspect the browser experiment below. | The new address returns a 404. |
 | [The report recommends the wrong invoices](../lessons/studio.md) | [Review the billing candidate](../labs/studio/README.md) against the studio’s policy. | An earlier correct result is still visible after the feed goes stale. |

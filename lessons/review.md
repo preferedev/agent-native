@@ -56,6 +56,6 @@ Try her observation on this project. Suppose the first filter checks only entry 
 
 A review comment can be short. “If materials are unknown, will the email advertise the workshop as free? Show me that case.”
 
-[Related design principles](../references/README.md) · [GitHub’s review workflow](https://docs.github.com/en/get-started/using-github/github-flow)
+[Related design principles](../references/README.md) · [Change review sheet](../toolkit/change.md) · [GitHub’s review workflow](https://docs.github.com/en/get-started/using-github/github-flow)
 
 [Next lesson · All 42 tests passed. Which risk is left?](verification.md)

@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="lessons/hour-late.md"><strong>Start here</strong></a> &nbsp; · &nbsp;
-  <a href="CURRICULUM.md">58 lessons</a> &nbsp; · &nbsp;
+  <a href="CURRICULUM.md">60 lessons</a> &nbsp; · &nbsp;
   <a href="PROGRESS.md">Notebook</a>
 </p>
 
@@ -40,7 +40,7 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 
 ## Course map
 
-Eight parts, 58 lessons, five labs. Finish by building a product for someone else and handling their first change request.
+Eight parts, 60 lessons, five labs. Finish by building a product for someone else and handling their first change request.
 
 | Part | What you’ll learn |
 | :--- | :--- |
@@ -53,7 +53,7 @@ Eight parts, 58 lessons, five labs. Finish by building a product for someone els
 | [07 · Release and ownership](lessons/release.md) | Plan a rollout, spot a failure, and recover a working version. |
 | [08 · Independent project](lessons/own-brief.md) | Start with a real need, deliver your product, and defend a release decision. |
 
-[Full curriculum](CURRICULUM.md) · [Case library](cases/README.md) · [Field guide](references/field-guide.md) · [Model comparison](field-notes/2026-12-25.md)
+[Full curriculum](CURRICULUM.md) · [Toolkit](toolkit/README.md) · [Case library](cases/README.md) · [Field guide](references/field-guide.md) · [Model comparison](field-notes/2026-12-25.md)
 
 ## Projects
 

@@ -18,7 +18,7 @@ A dependency deserves the same review as a new feature. Ask what it does, what i
 
 Before showing the product to someone, ask what they need to notice first. In the tile example the learner might want a large photograph. A person standing in front of a shelf might need the drawer code large enough to read from an arm’s length away.
 
-Try two variations that give different answers to that question. Compare them with a long value and a missing one. Choose a version and explain the consequence for the next action. Check the layout at the width the person will actually use. Try the task with only a keyboard.
+Use an [interface review](../toolkit/interface.md) to record the comparison. Try two variations that give different answers to that question. Compare them with a long value and a missing one. Choose a version and explain the consequence for the next action. Check the layout at the width the person will actually use. Try the task with only a keyboard.
 
 ## Watch without coaching
 
@@ -35,7 +35,7 @@ Choose one change justified by that observation. If the product worked well, exp
 
 ## Review the change before releasing it
 
-Ask for the changed files and a summary of behavior. Check a relevant part of the diff against the brief. Look especially for a new permission, a weakened check or a change to the sample data. Record one decision you made about the agent’s work and the evidence behind it.
+Use the [change review](../toolkit/change.md) to track your evidence. Ask for the changed files and a summary of behavior. Check a relevant part of the diff against the brief. Look especially for a new permission, a weakened check or a change to the sample data. Record one decision you made about the agent’s work and the evidence behind it.
 
 Use the example you held back. Compare its expected result with the actual result. Include a negative case where the product should refuse, ask for clarification or show no match. Save the smallest example of a failure you encountered. Demonstrate the fix and repeat the original successful path.
 

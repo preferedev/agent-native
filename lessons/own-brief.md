@@ -45,7 +45,7 @@ Write your answer to these questions before asking the agent to propose features
 
 Try to give two people the examples without your answers. If they disagree about the intended result, resolve the rule before writing code. A disagreement can also mean that the product should display uncertainty.
 
-Use the [working brief](../toolkit/brief.md) if it helps. Record what you know separately from what you inferred.
+Use the [working brief](../toolkit/brief.md) and [architecture decision](../toolkit/architecture.md) if they help. Record what you know separately from what you inferred.
 
 ## Choose who does the work
 
