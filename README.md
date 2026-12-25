@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="lessons/hour-late.md"><strong>Start here</strong></a> &nbsp; · &nbsp;
-  <a href="CURRICULUM.md">47 lessons</a> &nbsp; · &nbsp;
+  <a href="CURRICULUM.md">50 lessons</a> &nbsp; · &nbsp;
   <a href="PROGRESS.md">Notebook</a>
 </p>
 
@@ -40,7 +40,7 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 
 ## Course map
 
-Eight parts, 47 lessons, five labs. Finish by building a product for someone else and handling their first change request.
+Eight parts, 50 lessons, five labs. Finish by building a product for someone else and handling their first change request.
 
 | Part | What you’ll learn |
 | :--- | :--- |

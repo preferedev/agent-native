@@ -1,6 +1,6 @@
 # The new cover is live. Why do I still see the old one?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](release.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](preview.md)
 
 You updated a course cover. The agent checked the latest commit and opened the published page in a fresh browser. Both show the new illustration. A returning reader still sees the old one.
 

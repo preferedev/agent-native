@@ -1,6 +1,6 @@
 # Three pages, two copies, how many sheets?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](checkpoint.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](packages.md)
 
 A print shop is preparing two copies of a three-page safety guide. The printer can print on both sides. Your agent estimates three sheets. The operator reaches for four.
 

@@ -63,6 +63,7 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 - [ ] [Where did the save go?](lessons/request.md)
 - [ ] [When does a file stop being enough?](lessons/architecture.md)
 - [ ] [Can you get back to the working version?](lessons/checkpoint.md)
+- [ ] [What did the install change?](lessons/packages.md)
 - [ ] [Three pages, two copies, how many sheets?](lessons/sheets.md)
 
 ### Design and engineering review
@@ -78,6 +79,7 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 ### Reliability and access
 
 - [ ] [Eight seconds for three answers](lessons/waiting.md)
+- [ ] [The right neighborhood, the wrong events](lessons/replies.md)
 - [ ] [Who gets the last seat?](lessons/last-seat.md)
 - [ ] [Two confirmations, one camera](lessons/claims.md)
 - [ ] [The email was sent. The request timed out.](lessons/delivery.md)
@@ -86,6 +88,7 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 ### Release and ownership
 
 - [ ] [What are you willing to put online?](lessons/release.md)
+- [ ] [Is this preview safe to try?](lessons/preview.md)
 - [ ] [The new cover is live. Why do I still see the old one?](lessons/stale-release.md)
 - [ ] [The dashboard is green. Customers disagree.](lessons/signals.md)
 - [ ] [A good release breaks on Friday](lessons/ownership.md)

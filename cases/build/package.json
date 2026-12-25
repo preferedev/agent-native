@@ -1,0 +1,11 @@
+{
+  "name": "course-desk",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test check.mjs"
+  },
+  "devDependencies": {
+    "desk-label": "file:./label"
+  }
+}

@@ -40,4 +40,4 @@ This project can use static hosting because the browser reads public files. It m
 
 [GitHub Pages publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-[Next lesson · The new cover is live. Why do I still see the old one?](stale-release.md)
+[Next lesson · Is this preview safe to try?](preview.md)

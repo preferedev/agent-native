@@ -64,6 +64,7 @@ Follow a fact through a working product, then decide how much infrastructure the
 | [Where did the save go?](lessons/request.md) | Concept | Locate a stale value in a browser, a response, or a published revision. |
 | [When does a file stop being enough?](lessons/architecture.md) | Decision | Compare static files, databases, indexes, and shared writes. |
 | [Can you get back to the working version?](lessons/checkpoint.md) | Hands-on | Save a working version, inspect a diff, and undo an edit. |
+| [What did the install change?](lessons/packages.md) | Investigation | Inspect a real manifest and lockfile, then catch a test of yesterday’s build. |
 | [Three pages, two copies, how many sheets?](lessons/sheets.md) | Hands-on | Turn a print order into a function contract and test it independently. |
 
 ## 05 · Design and engineering review
@@ -87,6 +88,7 @@ Reason about overlapping work, shared data, missing replies, and who can act.
 | Lesson | Format | Focus |
 | --- | --- | --- |
 | [Eight seconds for three answers](lessons/waiting.md) | Concept | Distinguish independent waits from real dependencies. |
+| [The right neighborhood, the wrong events](lessons/replies.md) | Investigation | Separate an empty result from an invalid response and a late reply. |
 | [Who gets the last seat?](lessons/last-seat.md) | Concept | Understand why two bookings can succeed for one seat. |
 | [Two confirmations, one camera](lessons/claims.md) | Investigation | Compare confirmations with the final record under two competing writes. |
 | [The email was sent. The request timed out.](lessons/delivery.md) | Concept | Handle an operation that may have succeeded before a timeout. |
@@ -99,6 +101,7 @@ Deliver the product, recognize failures, and take responsibility for a second sy
 | Lesson | Format | Focus |
 | --- | --- | --- |
 | [What are you willing to put online?](lessons/release.md) | Hands-on | Hand off a checked version and confirm that someone else can use it. |
+| [Is this preview safe to try?](lessons/preview.md) | Decision | Review a pull request, check the build, and identify what a preview can change. |
 | [The new cover is live. Why do I still see the old one?](lessons/stale-release.md) | Investigation | Distinguish a cached response from a missing or outdated release. |
 | [The dashboard is green. Customers disagree.](lessons/signals.md) | Concept | Distinguish a healthy request from a trustworthy report. |
 | [A good release breaks on Friday](lessons/ownership.md) | Hands-on | Rehearse recovery and adapt a live feature to a change. |

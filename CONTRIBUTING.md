@@ -48,6 +48,12 @@ The [print desk check](labs/print-desk/check.html) needs a learner’s local scr
 
 The accounts lab intentionally ships a candidate that fails four checks. Run `node --test labs/studio/acceptance.mjs` to inspect them. Keep the original candidate intact.
 
+### Reproduce the automated checks
+
+[Course checks](.github/workflows/course.yml) runs on main and pull requests. Run `python3 tools/check-examples.py` from the root with Python 3.10+, Git 2.28+, Node.js 22+ and npm 10+. It checks the intentional starter failures and runs the offline build in a temporary copy. The merge simulation uses a separate temporary repository.
+
+For the [browser checks](tools/check-browser.cjs), use Chrome or Chromium and Playwright Core 1.66.1. Set `CHROME` to your executable and `NODE_PATH` to the directory containing the installed library, as in the workflow. Run `node tools/check-browser.cjs` and `node cases/cache.cjs`. These checks cover selected interactions, file loading, and caching. Verify changed content and usability separately. The optional [embedding run](cases/search/README.md) and [token counts](cases/context/README.md) require their own setup.
+
 ## Illustrations
 
 Start each lesson with its title. Add a figure when it helps a reader follow a process or compare outcomes. Include the same information in the text or image description.

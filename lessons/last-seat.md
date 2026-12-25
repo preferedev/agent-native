@@ -1,6 +1,6 @@
 # Who gets the last seat?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](waiting.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](replies.md)
 
 Sketch night has one seat left. Maya and Leo tap **Reserve** on different phones. Both get a confirmation. The organizer has one chair.
 

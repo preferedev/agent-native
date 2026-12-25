@@ -53,4 +53,4 @@ Suppose one branch changes the price label and a second branch changes the filte
 
 [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) · [How Git records a reversal](https://git-scm.com/docs/git-revert)
 
-[Next lesson · Three pages, two copies, how many sheets?](sheets.md)
+[Next lesson · What did the install change?](packages.md)

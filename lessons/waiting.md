@@ -38,4 +38,4 @@ One more consequence of overlapping work is that results can arrive out of order
 
 [MDN on overlapping work and failures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all) · [MDN on checking responses](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 
-[Next lesson · Who gets the last seat?](last-seat.md)
+[Next lesson · The right neighborhood, the wrong events](replies.md)
