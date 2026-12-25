@@ -1,0 +1,10 @@
+[
+  {"desk":"camera","ask":"Camera returns after closing","source":"B"},
+  {"desk":"camera","ask":"Can I keep my gear longer?","source":"D"},
+  {"desk":"camera","ask":"How do I prove who I am at pickup?","source":"G"},
+  {"desk":"books","ask":"Book returns after closing","source":"C"},
+  {"desk":"books","ask":"Renew library books online","source":"H"},
+  {"desk":"camera","ask":"E-410","source":"E"},
+  {"desk":"camera","ask":"E-401","source":"F"},
+  {"desk":"camera","ask":"What is the fee for a lost tripod?","source":null}
+]

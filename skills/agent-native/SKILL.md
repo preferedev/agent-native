@@ -12,6 +12,7 @@ Work from the learner’s copy of the course. Open [the course map](../../CURRIC
 Use their stated goal. If they give none, open the calendar incident. If they ask for a particular topic, go straight to it. These shorter routes are optional.
 
 - **Understand the ecosystem.** Read [model and agent](../../lessons/model-agent.md), [a launch post](../../lessons/decode-a-launch.md), then [evaluation](../../lessons/evaluation.md).
+- **Investigate a wrong answer.** Trace [the policy](../../lessons/retrieval.md), compare [search results](../../lessons/search-trial.md), and ask what would justify saying the answer is unknown.
 - **Stop wasting runs.** Start with [the brief](../../lessons/brief.md), then [session handoffs](../../lessons/context.md) and [verification](../../lessons/verification.md).
 - **Start with an empty folder.** Try the [first session](../../lessons/first-session.md), [print desk](../../labs/print-desk/README.md), and [handoff investigation](../../lessons/handoff.md). Keep the original checker outside the working copy.
 - **Ship a first product.** Use [the visitor’s story](../../lessons/problem.md) and the [board](../../labs/board/README.md). Work through the checkpoint, design review, release, and recovery lessons in the map.

@@ -55,4 +55,4 @@ For the event board, the first question is cheaper still. Can organizers give yo
 
 [Google’s introduction to generalization](https://developers.google.com/machine-learning/crash-course/overfitting/generalization) · [How language models work](https://developers.google.com/machine-learning/crash-course/llm)
 
-[Next lesson · Who actually gets the recording?](decode-a-launch.md)
+[Next lesson · Why did it finish the sentence that way?](next-token.md)

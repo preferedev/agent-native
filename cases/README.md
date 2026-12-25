@@ -7,6 +7,8 @@ Choose the symptom closest to your problem. Before opening the explanation, name
 | What happened | Evidence you can inspect | Change one fact |
 | --- | --- | --- |
 | [A calendar reminder is an hour late](../lessons/hour-late.md) | [Run the exporter](../labs/calendar/README.md) for two seasons. | What if the time is already wrong on the listing? |
+| [The assistant cites a retired rule](../lessons/search-trial.md) | [Rank eight policies](search/README.md) by word matches or embeddings. | The question has no supported answer. |
+| [One lookup appears on several calls](../lessons/context-cost.md) | [Count the supplied text](context/README.md) for the same three calls. | The selected passage answers yesterday’s question. |
 | [A paid workshop appears under Free](../lessons/follow-data.md) | [Compare two filters](../labs/board/findings.md) on the same records. | The organizer confirms the missing fee is zero. |
 | [The operator ran out of paper](../lessons/handoff.md) | [Check the calculation](../labs/print-desk/README.md) separately from the form. | The estimate stays wrong after submitting again. |
 | [A published image looks old](../lessons/stale-release.md) | Inspect the browser experiment below. | The new address returns a 404. |

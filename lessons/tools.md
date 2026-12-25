@@ -1,6 +1,6 @@
 # How much access does this task need?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](context.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](context-cost.md)
 
 Maya wants the agent to explain why Tuesday’s reminder list is empty. The integration offers read access to invoices, permission to change customer records, and permission to send email. The setup screen has one convenient button for all three.
 

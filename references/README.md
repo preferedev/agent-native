@@ -10,6 +10,8 @@ The [case library](../cases/README.md) links the test inputs and observations to
 
 The [print desk experiment](../lessons/handoff.md) separates an arithmetic mistake from a stale interface. [MDN on number inputs](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/valueAsNumber) explains why a blank field needs its own check. [W3C on form feedback](https://www.w3.org/WAI/tutorials/forms/notifications/) covers how to communicate corrections.
 
+The [campus policy search](../cases/search/README.md) uses an original fictional collection. Compare the [original retrieval paper](https://arxiv.org/abs/2005.11401) with the [MiniLM model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2). Our experiment stops at retrieval. The [token counts](../cases/context/README.md) use that collection in fixed inputs. Only the tokenizer ran in the counting experiment.
+
 ## Talks with transcripts
 
 Each link starts near the relevant discussion. The transcripts live with their publishers. The exercises here apply the speaker’s ideas to a different project.

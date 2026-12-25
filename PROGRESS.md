@@ -21,14 +21,19 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 
 - [ ] [Did it open the file?](lessons/model-agent.md)
 - [ ] [What a model learns from examples](lessons/learning.md)
+- [ ] [Why did it finish the sentence that way?](lessons/next-token.md)
+- [ ] [Which policy did the model receive?](lessons/retrieval.md)
+- [ ] [What if none of the search results answer the question?](lessons/search-trial.md)
 - [ ] [Who actually gets the recording?](lessons/decode-a-launch.md)
 - [ ] [Would you switch to the model with 98% accuracy?](lessons/evaluation.md)
+- [ ] [Can you afford a second attempt?](lessons/trials.md)
 
 ### Directing agents
 
 - [ ] [The cheapest message can start an expensive run](lessons/brief.md)
 - [ ] [What can your agent see?](lessons/first-session.md)
 - [ ] [The second session forgot why](lessons/context.md)
+- [ ] [Why did one lookup cost three times?](lessons/context-cost.md)
 - [ ] [How much access does this task need?](lessons/tools.md)
 - [ ] [One agent or three?](lessons/delegate.md)
 

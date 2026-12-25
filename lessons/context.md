@@ -50,4 +50,4 @@ A useful check before resetting is to ask what evidence currently rules out the 
 
 [Repository instructions](https://agents.md/) · [Anthropic’s experience with work across sessions](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)
 
-[Next lesson · How much access does this task need?](tools.md)
+[Next lesson · Why did one lookup cost three times?](context-cost.md)

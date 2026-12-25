@@ -61,4 +61,4 @@ You now have a way to read a model launch. Find the question the score answers. 
 
 [Try a model comparison on the calendar bug](../field-notes/2026-12-25.md) · [Google on precision and recall](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall) · [How Anthropic evaluates agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
 
-[Next lesson · The cheapest message can start an expensive run](brief.md)
+[Next lesson · Can you afford a second attempt?](trials.md)

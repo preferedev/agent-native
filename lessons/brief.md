@@ -1,6 +1,6 @@
 # The cheapest message can start an expensive run
 
-[Course map](../CURRICULUM.md) · [Previous lesson](evaluation.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](trials.md)
 
 “Make the events app better” fits on one line. Your agent reads the whole project, installs a map library, and rewrites the homepage. It still lists a paid workshop under Free.
 

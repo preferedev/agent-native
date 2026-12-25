@@ -1,0 +1,10 @@
+[
+  {"id":"A","desk":"camera","current":false,"text":"Camera returns after closing go in the night drop beside the entrance."},
+  {"id":"B","desk":"camera","current":true,"text":"Hand camera kits to a staff member during opening hours. The unattended drop box has closed."},
+  {"id":"C","desk":"books","current":true,"text":"Book returns after closing go in the night drop beside the entrance."},
+  {"id":"D","desk":"camera","current":true,"text":"Loan extensions require approval before the due date. Contact the equipment desk."},
+  {"id":"E","desk":"camera","current":true,"text":"E-410 means the battery door is open. Close the latch before turning the unit on."},
+  {"id":"F","desk":"camera","current":true,"text":"E-401 means the memory card is full. Ask the equipment desk for a replacement card."},
+  {"id":"G","desk":"camera","current":true,"text":"Bring a photo ID to collect a reserved kit. The name must match the booking."},
+  {"id":"H","desk":"books","current":true,"text":"Renew library books online before the due date. You can keep them for two more weeks."}
+]

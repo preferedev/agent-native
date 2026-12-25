@@ -1,6 +1,6 @@
 # Who actually gets the recording?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](learning.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](search-trial.md)
 
 You open X and see this fictional launch post.
 

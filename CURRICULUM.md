@@ -29,8 +29,12 @@ Understand the difference between predicting an answer, looking up a fact, and r
 | --- | --- | --- |
 | [Did it open the file?](lessons/model-agent.md) | Concept | Identify what the model, tools, and workspace each contributed. |
 | [What a model learns from examples](lessons/learning.md) | Concept | Choose between a rule, better data, examples, and training. |
+| [Why did it finish the sentence that way?](lessons/next-token.md) | Concept | Explain why a plausible answer can invent an exception. |
+| [Which policy did the model receive?](lessons/retrieval.md) | Concept | Follow a policy through search, selection, and generation. |
+| [What if none of the search results answer the question?](lessons/search-trial.md) | Investigation | Compare keyword and embedding search, including an unanswerable question. |
 | [Who actually gets the recording?](lessons/decode-a-launch.md) | Concept | Trace a model across GitHub, Hugging Face, Replicate, and YC. |
 | [Would you switch to the model with 98% accuracy?](lessons/evaluation.md) | Decision | Read the errors behind a score and compare the cost of accepted work. |
+| [Can you afford a second attempt?](lessons/trials.md) | Decision | Choose between repeated attempts, consistent performance, and review cost. |
 
 ## 03 · Directing agents
 
@@ -41,6 +45,7 @@ Keep control of the work when sessions get long, tools can act, and different ag
 | [The cheapest message can start an expensive run](lessons/brief.md) | Decision | Choose the context, budget, and stopping point for a change. |
 | [What can your agent see?](lessons/first-session.md) | Hands-on | Open an empty workspace and verify a local edit. |
 | [The second session forgot why](lessons/context.md) | Concept | Decide which information belongs in a chat, a file, or a test. |
+| [Why did one lookup cost three times?](lessons/context-cost.md) | Investigation | Measure repeated input and identify what a cheaper request leaves out. |
 | [How much access does this task need?](lessons/tools.md) | Decision | Separate a procedure from the permissions it needs. |
 | [One agent or three?](lessons/delegate.md) | Decision | Recognize work that can proceed independently. |
 
