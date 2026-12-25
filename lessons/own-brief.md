@@ -2,7 +2,7 @@
 
 [Course map](../CURRICULUM.md) · [Previous lesson](studio.md)
 
-For your final project, find one person who has a recurring task and build something they can use. Start with an empty folder. Choose a problem outside the events board, print shop, calendar and billing examples. You can use a coding agent throughout.
+For your final project, find one person who has a recurring task and build something they can use. Start with an empty folder. Choose a problem outside the events board, print shop, equipment desk, calendar and billing examples. You can use a coding agent throughout.
 
 Keep the first version small enough to hand to someone else. You’ll need it again for a change you haven’t seen yet.
 

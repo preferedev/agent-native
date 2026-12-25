@@ -39,4 +39,4 @@ A builder who understands this can give a precise instruction in plain language.
 
 [MDN guide to JSON and structured data](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON)
 
-[Next lesson · Where did the save go?](request.md)
+[Next lesson · Why is the page empty?](page.md)

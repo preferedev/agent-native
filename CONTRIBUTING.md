@@ -37,6 +37,7 @@ The filename without its extension is the stable lesson ID. Keep it when editing
 
 ```sh
 python3 tools/check-course.py
+python3 tools/test-progress.py
 node --test labs/calendar/export.test.mjs
 node labs/calendar/preview.mjs
 ```

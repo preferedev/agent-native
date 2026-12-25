@@ -25,7 +25,7 @@ A repository is a project whose changes Git records. A workspace is the material
 
 ## A first session in an empty folder
 
-Use a local coding agent that can open a folder. If you have only a chat window, read the two reports below and decide which one you would accept.
+[New to project folders?](../START.md) Use a local coding agent that can open a folder. If you have only a chat window, read the two reports below and decide which one you would accept.
 
 1. Create a new folder named `print-desk` in a location you can find. Keep it outside the course and your other projects. Open that folder in your agent.
 2. Inspect its access settings. Choose the smallest available editing scope. Leave external integrations disconnected. A folder selection alone does not guarantee isolation.

@@ -1,6 +1,21 @@
 # My Agent Native notebook
 
-Use the checkboxes as bookmarks. You can finish a concept lesson without writing anything down. If you want a personal copy, put this page in your notes or save a copy as `progress.md` in the repository root. Git ignores that local filename. Keep private interviews and credentials out of your notes.
+Use the checkboxes as bookmarks. GitHub displays this shared template. It won’t save a personal checkmark here. Copy the list into your notes, or [download the course](START.md) and copy this file as `my-progress.md` beside the original. In your copy, replace `[ ]` with `[x]`. Git ignores that filename locally. A ZIP of the entire folder can still include it. Keep sensitive information elsewhere.
+
+<details>
+<summary>Optional local progress commands</summary>
+
+With Python 3.10 or later, run these from the course folder. The first command reports the first unchecked lesson in course order. The second marks a lesson and creates your copy if needed. The third undoes that mark.
+
+```sh
+python3 tools/progress.py
+python3 tools/progress.py done hour-late
+python3 tools/progress.py reopen hour-late
+```
+
+Use the filename from the lesson link without `.md`. Save and close your editor before changing a mark. The [script](tools/progress.py) works offline. If an update adds lessons, copy the missing rows from this template into your notebook. If you used an older local notebook, copy your progress into the new filename first. Keep a backup outside the checkout before replacing your course folder.
+
+</details>
 
 ## Resume here
 
@@ -43,6 +58,8 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 ### Software fundamentals
 
 - [ ] [Is an unknown price free?](lessons/follow-data.md)
+- [ ] [Why is the page empty?](lessons/page.md)
+- [ ] [Why did Reset remember the hold?](lessons/state.md)
 - [ ] [Where did the save go?](lessons/request.md)
 - [ ] [When does a file stop being enough?](lessons/architecture.md)
 - [ ] [Can you get back to the working version?](lessons/checkpoint.md)

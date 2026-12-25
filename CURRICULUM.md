@@ -59,6 +59,8 @@ Follow a fact through a working product, then decide how much infrastructure the
 | Lesson | Format | Focus |
 | --- | --- | --- |
 | [Is an unknown price free?](lessons/follow-data.md) | Concept | Read a record and follow it through state, conditions, and display. |
+| [Why is the page empty?](lessons/page.md) | Investigation | Locate a missing script, a missing stylesheet, and a wrong working copy. |
+| [Why did Reset remember the hold?](lessons/state.md) | Concept | Read a short JavaScript change and predict which record survives a reset. |
 | [Where did the save go?](lessons/request.md) | Concept | Locate a stale value in a browser, a response, or a published revision. |
 | [When does a file stop being enough?](lessons/architecture.md) | Decision | Compare static files, databases, indexes, and shared writes. |
 | [Can you get back to the working version?](lessons/checkpoint.md) | Hands-on | Save a working version, inspect a diff, and undo an edit. |

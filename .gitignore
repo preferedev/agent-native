@@ -3,6 +3,8 @@
 *.epub
 /private/
 /progress.md
+/my-progress.md
+/.bookmark-*
 /labs/practice/
 
 .env

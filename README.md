@@ -9,13 +9,13 @@
 
 <p align="center">
   <a href="lessons/hour-late.md"><strong>Start here</strong></a> &nbsp; · &nbsp;
-  <a href="CURRICULUM.md">45 lessons</a> &nbsp; · &nbsp;
+  <a href="CURRICULUM.md">47 lessons</a> &nbsp; · &nbsp;
   <a href="PROGRESS.md">Notebook</a>
 </p>
 
 **Agent Native** is a free, open-source course on directing coding agents. Learn to turn a user’s problem into a clear brief, give an agent the access it needs, and judge the result before you ship.
 
-No programming experience required. Learn at your own pace, right here on GitHub.
+No programming experience required. Learn at your own pace, right here on GitHub. [Open your first project](START.md).
 
 ## Your agent says it’s ready. Would you ship it?
 
@@ -40,7 +40,7 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 
 ## Course map
 
-Eight parts, 45 lessons, five labs. Finish by building a product for someone else and handling their first change request.
+Eight parts, 47 lessons, five labs. Finish by building a product for someone else and handling their first change request.
 
 | Part | What you’ll learn |
 | :--- | :--- |

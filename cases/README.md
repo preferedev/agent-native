@@ -11,6 +11,7 @@ Choose the symptom closest to your problem. Before opening the explanation, name
 | [One lookup appears on several calls](../lessons/context-cost.md) | [Count the supplied text](context/README.md) for the same three calls. | The selected passage answers yesterday’s question. |
 | [Both branches passed but the product broke](../lessons/combined-change.md) | [Replay two changes in a temporary repository](merge.py). | The catalog adds an unfamiliar state. |
 | [A paid workshop appears under Free](../lessons/follow-data.md) | [Compare two filters](../labs/board/findings.md) on the same records. | The organizer confirms the missing fee is zero. |
+| [Reset remembers an old hold](../lessons/state.md) | [Trace the object that changed](../labs/equipment/desk.js). | Only the list is copied. |
 | [The operator ran out of paper](../lessons/handoff.md) | [Check the calculation](../labs/print-desk/README.md) separately from the form. | The estimate stays wrong after submitting again. |
 | [A hold fails after the listing loads](../lessons/focus.md) | [Simulate a second borrower](../labs/equipment/README.md) and follow keyboard focus. | Two different kits are available. |
 | [Two people hold the same camera](../lessons/claims.md) | [Force the overlapping reads](../labs/equipment/claims.py) and compare replies with the saved holder. | The receipt fails after the claim. |

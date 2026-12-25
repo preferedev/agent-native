@@ -11,6 +11,8 @@ Work from the learner’s copy of the course. Open [the course map](../../CURRIC
 
 Use their stated goal. If they give none, open the calendar incident. If they ask for a particular topic, go straight to it. These shorter routes are optional.
 
+- **Open the files.** Use [the setup guide](../../START.md). Check the folder and three camera records before attempting changes.
+- **Review an interface.** Compare [two layouts](../../lessons/pickup.md), [follow focus](../../lessons/focus.md), and separate the local demo from [shared claims](../../lessons/claims.md).
 - **Understand the ecosystem.** Read [model and agent](../../lessons/model-agent.md), [a launch post](../../lessons/decode-a-launch.md), then [evaluation](../../lessons/evaluation.md).
 - **Investigate a wrong answer.** Trace [the policy](../../lessons/retrieval.md), compare [search results](../../lessons/search-trial.md), and ask what would justify saying the answer is unknown.
 - **Stop wasting runs.** Start with [the brief](../../lessons/brief.md), then [session handoffs](../../lessons/context.md) and [verification](../../lessons/verification.md).
@@ -34,4 +36,4 @@ Ask the learner to choose the user outcome and predict what should happen. Separ
 
 ## Finish or resume
 
-If asked to track progress in a local checkout, use the learner’s private `progress.md`. Start from [the notebook](../../PROGRESS.md) only when that private file is absent. Record only what they completed and the next decision. If no notebook is requested, a link to the next relevant lesson is enough. Do not commit personal notes.
+If asked to track progress in a local checkout, use the learner’s private `my-progress.md`. Start from [the notebook](../../PROGRESS.md) only when that private file is absent. Record only what they completed and the next decision. If no notebook is requested, a link to the next relevant lesson is enough. Do not commit personal notes.

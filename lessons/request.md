@@ -1,6 +1,6 @@
 # Where did the save go?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](follow-data.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](state.md)
 
 An organizer edits the price of Sketch night from $30 to $20. The page says “Saved.” On her phone, the listing still shows $30. The agent proposes clearing everyone’s browser cache.
 
