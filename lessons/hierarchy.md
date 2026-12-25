@@ -1,6 +1,6 @@
 # Which price will they remember?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](checkpoint.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](sheets.md)
 
 A designer gives you two versions of the same listing. Both contain the title, start time, location, admission fee, and mandatory materials fee. Only one makes it easy to decide whether to get on the bus.
 

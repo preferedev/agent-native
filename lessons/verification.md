@@ -55,4 +55,4 @@ A visitor needs the price rule to hold, the controls to work together, and the f
 
 [Playwright on user-visible behavior](https://playwright.dev/docs/best-practices) · [GitHub on continuous integration](https://docs.github.com/en/actions/get-started/continuous-integration)
 
-[Next lesson · Eight seconds for three answers](waiting.md)
+[Next lesson · All the calculations pass. Why is the tray short?](handoff.md)

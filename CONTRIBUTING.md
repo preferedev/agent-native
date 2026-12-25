@@ -6,6 +6,7 @@ Start with what the learner needs to understand or be able to do when directing 
 
 - **Concept.** If the obstacle is an unfamiliar idea, explain how it works and where it matters. A beginner can understand why a model needs a tool to read a local file without installing an agent. Finish when the idea is clear. No quiz, written answer, or lab is required.
 - **Decision.** If two choices look reasonable, show the trade-off. Give the learner the facts available to the builder, then explain which fact changes the choice. They can think it through without opening a project.
+- **Investigation.** Give the reader a symptom and observations. Ask which check would distinguish two plausible explanations. Separate measured results from fictional reports. Include a way to reproduce the observation and state the limits of the test.
 - **Hands-on.** If the learner needs to perform or verify an action, let them do it. A description of a rollback cannot tell them whether they can recover their own working version. Use a safe copy, explain what success looks like, and show how to reset.
 
 A lesson can combine these approaches. The map names the main one. Keep an example in the explanation when it makes an idea click. Add an exercise only when doing it would reveal something the example cannot. Mark extra experiments as optional.
@@ -41,6 +42,8 @@ node labs/calendar/preview.mjs
 ```
 
 The starter’s January test should pass while the July preview displays 19:00. That discrepancy is the exercise. Try the [board checks](labs/board/README.md) in a disposable copy. The starter only filters by area. Keep learner solutions outside the supplied starter files.
+
+The [print desk check](labs/print-desk/check.html) needs a learner’s local script. A missing script must never report success. In a disposable copy, compare the two rounding rules and browser sequences in the [handoff investigation](lessons/handoff.md).
 
 The accounts lab intentionally ships a candidate that fails four checks. Run `node --test labs/studio/acceptance.mjs` to inspect them. Keep the original candidate intact.
 

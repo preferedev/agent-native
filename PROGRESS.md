@@ -27,6 +27,7 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 ### Directing agents
 
 - [ ] [The cheapest message can start an expensive run](lessons/brief.md)
+- [ ] [What can your agent see?](lessons/first-session.md)
 - [ ] [The second session forgot why](lessons/context.md)
 - [ ] [How much access does this task need?](lessons/tools.md)
 - [ ] [One agent or three?](lessons/delegate.md)
@@ -37,6 +38,7 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 - [ ] [Where did the save go?](lessons/request.md)
 - [ ] [When does a file stop being enough?](lessons/architecture.md)
 - [ ] [Can you get back to the working version?](lessons/checkpoint.md)
+- [ ] [Three pages, two copies, how many sheets?](lessons/sheets.md)
 
 ### Design and engineering review
 
@@ -44,6 +46,7 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 - [ ] [A visitor has one hand free](lessons/design.md)
 - [ ] [Which change would you merge?](lessons/review.md)
 - [ ] [All 42 tests passed. Which risk is left?](lessons/verification.md)
+- [ ] [All the calculations pass. Why is the tray short?](lessons/handoff.md)
 
 ### Reliability and access
 

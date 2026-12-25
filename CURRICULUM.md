@@ -2,9 +2,13 @@
 
 [First lesson](lessons/hour-late.md) · [Optional notebook](PROGRESS.md) · [Sources](references/README.md)
 
-The events board is the product you can build. The studio report is a second case where mistakes have different consequences. You can read both cases without installing software.
+Start at the first lesson or choose a project. The worked examples require no software installation.
 
-**Concept** lessons explain how a system works. **Decision** lessons put you in the reviewer’s seat. **Hands-on** lessons share a single working copy. To do the project in one pass, start at [the checkpoint](lessons/checkpoint.md), then [review the design](lessons/design.md), [release](lessons/release.md), and [recover](lessons/ownership.md).
+- **Start with a blank folder.** Open a [first session](lessons/first-session.md), [build a print tool](lessons/sheets.md), then [investigate a stale result](lessons/handoff.md).
+- **Improve an existing product.** Start at [the checkpoint](lessons/checkpoint.md), then [review the design](lessons/design.md), [release](lessons/release.md), and [recover](lessons/ownership.md).
+- **Review someone else’s work.** Read the [studio policy](lessons/spec.md) before [auditing a billing report](lessons/studio.md).
+
+**Concept** lessons explain how a system works. **Decision** lessons put you in the reviewer’s seat. **Investigation** lessons ask you to explain a failure using evidence. **Hands-on** lessons let you change and verify a working product.
 
 ## 01 · Product judgment
 
@@ -34,6 +38,7 @@ Keep control of the work when sessions get long, tools can act, and different ag
 | Lesson | Format | Focus |
 | --- | --- | --- |
 | [The cheapest message can start an expensive run](lessons/brief.md) | Decision | Choose the context, budget, and stopping point for a change. |
+| [What can your agent see?](lessons/first-session.md) | Hands-on | Open an empty workspace and verify a local edit. |
 | [The second session forgot why](lessons/context.md) | Concept | Decide which information belongs in a chat, a file, or a test. |
 | [How much access does this task need?](lessons/tools.md) | Decision | Separate a procedure from the permissions it needs. |
 | [One agent or three?](lessons/delegate.md) | Decision | Recognize work that can proceed independently. |
@@ -48,6 +53,7 @@ Follow a fact through a working product, then decide how much infrastructure the
 | [Where did the save go?](lessons/request.md) | Concept | Locate a stale value in a browser, a response, or a published revision. |
 | [When does a file stop being enough?](lessons/architecture.md) | Decision | Compare static files, databases, indexes, and shared writes. |
 | [Can you get back to the working version?](lessons/checkpoint.md) | Hands-on | Save a working version, inspect a diff, and undo an edit. |
+| [Three pages, two copies, how many sheets?](lessons/sheets.md) | Hands-on | Turn a print order into a function contract and test it independently. |
 
 ## 05 · Design and engineering review
 
@@ -59,6 +65,7 @@ Judge the screen, the implementation, and the evidence offered for each.
 | [A visitor has one hand free](lessons/design.md) | Hands-on | Watch a visitor use the board and check the controls. |
 | [Which change would you merge?](lessons/review.md) | Decision | Predict how a new fee will affect two competing designs. |
 | [All 42 tests passed. Which risk is left?](lessons/verification.md) | Decision | Choose a check that will catch the actual failure. |
+| [All the calculations pass. Why is the tray short?](lessons/handoff.md) | Investigation | Reproduce a stale estimate and hand the evidence to a new agent. |
 
 ## 06 · Reliability and access
 

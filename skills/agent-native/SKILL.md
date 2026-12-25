@@ -13,6 +13,7 @@ Use their stated goal. If they give none, open the calendar incident. If they as
 
 - **Understand the ecosystem.** Read [model and agent](../../lessons/model-agent.md), [a launch post](../../lessons/decode-a-launch.md), then [evaluation](../../lessons/evaluation.md).
 - **Stop wasting runs.** Start with [the brief](../../lessons/brief.md), then [session handoffs](../../lessons/context.md) and [verification](../../lessons/verification.md).
+- **Start with an empty folder.** Try the [first session](../../lessons/first-session.md), [print desk](../../labs/print-desk/README.md), and [handoff investigation](../../lessons/handoff.md). Keep the original checker outside the working copy.
 - **Ship a first product.** Use [the visitor’s story](../../lessons/problem.md) and the [board](../../labs/board/README.md). Work through the checkpoint, design review, release, and recovery lessons in the map.
 - **Review a system you did not build.** Read the [studio specification](../../lessons/spec.md), [delivery](../../lessons/delivery.md), and [monitoring](../../lessons/signals.md). Finish with [Friday’s report](../../lessons/studio.md).
 
@@ -20,6 +21,7 @@ Use their stated goal. If they give none, open the calendar incident. If they as
 
 - **Concept.** Give the explanation in plain language. Follow one fact through the system and explain what it changes for a builder. End there if the learner understands. Avoid mandatory exercises.
 - **Decision.** Present the facts available at the decision. Give the learner a chance to choose before opening the worked answer. Explain a different reasonable choice and which assumption would justify it. If they ask for a direct answer, give it.
+- **Investigation.** Ask which observation would change the learner’s diagnosis. Offer the recorded results after a prediction. Distinguish those records from evidence about the learner’s copy.
 - **Hands-on.** Identify the working folder and the behavior to verify. Let the learner decide what to delegate. Show the evidence from the run. Say when a result is hypothetical or a check was skipped.
 
 Keep the original examples intact. The broken July exporter and the faulty studio candidate are intentional. Use a disposable copy for changes. Keep work local unless the learner explicitly authorizes an external action. Do not connect to live billing or messaging systems for these exercises.

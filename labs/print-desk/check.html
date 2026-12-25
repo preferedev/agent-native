@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Print desk calculation check</title>
+<style>
+  body { color-scheme: light dark; background: Canvas; color: CanvasText; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; font: 1rem/1.5 system-ui }
+  h1 { font-size: 1.5rem }
+  li { margin: .6rem 0; overflow-wrap: anywhere }
+</style>
+<h1>Print desk calculation check</h1>
+<p id="summary" role="status">Enable JavaScript to run the orders.</p>
+<ol id="orders"></ol>
+<script src="paper.js"></script>
+<script>
+(() => {
+  const summary = document.getElementById('summary')
+  if (typeof sheetsNeeded !== 'function') {
+    summary.textContent = 'Could not find sheetsNeeded. Put this file beside paper.js and check the function name and script errors.'
+    return
+  }
+  const orders = [
+    [3, 2, 'double', 4],
+    [4, 2, 'double', 4],
+    [1, 7, 'double', 7],
+    [7, 3, 'single', 21],
+    [999, 1000, 'double', 500000],
+    [1000, 1000, 'single', 1000000],
+    [0, 1, 'double', null],
+    [2, -1, 'single', null],
+    [3.5, 2, 'double', null],
+    [2, 1.5, 'single', null],
+    [1001, 1, 'single', null],
+    [1, 1001, 'double', null],
+    ['3', 2, 'double', null],
+    [4, '2', 'single', null],
+    [3, 2, 'booklet', null],
+    [null, 1, 'single', null],
+    [NaN, 1, 'double', null]
+  ]
+  const show = value => typeof value === 'string' ? JSON.stringify(value) : String(value)
+  let passed = 0
+  for (const [pages, copies, mode, expected] of orders) {
+    const row = document.createElement('li')
+    const input = [pages, copies, mode].map(show).join(', ')
+    try {
+      const actual = sheetsNeeded(pages, copies, mode)
+      const ok = actual === expected
+      if (ok) passed++
+      row.textContent = (ok ? 'Pass' : 'Fail') + ' · ' + input + ' · expected ' + show(expected) + ', got ' + show(actual)
+    } catch (error) {
+      row.textContent = 'Fail · ' + input + ' · ' + String(error)
+    }
+    document.getElementById('orders').append(row)
+  }
+  summary.textContent = passed + ' of ' + orders.length + ' calculation checks passed. Check the form separately.'
+})()
+</script>
+</html>

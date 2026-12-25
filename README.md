@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="lessons/hour-late.md"><strong>Start here</strong></a> &nbsp; · &nbsp;
-  <a href="CURRICULUM.md">27 lessons</a> &nbsp; · &nbsp;
+  <a href="CURRICULUM.md">30 lessons</a> &nbsp; · &nbsp;
   <a href="PROGRESS.md">Notebook</a>
 </p>
 
@@ -40,7 +40,7 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 
 ## Course map
 
-Seven parts, 27 lessons, three labs. Follow the sequence or go straight to a decision you’re facing.
+Seven parts, 30 lessons, four labs. Follow the sequence or go straight to a decision you’re facing.
 
 | Part | What you’ll learn |
 | :--- | :--- |
@@ -54,7 +54,11 @@ Seven parts, 27 lessons, three labs. Follow the sequence or go straight to a dec
 
 [Full curriculum](CURRICULUM.md) · [Field guide](references/field-guide.md) · [Model comparison](field-notes/2026-12-25.md)
 
-## Two projects, different stakes
+## Projects
+
+### [Start a print tool from an empty folder](labs/print-desk/README.md)
+
+Two copies of a three-page guide need four sheets when printed double-sided. Build a tool with an agent, run 17 checks in your browser, and investigate how a correct calculation can still mislead an operator.
 
 ### [Build an events board](labs/board/README.md)
 
@@ -64,7 +68,7 @@ A drawing class advertises free admission but requires $30 in materials. Should 
 
 A studio’s billing tool flags $3,100 in overdue invoices. A payment is pending, a customer disputes a charge, and the bank feed can go stale. Audit the report and decide which actions, if any, the agent should be allowed to take.
 
-The events board runs in a browser. The [calendar](labs/calendar/README.md) and [billing](labs/studio/README.md) labs use Node.js 22 or newer. Both include worked examples you can read without installing anything.
+The print desk and events board run in a browser. The [calendar](labs/calendar/README.md) and [billing](labs/studio/README.md) labs use Node.js 22 or newer. Both include worked examples you can read without installing anything.
 
 ## Bring your own agent
 

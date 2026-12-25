@@ -69,4 +69,4 @@ If you’re following the project, you can reuse the example brief. The [checkpo
 
 [Context management in practice](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) · [Codex guidance on task context](https://developers.openai.com/codex/learn/best-practices/)
 
-[Next lesson · The second session forgot why](context.md)
+[Next lesson · What can your agent see?](first-session.md)
