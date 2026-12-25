@@ -52,7 +52,7 @@ Rolling code back cannot retract a delivered message or necessarily restore data
 
 ## Ask for an independent review
 
-Give someone the [review sheet](../toolkit/review.md), the delivered version, safe example data and enough instructions to repeat a check. They should be able to evaluate a claim without access to the original agent conversation.
+If this is your first review, [practice on a fictional delivery](../cases/review.md). Give someone the [review sheet](../toolkit/review.md), the delivered version, safe example data and enough instructions to repeat a check. They should be able to evaluate a claim without access to the original agent conversation.
 
 The reviewer should ask you to explain one surprising result. If the product works but the reason is unclear, narrow the question. Trace the value, reproduce the observation, and explain what would change your mind. An assistant can help you investigate. Give your own decision after inspecting the evidence.
 

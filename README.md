@@ -40,7 +40,7 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 
 ## Course map
 
-Eight parts, 60 lessons, five labs. Finish by building a product for someone else and handling their first change request.
+Eight parts, 60 lessons, five labs. Finish by building a product for someone else, handling a change request, and proving you can recover a working version.
 
 | Part | What you’ll learn |
 | :--- | :--- |
@@ -88,7 +88,7 @@ Open the [tutor guide](skills/agent-native/SKILL.md) with your coding agent or p
 <details>
 <summary><strong>Choose a shorter route</strong></summary>
 
-- **New to the ecosystem** · [Models and tools](lessons/model-agent.md) · [GitHub, Hugging Face, and YC](lessons/decode-a-launch.md) · [Model selection](lessons/evaluation.md)
+- **New to the ecosystem** · [Models and tools](lessons/model-agent.md) · [GitHub, Hugging Face, and YC](lessons/decode-a-launch.md) · [Who runs the app?](references/ecosystem.md) · [Model selection](lessons/evaluation.md)
 - **Spending too much on retries** · [A better brief](lessons/brief.md) · [Token costs](lessons/context-cost.md) · [Compare runs](toolkit/trials.md)
 - **An assistant gives a wrong answer** · [How generation works](lessons/next-token.md) · [Which policy did it read?](lessons/retrieval.md) · [Search experiment](cases/search/README.md)
 - **Directing several agents** · [When to intervene](lessons/agent-run.md) · [Access review](toolkit/access.md) · [Parallel work](toolkit/parallel.md)

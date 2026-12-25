@@ -9,7 +9,7 @@ files = subprocess.check_output(
     ["git", "ls-files", "-z"], cwd=root, text=True
 ).strip("\0").split("\0")
 tracked = {root / name for name in files}
-docs = {p: p.read_text() for p in tracked if p.suffix == ".md"}
+docs = {p: p.read_text(encoding="utf-8") for p in tracked if p.suffix == ".md"}
 errors = []
 
 
@@ -54,6 +54,7 @@ for i, slug in enumerate(route):
     check(following == route[i+1:i+2], f"{slug}: check the next lesson")
 
 links = 0
+outgoing = {path: set() for path in docs}
 for path, text in docs.items():
     name = path.relative_to(root)
     check(len(re.findall(r"^(?:# |<h1\b)", text, re.M)) == 1, f"{name}: expected one title")
@@ -67,7 +68,21 @@ for path, text in docs.items():
         target = (path.parent / link.split("#")[0]).resolve()
         check(target in tracked or any(target in p.parents for p in tracked),
               f"{name}: missing link target {link}")
+        if target in docs:
+            outgoing[path].add(target)
+        elif target / "README.md" in docs:
+            outgoing[path].add(target / "README.md")
         links += 1
+
+pending = [root / "README.md"]
+reached = set()
+while pending:
+    page = pending.pop()
+    if page not in reached:
+        reached.add(page)
+        pending.extend(outgoing[page])
+for page in sorted(docs.keys() - reached):
+    errors.append(f"{page.relative_to(root)}: no route from README.md")
 
 if errors:
     raise SystemExit("\n".join(errors))

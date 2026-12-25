@@ -1,8 +1,16 @@
 # A field guide to an agent’s work
 
-[Course map](../CURRICULUM.md) · [Research library](README.md)
+[Course map](../CURRICULUM.md) · [Ecosystem guide](ecosystem.md) · [Toolkit](../toolkit/README.md) · [Research library](README.md)
 
 Use this page when an agent reports something and you need to know what the claim covers.
+
+## “I installed the project.”
+
+A **runtime** executes code. A **package manager** resolves and installs libraries. A **manifest** declares what the project needs. The **lockfile** records the chosen dependency tree, including **transitive dependencies** brought in by other packages. A **build** prepares the files that run or ship. The resulting files are **artifacts**.
+
+Ask what the installer executed, whether a fresh build ran, which artifact the tests opened and which files reached the visitor. A **development dependency** can influence the build even if it never runs on a visitor's device.
+
+[Reproduce a stale build](../cases/build/README.md)
 
 ## “I checked it.”
 
@@ -59,3 +67,42 @@ First identify the page, the exact resource address it selected and the revision
 | The response contains the right value but the screen is wrong | Check what updates the displayed state and whether a later action overwrote it. |
 
 [Reproduce a stale response](../lessons/stale-release.md) · [Compare other failures](../cases/README.md)
+
+## “The model needs better data.”
+
+| Which failure did you observe? | Likely place to look |
+| --- | --- |
+| Current rule never appears in search | **Ingestion** imports source material. An **index** helps retrieve it. Check source revision and eligibility. |
+| An exception disappeared | **Chunking** splits a document. **Truncation** cuts input to fit a limit. Inspect the actual text supplied. |
+| A related but irrelevant record wins | **Embeddings** represent text as vectors. A **reranker** can reorder candidates. Check permission, relevance and support separately. |
+| The model invents a deadline | **Generation** predicts text. Check the evidence, allow an unknown answer and evaluate refusals too. |
+| A benchmark looks better than real work | **Leakage** can expose test answers in development. Try a held-back case from another source or time period. |
+| A repeat mistake comes from a standing policy | **Fine-tuning** changes learned parameters. First ask whether a rule, a worked example or current source material would fix the error. |
+
+[Inspect a retrieval](../lessons/retrieval.md) · [Read a model card](../lessons/modelcard.md) · [Choose an evaluation](../lessons/evaluation.md)
+
+## “The API is working.”
+
+The **client** makes a request. The **server** handles it. An **endpoint** identifies an operation the service exposes. An HTTP **method** expresses the kind of request. A **status code** summarizes the response. **Headers** carry metadata. The **body** may contain data in a format such as JSON. A **schema** describes the expected structure. A **contract** also specifies what the values mean.
+
+A **timeout** means the caller stopped waiting. A **retry** starts another attempt. **Backoff** increases the pause between attempts. A **rate limit** constrains how fast requests can run. These details matter when a service may already have completed an action.
+
+[Separate a late reply from a failed one](../lessons/replies.md) · [Check before retrying a write](../lessons/delivery.md)
+
+## “The database looks healthy.”
+
+A **row** represents one record. A **primary key** identifies it. A **foreign key** refers to a key in another table or the same table. A **constraint** limits allowed data. A **join** matches rows across relations. A **query plan** tells you how the database intends to find a result.
+
+A **migration** changes stored structure or data. A **backfill** populates an added representation for existing records. A **snapshot** preserves a point in time. A **restore** recovers saved state. **Reconciliation** checks the result against other evidence and resolves gaps.
+
+Check the outcome the last customer was promised. A consistent snapshot can be too old.
+
+[Trace an active hold](../lessons/schema.md) · [Recover after a cancellation](../lessons/restore.md)
+
+## “The screen is finished.”
+
+**HTML** describes structure. The **DOM** is the live tree a browser maintains. **CSS** controls presentation. **JavaScript** can change the tree in response to an **event** such as a click. A **handler** is the function that responds. **State** is what the program currently remembers. A **render** turns that state into a visible result.
+
+**Focus** identifies where keyboard input goes. An **accessible name** identifies a control to assistive technology. A **status message** can announce a result without moving focus. **Reflow** lets content rearrange as available space changes. Check the task with a narrow window and follow what happens when the action fails.
+
+[Trace a page](../lessons/page.md) · [Test keyboard feedback](../lessons/focus.md) · [Observe a person](../toolkit/interface.md)

@@ -4,6 +4,8 @@
 
 Use this sheet to review a small product built with an agent. The builder supplies a version, safe data, a task and instructions for opening it. Keep the original chat private. Agree on whether the proposed release is local, a private pilot or public.
 
+[Practice on a fictional label printer](../cases/review.md) if you want to compare a decision before reviewing a real project.
+
 ## For the reviewer
 
 Try the original task without help. Write down the first moment you needed an explanation. Choose one realistic change the builder has not seen. Before asking for an edit, record the outcome you expect and one existing behavior that must survive. If the request is unsafe or impractical, agree on a smaller variation.
@@ -14,8 +16,8 @@ Use three evidence states. **Observed** means you saw a demonstration or repeate
 | --- | --- |
 | Who had the problem? | A specific observation, a useful outcome and one feature left out for a reason. |
 | Where does this value come from? | A trace through an input, a decision in the implementation and a visible result. |
-| What did the model know? | A distinction between supplied facts, tool observations and guesses. One example where the builder checked an agent’s claim. |
-| What did you let the agent do? | A boundary, a decision about an edit and a fresh session that could resume from the handoff. |
+| What did the model know? | A distinction between supplied facts, tool observations and guesses. Give the builder an unfamiliar input and ask them to check one agent claim against an independent source. |
+| What did you let the agent do? | A boundary, an occasion when the builder redirected or stopped a run, and a fresh session that resumed from the handoff. |
 | How did someone use the interface? | An uncoached attempt, a design decision justified by what happened and a keyboard check. |
 | Why this design? | Where data lives, who can access it, a simpler alternative and a requirement that would change the choice. |
 | What could still be wrong? | A relevant diff, a dependency decision, a reproduced failure, a fresh input and a check that would catch a regression. |

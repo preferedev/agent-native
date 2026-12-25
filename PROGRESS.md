@@ -110,6 +110,17 @@ Use the filename from the lesson link without `.md`. Save and close your editor 
 - [ ] [Give someone the controls](lessons/first-release.md)
 - [ ] [Take the next request without starting over](lessons/next-release.md)
 
+## What can I decide on my own?
+
+Pick a situation outside the project you just practiced. Before opening a worked answer, predict the next action and the fact that would change your mind.
+
+- [A correction arrives after the agent closed the issue.](lessons/reconcile.md) What would make you reopen it?
+- [A model ranks opposite policies equally.](lessons/modelcard.md) Which input would you inspect?
+- [A backup passes every structural check.](lessons/restore.md) Which promise might still be broken?
+- [A revised label printer is ready for review.](cases/review.md) What can you approve today?
+
+These are rehearsals. Keep the independent assessment for an unfamiliar change someone else chooses.
+
 ## Before you ship the events board
 
 Ask a peer to review the working version and the evidence. An agent can help run checks. Keep your own release decision.

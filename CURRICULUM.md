@@ -2,12 +2,14 @@
 
 [First lesson](lessons/hour-late.md) · [Optional notebook](PROGRESS.md) · [Case library](cases/README.md) · [Toolkit](toolkit/README.md) · [Sources](references/README.md)
 
-Start at the first lesson or choose a project. You can read the worked examples without installing software.
+Start at the first lesson or choose a project. You can read the worked examples without installing software. Use [the setup guide](START.md) when you want to run one.
 
+- **Learn the ecosystem.** Trace [a coding agent](lessons/model-agent.md), [a model launch](lessons/decode-a-launch.md) and [the services behind an app](references/ecosystem.md).
 - **Start with a blank folder.** Open a [first session](lessons/first-session.md), [build a print tool](lessons/sheets.md), then [investigate a stale result](lessons/handoff.md).
+- **Try a design review.** Compare [two camera listings](lessons/pickup.md), follow [keyboard focus](lessons/focus.md), then try [two simultaneous holds](lessons/claims.md).
 - **Improve an existing product.** Start at [the checkpoint](lessons/checkpoint.md), then [review the design](lessons/design.md), [release](lessons/release.md), and [recover](lessons/ownership.md).
 - **Build your own product.** Start with an [independent brief](lessons/own-brief.md) and find a [reviewer](toolkit/review.md).
-- **Review someone else’s work.** Read the [studio policy](lessons/spec.md) before [auditing a billing report](lessons/studio.md).
+- **Review someone else’s work.** Read the [studio policy](lessons/spec.md) before [auditing a billing report](lessons/studio.md). Practice an [independent review](cases/review.md).
 
 **Concept** lessons explain how a system works. **Decision** lessons put you in the reviewer’s seat. **Investigation** lessons ask you to explain a failure using evidence. **Hands-on** lessons let you change and verify a working product.
 

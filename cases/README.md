@@ -13,6 +13,7 @@ Choose the symptom closest to your problem. Before opening the explanation, name
 | [One lookup appears on several calls](../lessons/context-cost.md) | [Count the supplied text](context/README.md) for the same three calls. | The selected passage answers yesterday’s question. |
 | [Both branches passed but the product broke](../lessons/combined-change.md) | [Replay two changes in a temporary repository](merge.py). | The catalog adds an unfamiliar state. |
 | [A paid workshop appears under Free](../lessons/follow-data.md) | [Compare two filters](../labs/board/findings.md) on the same records. | The organizer confirms the missing fee is zero. |
+| [The page has a heading but no records](../lessons/page.md) | [Remove one resource at a time](../labs/equipment/README.md) in a practice copy. | The script loads but stops on an error. |
 | [Reset remembers an old hold](../lessons/state.md) | [Trace the object that changed](../labs/equipment/desk.js). | Only the list is copied. |
 | [The operator ran out of paper](../lessons/handoff.md) | [Check the calculation](../labs/print-desk/README.md) separately from the form. | The estimate stays wrong after submitting again. |
 | [A hold fails after the listing loads](../lessons/focus.md) | [Simulate a second borrower](../labs/equipment/README.md) and follow keyboard focus. | Two different kits are available. |
@@ -24,6 +25,7 @@ Choose the symptom closest to your problem. Before opening the explanation, name
 | [The backup revives a canceled ticket](../lessons/restore.md) | [Restore a SQLite snapshot](restore.py) and inspect each hold. | Only a request receipt survives. |
 | [A published image looks old](../lessons/stale-release.md) | Inspect the browser experiment below. | The new address returns a 404. |
 | [The report recommends the wrong invoices](../lessons/studio.md) | [Review the billing candidate](../labs/studio/README.md) against the studio’s policy. | An earlier correct result is still visible after the feed goes stale. |
+| [The revised label printer still prints a blank bin](review.md) | Apply the [assessment](../toolkit/review.md) to a fictional delivery. | The printer is disconnected for a rehearsal. |
 
 ## Reproduce the cover experiment
 

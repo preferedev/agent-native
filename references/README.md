@@ -12,6 +12,10 @@ The [print desk experiment](../lessons/handoff.md) separates an arithmetic mista
 
 The [campus policy search](../cases/search/README.md) uses an original fictional collection. Compare the [original retrieval paper](https://arxiv.org/abs/2005.11401) with the [MiniLM model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2). Our experiment stops at retrieval. The [token counts](../cases/context/README.md) use that collection in fixed inputs. Only the tokenizer ran in the counting experiment.
 
+For an example with identical model inputs, [compare the full and truncated policies](../lessons/modelcard.md). For a disagreement after an agent handoff, [compare the corrected export](../lessons/reconcile.md). The model trial uses local weights. The handoff uses authored files and asks you to bring your own agent.
+
+The [equipment desk](../labs/equipment/README.md) separates a browser simulation from a real SQLite race. Three other database experiments trace [index choices](../lessons/query.md), [old and new readers](../lessons/migration.md), and [recovery from a snapshot](../lessons/restore.md). The latter two draw on [Stripe’s online migrations](https://stripe.com/blog/online-migrations) and [GitLab’s database incident](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/). Each lesson identifies the differences between the demonstration and a live service.
+
 ## Talks with transcripts
 
 Each link starts near the relevant discussion. The transcripts live with their publishers. The exercises here apply the speaker’s ideas to a different project.
@@ -36,6 +40,7 @@ For new talks, browse [AI Engineer on YouTube](https://www.youtube.com/@aiDotEng
 
 ## Research behind the practice tasks
 
+- [Anthropic’s study of coding assistants and learning](https://www.anthropic.com/research/AI-assistance-coding-skills) measured developers learning an unfamiliar library. It motivates asking for an explanation before accepting a patch. It did not evaluate beginner outcomes in this course.
 - [Cloudflare’s July 2019 incident report](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/) describes deployment scope, performance, and recovery. The [board outage](../lessons/ownership.md) is a separate fictional exercise.
 - [Anthropic’s multi-agent research report](https://www.anthropic.com/engineering/multi-agent-research-system) describes where independent searches helped and how much extra work they required. Its results concern that system. A small coding project has different trade-offs.
 - [GOV.UK usability research](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing), [W3C form labels](https://www.w3.org/WAI/tutorials/forms/labels/), and [W3C reflow guidance](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) support the [hands-on design review](../lessons/design.md).
