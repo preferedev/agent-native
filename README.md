@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="lessons/hour-late.md"><strong>Start here</strong></a> &nbsp; · &nbsp;
-  <a href="CURRICULUM.md">31 lessons</a> &nbsp; · &nbsp;
+  <a href="CURRICULUM.md">34 lessons</a> &nbsp; · &nbsp;
   <a href="PROGRESS.md">Notebook</a>
 </p>
 
@@ -40,7 +40,7 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 
 ## Course map
 
-Seven parts, 31 lessons, four labs. Follow the sequence or go straight to a decision you’re facing.
+Eight parts, 34 lessons, four labs. Finish by building a product for someone else and handling their first change request.
 
 | Part | What you’ll learn |
 | :--- | :--- |
@@ -48,13 +48,16 @@ Seven parts, 31 lessons, four labs. Follow the sequence or go straight to a deci
 | [02 · Models and evidence](lessons/model-agent.md) | Read a tool call, decode a launch post, and see past a benchmark. |
 | [03 · Directing agents](lessons/brief.md) | Manage context, costs, permissions, and parallel work. |
 | [04 · Software fundamentals](lessons/follow-data.md) | Trace a request, choose storage, and recover a working version. |
-| [05 · Design and review](lessons/hierarchy.md) | Critique an interface, inspect a change, and challenge a passing test. |
+| [05 · Design and engineering review](lessons/hierarchy.md) | Critique an interface, inspect a change, and challenge a passing test. |
 | [06 · Reliability and access](lessons/waiting.md) | Reason about slow requests, double bookings, and private data. |
 | [07 · Release and ownership](lessons/release.md) | Plan a rollout, spot a failure, and recover a working version. |
+| [08 · Independent project](lessons/own-brief.md) | Start with a real need, deliver your product, and defend a release decision. |
 
 [Full curriculum](CURRICULUM.md) · [Case library](cases/README.md) · [Field guide](references/field-guide.md) · [Model comparison](field-notes/2026-12-25.md)
 
 ## Projects
+
+The print desk and events board run in a browser. The [calendar](labs/calendar/README.md) and [billing](labs/studio/README.md) labs use Node.js 22 or newer. Both include worked examples you can read without installing anything.
 
 ### [Start a print tool from an empty folder](labs/print-desk/README.md)
 
@@ -68,7 +71,9 @@ A drawing class advertises free admission but requires $30 in materials. Should 
 
 A studio’s billing tool flags $3,100 in overdue invoices. A payment is pending, a customer disputes a charge, and the bank feed can go stale. Audit the report and decide which actions, if any, the agent should be allowed to take.
 
-The print desk and events board run in a browser. The [calendar](labs/calendar/README.md) and [billing](labs/studio/README.md) labs use Node.js 22 or newer. Both include worked examples you can read without installing anything.
+### [Build your own product](lessons/own-brief.md)
+
+Start with an empty folder and a problem you observed. Use the [working brief](toolkit/brief.md), [session handoff](toolkit/handoff.md), and [independent review sheet](toolkit/review.md) here or in your next project.
 
 ## Bring your own agent
 

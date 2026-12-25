@@ -60,7 +60,7 @@ We ran the [original check page](../labs/print-desk/check.html) in Chromium 155 
 
 | Rule | Checks passed | Failed orders, given as pages per copy and copies |
 | --- | ---: | --- |
-| Round up after combining all copies | 14 of 17 | 3 and 2, 1 and 7, 999 and 1,000 |
+| Round up after combining all copies | 14 of 17 | 3 × 2, 1 × 7, 999 × 1,000 |
 | Round up each copy before multiplying | 17 of 17 | None in this set |
 
 Both forms in the earlier table used the second rule. We changed only whether the form responded to edits. The test counted displayed text after keyboard actions. We did not observe a real print operator, measure model performance or establish that every browser behaves identically.

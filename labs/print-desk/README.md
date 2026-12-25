@@ -14,7 +14,7 @@ Copy the text below into your session. Review the proposed example before you au
 
 > Build a local paper estimator for a print counter. Before editing, show an example that would expose an incorrect double-sided estimate. Wait for my review.
 >
-> Use only index.html and paper.js. The page must work when opened directly from disk. Use a classic script, no imports. Keep the calculation independent of the page. No document upload, storage, network, packages or publishing.
+> Use only index.html and paper.js. The page must work when opened directly from disk. Use a classic script, no imports. Keep the form and its event handlers in index.html. Put only the calculation in paper.js so it can run on a page without a form. No document upload, storage, network, packages or publishing.
 >
 > In paper.js define a top-level function named sheetsNeeded(pages, copies, mode). Pages per copy and copies must each be whole numbers between 1 and 1,000 inclusive. Accept only the strings "single" and "double" for mode. Return the total sheet count as a number. Return null for invalid arguments, including numeric strings. Use that same function on the page.
 >
@@ -39,7 +39,7 @@ Try leaving the page count empty, entering a fraction and entering 1,001 copies.
 
 1. Make a disposable copy of the finished folder. Keep it separate from the agent’s workspace.
 2. Copy the original [check.html](check.html) from the downloaded course beside `paper.js` in that disposable copy. If you only have GitHub open, use **Download raw file** on the file page. Open only local files you have reviewed.
-3. Open `check.html` in a browser. You should see a count and a row for each order. A missing function produces instructions instead of a pass. Check that the file is named `paper.js` and declares the function outside any page event handler.
+3. Open `check.html` in a browser. You should see a count and a row for each order. If you downloaded the check separately, open it only after you have saved it beside the script. A missing function produces instructions instead of a pass. Check that the file is named `paper.js` and declares the function outside any page event handler.
 4. If a row fails, give the agent the inputs, expected answer and actual answer. Keep the original check separate. After a repair, make a fresh test copy and repeat.
 
 The check runs the supplied script in your browser. It tests example inputs, including invalid ones. It cannot determine whether the page calls the function, whether someone can use the interface or whether the folder is safe to share.

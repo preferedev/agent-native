@@ -63,7 +63,13 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 - [ ] [A good release breaks on Friday](lessons/ownership.md)
 - [ ] [Would you authorize Friday’s reminders?](lessons/studio.md)
 
-## When you’re ready to ship
+### Independent project
+
+- [ ] [What will you build without a starter?](lessons/own-brief.md)
+- [ ] [Give someone the controls](lessons/first-release.md)
+- [ ] [Take the next request without starting over](lessons/next-release.md)
+
+## Before you ship the events board
 
 Ask a peer to review the working version and the evidence. An agent can help run checks. Keep your own release decision.
 
@@ -80,5 +86,17 @@ If a critical check fails, hold the release. Record the reason and the smallest 
 ## Can I apply this to a different product?
 
 Revisit [the studio case](lessons/studio.md). Explain why the report can look right while using stale information, identify who should be on the shortlist, and distinguish permission to recommend a contact from permission to send a message. The optional [offline checks](labs/studio/README.md) give you a way to challenge the proposed repair.
+
+## My independent product
+
+Keep private evidence outside the public project. For each entry, record a version and one observation. Mark a missing trial as open.
+
+- [ ] I observed a task and wrote a [brief](toolkit/brief.md) for my own product.
+- [ ] I traced one value and reviewed an agent’s change.
+- [ ] Another person tried the delivered version. I recorded what needed a hint.
+- [ ] A fresh session resumed from my [handoff](toolkit/handoff.md).
+- [ ] I checked an unexpected change and an original behavior.
+- [ ] I reproduced a failure in a copy, restored a known version and checked it.
+- [ ] A reviewer used the [evidence sheet](toolkit/review.md). I recorded their decision and any open questions.
 
 [Return to the course map](CURRICULUM.md)

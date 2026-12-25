@@ -65,4 +65,4 @@ A good recommendation distinguishes what you verified from what remains outside 
 
 This is an example of a defensible recommendation if those checks passed. You can also hold the pilot if the evidence is incomplete. A polished report is a poor reason to expand what the agent is allowed to do.
 
-[Review your own product](../PROGRESS.md) · [Return to the field guide](../README.md)
+[Next lesson · What will you build without a starter?](own-brief.md)

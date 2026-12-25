@@ -2,10 +2,11 @@
 
 [First lesson](lessons/hour-late.md) · [Optional notebook](PROGRESS.md) · [Case library](cases/README.md) · [Sources](references/README.md)
 
-Start at the first lesson or choose a project. The worked examples require no software installation.
+Start at the first lesson or choose a project. You can read the worked examples without installing software.
 
 - **Start with a blank folder.** Open a [first session](lessons/first-session.md), [build a print tool](lessons/sheets.md), then [investigate a stale result](lessons/handoff.md).
 - **Improve an existing product.** Start at [the checkpoint](lessons/checkpoint.md), then [review the design](lessons/design.md), [release](lessons/release.md), and [recover](lessons/ownership.md).
+- **Build your own product.** Start with an [independent brief](lessons/own-brief.md) and find a [reviewer](toolkit/review.md).
 - **Review someone else’s work.** Read the [studio policy](lessons/spec.md) before [auditing a billing report](lessons/studio.md).
 
 **Concept** lessons explain how a system works. **Decision** lessons put you in the reviewer’s seat. **Investigation** lessons ask you to explain a failure using evidence. **Hands-on** lessons let you change and verify a working product.
@@ -90,8 +91,14 @@ Deliver the product, recognize failures, and take responsibility for a second sy
 | [A good release breaks on Friday](lessons/ownership.md) | Hands-on | Rehearse recovery and adapt a live feature to a change. |
 | [Would you authorize Friday’s reminders?](lessons/studio.md) | Decision | Audit the studio report, direct a repair, and set a release boundary. |
 
-## Independent review
+## 08 · Independent project
 
-When you can explain, change, and recover your own product, try [Friday’s accounts report](lessons/studio.md). The [offline case files](labs/studio/README.md) include a plausible implementation with faulty business rules. Judge the report before inspecting its code.
+Start with a problem from someone outside the course. Build and deliver a small product, then take a change request without relying on your original conversation.
 
-[Calendar lab](labs/calendar/README.md) · [Events board](labs/board/README.md) · [Assessment](PROGRESS.md) · [Model comparison](field-notes/2026-12-25.md)
+| Lesson | Format | Focus |
+| --- | --- | --- |
+| [What will you build without a starter?](lessons/own-brief.md) | Hands-on | Discover a recurring task and define an independent product. |
+| [Give someone the controls](lessons/first-release.md) | Hands-on | Direct an agent, observe someone using the result, and deliver a reviewed version. |
+| [Take the next request without starting over](lessons/next-release.md) | Hands-on | Respond to a new constraint, recover a working copy, and defend a release decision. |
+
+[Working brief](toolkit/brief.md) · [Session handoff](toolkit/handoff.md) · [Independent review](toolkit/review.md) · [Model comparison](field-notes/2026-12-25.md)

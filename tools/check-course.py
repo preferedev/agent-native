@@ -31,9 +31,23 @@ check(route == notes, "Notebook and map have different lesson orders.")
 
 home = docs[root / "README.md"]
 check(f">{len(route)} lessons</a>" in home, "Update the lesson count on the cover.")
+parts = re.findall(r"^## (\d+ · .+)$", docs[root / "CURRICULUM.md"], re.M)
+cover_parts = re.findall(r"^\| \[(\d+ · [^]]+)\]\(lessons/([\w-]+)\.md\)", home, re.M)
+sections = re.split(r"^## \d+ · .+$", docs[root / "CURRICULUM.md"], flags=re.M)[1:]
+for part, section in zip(parts, sections):
+    first = re.search(r"^\| \[.+?\]\(lessons/([\w-]+)\.md\)", section, re.M)
+    check(first and (part, first[1]) in cover_parts, f"{part}: link to the first lesson on the cover.")
+check([label for label, _ in cover_parts] == parts, "Cover and map have different parts.")
 for i, slug in enumerate(route):
     text = docs.get(root / "lessons" / (slug + ".md"), "")
     check(text.startswith("# "), f"{slug}: start with the lesson title")
+    title = text.split("\n", 1)[0].removeprefix("# ")
+    link = f"[{title}](lessons/{slug}.md)"
+    check("| " + link + " |" in docs[root / "CURRICULUM.md"], f"{slug}: check the map title")
+    check("- [ ] " + link in docs[root / "PROGRESS.md"], f"{slug}: check the notebook title")
+    if i:
+        prior = docs.get(root / "lessons" / (route[i-1] + ".md"), "")
+        check(f"[Next lesson · {title}]({slug}.md)" in prior, f"{slug}: check the next link title")
     previous = re.findall(r"\[Previous lesson\]\((.+?)\.md\)", text)
     following = re.findall(r"\[Next lesson · .+?\]\((.+?)\.md\)", text)
     check(previous == route[max(0, i-1):i], f"{slug}: check the previous lesson")

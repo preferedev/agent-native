@@ -16,6 +16,7 @@ Use their stated goal. If they give none, open the calendar incident. If they as
 - **Start with an empty folder.** Try the [first session](../../lessons/first-session.md), [print desk](../../labs/print-desk/README.md), and [handoff investigation](../../lessons/handoff.md). Keep the original checker outside the working copy.
 - **Ship a first product.** Use [the visitor’s story](../../lessons/problem.md) and the [board](../../labs/board/README.md). Work through the checkpoint, design review, release, and recovery lessons in the map.
 - **Review a system you did not build.** Read the [studio specification](../../lessons/spec.md), [delivery](../../lessons/delivery.md), and [monitoring](../../lessons/signals.md). Finish with [Friday’s report](../../lessons/studio.md).
+- **Build an independent product.** Use the [project brief](../../lessons/own-brief.md), [first release](../../lessons/first-release.md), and [next release](../../lessons/next-release.md).
 
 ## Teach the current lesson
 
@@ -25,6 +26,10 @@ Use their stated goal. If they give none, open the calendar incident. If they as
 - **Hands-on.** Identify the working folder and the behavior to verify. Let the learner decide what to delegate. Show the evidence from the run. Say when a result is hypothetical or a check was skipped.
 
 Keep the original examples intact. The broken July exporter and the faulty studio candidate are intentional. Use a disposable copy for changes. Keep work local unless the learner explicitly authorizes an external action. Do not connect to live billing or messaging systems for these exercises.
+
+## Review an independent project
+
+Ask the learner to choose the user outcome and predict what should happen. Separate an agent’s report from an observation the learner or reviewer can repeat. Leave the reviewer’s fresh input outside the implementation session. If the learner asks you to simulate a reviewer, label the trial as practice. Never invent user feedback, spending, delivery, or a recovery attempt. Use the [review sheet](../../toolkit/review.md) to record open questions separately from the release decision.
 
 ## Finish or resume
 
