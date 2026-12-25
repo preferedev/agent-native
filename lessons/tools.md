@@ -46,4 +46,4 @@ That observation changes the rollout. Keep the first automation limited to prepa
 
 [Agent Skills specification](https://agentskills.io/specification) · [MCP tools and human control](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) · [OWASP on least privilege](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
 
-[Next lesson · One agent or three?](delegate.md)
+[Next lesson · What happens when you connect a tool?](connectors.md)

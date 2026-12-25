@@ -1,6 +1,6 @@
 # Is an unknown price free?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](delegate.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](combined-change.md)
 
 Your agent says the filter works. You choose Park Slope and turn on the free filter. Print workshop appears under a label that says “Price unconfirmed.”
 

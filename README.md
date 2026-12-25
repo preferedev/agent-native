@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="lessons/hour-late.md"><strong>Start here</strong></a> &nbsp; · &nbsp;
-  <a href="CURRICULUM.md">39 lessons</a> &nbsp; · &nbsp;
+  <a href="CURRICULUM.md">42 lessons</a> &nbsp; · &nbsp;
   <a href="PROGRESS.md">Notebook</a>
 </p>
 
@@ -40,7 +40,7 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 
 ## Course map
 
-Eight parts, 39 lessons, four labs. Finish by building a product for someone else and handling their first change request.
+Eight parts, 42 lessons, four labs. Finish by building a product for someone else and handling their first change request.
 
 | Part | What you’ll learn |
 | :--- | :--- |
@@ -87,6 +87,7 @@ Open the [tutor guide](skills/agent-native/SKILL.md) with your coding agent or p
 - **New to the ecosystem** · [Models and tools](lessons/model-agent.md) · [GitHub, Hugging Face, and YC](lessons/decode-a-launch.md) · [Model selection](lessons/evaluation.md)
 - **Spending too much on retries** · [A better brief](lessons/brief.md) · [Token costs](lessons/context-cost.md) · [Compare runs](toolkit/trials.md)
 - **An assistant gives a wrong answer** · [How generation works](lessons/next-token.md) · [Which policy did it read?](lessons/retrieval.md) · [Search experiment](cases/search/README.md)
+- **Directing several agents** · [When to intervene](lessons/agent-run.md) · [Access review](toolkit/access.md) · [Parallel work](toolkit/parallel.md)
 - **Shipping a first product** · [Checkpoint](lessons/checkpoint.md) · [Design review](lessons/design.md) · [Release](lessons/release.md) · [Recovery](lessons/ownership.md)
 
 </details>

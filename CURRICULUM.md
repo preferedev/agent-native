@@ -44,10 +44,13 @@ Keep control of the work when sessions get long, tools can act, and different ag
 | --- | --- | --- |
 | [The cheapest message can start an expensive run](lessons/brief.md) | Decision | Choose the context, budget, and stopping point for a change. |
 | [What can your agent see?](lessons/first-session.md) | Hands-on | Open an empty workspace and verify a local edit. |
+| [When should you interrupt an agent?](lessons/agent-run.md) | Investigation | Decide which tool call changed the evidence and when to stop. |
 | [The second session forgot why](lessons/context.md) | Concept | Decide which information belongs in a chat, a file, or a test. |
 | [Why did one lookup cost three times?](lessons/context-cost.md) | Investigation | Measure repeated input and identify what a cheaper request leaves out. |
 | [How much access does this task need?](lessons/tools.md) | Decision | Separate a procedure from the permissions it needs. |
+| [What happens when you connect a tool?](lessons/connectors.md) | Concept | Follow one lookup across the host, connector, service and final answer. |
 | [One agent or three?](lessons/delegate.md) | Decision | Recognize work that can proceed independently. |
+| [Both branches passed. What did the merge break?](lessons/combined-change.md) | Investigation | Reproduce a clean Git merge that breaks a shared business rule. |
 
 ## 04 · Software fundamentals
 

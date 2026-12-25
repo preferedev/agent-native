@@ -32,6 +32,8 @@ For new talks, browse [AI Engineer on YouTube](https://www.youtube.com/@aiDotEng
 - [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/en/unit1/agent-steps-and-structure) explains the agent loop. Trace a tool result that should change the agent’s next action. [Course repository](https://github.com/huggingface/agents-course).
 - [MIT’s Missing Semester, version control](https://missing.csail.mit.edu/2020/version-control/) explains snapshots and history. Use it when the [checkpoint exercise](../lessons/checkpoint.md) raises questions about branches. [Course repository](https://github.com/missing-semester/missing-semester).
 
+[MIT’s agentic coding lecture](https://missing.csail.mit.edu/2026/agentic-coding/) explains how a coding environment manages tools and context. Compare a repeated search in the [activity trace](../lessons/agent-run.md) with a test after an edit. [Git and version control](https://missing.csail.mit.edu/2026/version-control/) explains what the [merge replay](../cases/merge.py) combines.
+
 ## Research behind the practice tasks
 
 - [Cloudflare’s July 2019 incident report](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/) describes deployment scope, performance, and recovery. The [board outage](../lessons/ownership.md) is a separate fictional exercise.

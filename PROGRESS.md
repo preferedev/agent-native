@@ -32,10 +32,13 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 
 - [ ] [The cheapest message can start an expensive run](lessons/brief.md)
 - [ ] [What can your agent see?](lessons/first-session.md)
+- [ ] [When should you interrupt an agent?](lessons/agent-run.md)
 - [ ] [The second session forgot why](lessons/context.md)
 - [ ] [Why did one lookup cost three times?](lessons/context-cost.md)
 - [ ] [How much access does this task need?](lessons/tools.md)
+- [ ] [What happens when you connect a tool?](lessons/connectors.md)
 - [ ] [One agent or three?](lessons/delegate.md)
+- [ ] [Both branches passed. What did the merge break?](lessons/combined-change.md)
 
 ### Software fundamentals
 

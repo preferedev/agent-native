@@ -1,6 +1,6 @@
 # One agent or three?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](tools.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](connectors.md)
 
 You have a working filter. An agent proposes three workers. One will add a checkbox, another will change the price calculation, and a third will rewrite the board while the first two work.
 
@@ -41,4 +41,4 @@ The useful question before opening another session is whether the second agent c
 
 [Anthropic’s engineering report on parallel research, including its costs and limits](https://www.anthropic.com/engineering/multi-agent-research-system) · [Talk transcript](https://ai.engineer/talks/vlfCjWuv4es-rethinking-claude-code-best-practices.md)
 
-[Next lesson · Is an unknown price free?](follow-data.md)
+[Next lesson · Both branches passed. What did the merge break?](combined-change.md)

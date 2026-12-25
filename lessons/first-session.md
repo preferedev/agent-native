@@ -64,4 +64,4 @@ You’ll use the page in [the print desk project](../labs/print-desk/README.md).
 
 [MDN on files and folders](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files) · [How an agent uses a tool](model-agent.md)
 
-[Next lesson · The second session forgot why](context.md)
+[Next lesson · When should you interrupt an agent?](agent-run.md)
