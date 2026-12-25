@@ -25,20 +25,16 @@ One interview gives you a problem to investigate. It cannot tell you how widespr
 
 </details>
 
-## Write a promise you can test
+## Which events belong in the results?
 
-Try finishing this sentence in your own words.
+A visitor has no money for admission or materials. Which events can the board confidently recommend?
 
-> When someone has no money for admission or materials, the board should…
-
-Now make a decision for each listing. These are the records in the starter.
-
-| Event | Entry | Required materials | Include in the free results? |
-| --- | --- | --- | --- |
-| Sketch night | $0 | $30 | |
-| Poetry circle | $0 | $0 | |
-| Street theater | $50 | $0 | |
-| Print workshop | $0 | Unknown | |
+| Event | Entry | Required materials |
+| --- | --- | --- |
+| Sketch night | $0 | $30 |
+| Poetry circle | $0 | $0 |
+| Street theater | $50 | $0 |
+| Print workshop | $0 | Unknown |
 
 <details>
 <summary>Compare product decisions</summary>
@@ -49,15 +45,15 @@ That decision immediately gives you a small first release. Keep the area selecto
 
 </details>
 
-## Test the idea before paying for code
+## Optional interview with a visitor
 
 Ask someone to choose an event using the table. Give them the constraint without pointing at a column. Listen for what they check. If they ask about bus fare, decide whether the promise includes travel. A label such as “No entry or materials fee” sets a more precise expectation than “Costs nothing.”
 
-## Try the YC interview exercise
+## How the question changes the answer
 
 In [Gustaf Alströmer’s YC session at 14:37](https://www.youtube.com/watch?v=z1iF1c8w5Lg&t=877s), he discusses watching someone use a prototype. Compare “Click the area selector and choose Park Slope” with “You have no money for entry or materials. Find something in Park Slope.” Only the second task tells you whether the visitor can discover the controls. Use it after you build the filter. [Read the session transcript](https://www.ycombinator.com/library/Iq-how-to-talk-to-users).
 
-**Keep your first product decision.** Record the person, the problem, the rule for unknown fees, and the feature you cut. Add one finding that would make you abandon the idea. For example, if organizers never know materials costs in advance, collecting better information might help more than adding a filter.
+One finding could change the whole plan. If organizers never know materials costs in advance, collecting better information might help more than adding a filter.
 
 [Further reading on observing a task](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) · [Interview sources](../references/README.md)
 

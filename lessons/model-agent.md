@@ -6,7 +6,7 @@ id: model-agent
 
 [Course map](../CURRICULUM.md) · [Previous lesson](problem.md)
 
-You ask two assistants whether Sketch night is free. Both say “No, it costs $30.” One guessed. The other checked. How could you tell?
+You ask two assistants whether Sketch night is free. Both say “No, it costs $30.” The words alone give you no way to tell which assistant actually checked.
 
 ## Where the answer comes from
 
@@ -16,42 +16,23 @@ Your private copy of the events board could have changed ten seconds ago. The mo
 
 A coding agent can ask a tool to read the file, use the result to choose a next step, and check its work. That cycle can repeat until the task ends or it hits a limit. What the agent can do depends on the tools and permissions it has.
 
-## Read the activity, then make a call
+## A good answer from the wrong file
 
-These are fictional activity records.
+Imagine you edit the materials fee in your own copy of the board. The course starter still says $30. Your version now says $15.
 
-| Run | Activity | Answer |
-| --- | --- | --- |
-| A | Read your question | $30 |
-| B | Read the course’s original events file, found materials of 30 | $30 |
-| C | Read the copy in your working folder, found entry of 0 and materials of 15 | $15 |
+An agent opens the starter, finds the right event, adds the costs correctly, and tells you $30. Every calculation was right. The agent was looking at a different version.
 
-You changed the fee in your own copy this morning. **Which response can you use? What would you ask to see?**
+This matters when you choose how to respond. A more capable model reading the same stale record could give you the same answer. Pointing the agent at your working folder changes the evidence it has. If a visitor reports a price on the published site, the relevant evidence is the deployed version.
 
-<details>
-<summary>Inspect the source of the answer</summary>
-
-C has the strongest evidence. Check the file path and the actual row. A correct tool call in the wrong folder explains why B sounds so convincing. If you meant the published site, even C leaves a gap. Check which version is live.
-
-</details>
-
-## Find those parts in your own setup
+## What the names in your workspace mean
 
 You may see several names on one screen. A workspace such as [T3 Code](https://github.com/pingdotgg/t3code) manages sessions. A coding agent such as Codex runs tools. The underlying model proposes actions and produces text. Some products package these pieces together.
 
 The software around the model that runs the loop, handles tools, and applies permissions is often called a *harness*. A tool can be a local file reader. An agent can also connect to external tools through a shared protocol such as [MCP](https://modelcontextprotocol.io/docs/learn/architecture). A connection to a calendar can enable real changes to someone’s schedule. Decide which actions to allow.
 
-## Set up a first session
+## What a tool call proves
 
-If you already have a coding agent, keep it. Otherwise, look for a tool that can open a local folder, show file reads and changes, and ask before taking actions. Check the account requirements and price before signing in. You can also practice with the activity records above.
-
-Open just the [practice copy](../labs/board/README.md) as the project. Start a fresh conversation. Choose read-only permissions if the tool offers them. If it asks to publish, install a package, or read another project, decline. This first check needs only the sample files.
-
-> Which file supplies the price for Sketch night? Show the record and explain the total. Do not edit, install, or publish anything.
-
-If the agent cannot read the file, try giving it just the public sample row. Notice how the evidence changes.
-
-**Check yourself.** The agent says it verified the published board. Its activity shows only local file reads. What claim can you safely make? Keep the answer with the file path you checked.
+“I checked the price” is a claim. An activity record showing a read of the right file lets you see where the answer came from. Even that record only establishes what was in that copy at that moment. To check what a customer actually saw, the agent needs access to the same version the customer used.
 
 [Google’s language model introduction](https://developers.google.com/machine-learning/crash-course/llm) · [How agents use tools](https://www.anthropic.com/engineering/building-effective-agents)
 

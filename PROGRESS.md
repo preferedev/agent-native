@@ -1,6 +1,6 @@
 # My Agent Native notebook
 
-Copy this page into your notes or save a copy as `progress.md` in the repository root. Git ignores that local filename. Keep private interviews and credentials out of your notes.
+Use the checkboxes as bookmarks. You can finish a concept lesson without writing anything down. If you want a personal copy, put this page in your notes or save a copy as `progress.md` in the repository root. Git ignores that local filename. Keep private interviews and credentials out of your notes.
 
 ## Resume here
 
@@ -9,25 +9,25 @@ Copy this page into your notes or save a copy as `progress.md` in the repository
 - Next action
 - One open question
 
-## My work
+## Where I am
 
-- [ ] [The tests passed. You missed the show.](lessons/hour-late.md) · My revised debugging request and the missing test
-- [ ] [Would you build the map?](lessons/problem.md) · A rule for missing fees and one feature I cut
-- [ ] [Did it open the file?](lessons/model-agent.md) · The file path and record behind a claim
-- [ ] [Who actually gets the recording?](lessons/decode-a-launch.md) · A three-sentence privacy recommendation
-- [ ] [The cheapest message can start an expensive run](lessons/brief.md) · A short brief and a reason to stop
-- [ ] [Can you get back to the working version?](lessons/checkpoint.md) · A known working version and a recovery check
-- [ ] [Is an unknown price free?](lessons/follow-data.md) · A record that exposes the broken rule
-- [ ] [A visitor has one hand free](lessons/design.md) · A usability finding and a change I can check
-- [ ] [Which change would you merge?](lessons/review.md) · A review comment grounded in behavior
-- [ ] [One agent or three?](lessons/delegate.md) · A job I can delegate separately and one decision I keep
-- [ ] [Eight seconds for three answers](lessons/waiting.md) · A timing prediction and a delayed-response test
-- [ ] [Who gets the last seat?](lessons/last-seat.md) · A rule and a test that would expose double booking
-- [ ] [The draft is hidden. Who can read it?](lessons/permissions.md) · An access decision for each practice account
-- [ ] [What are you willing to put online?](lessons/release.md) · My release version, evidence, and remaining risks
-- [ ] [A good release breaks on Friday](lessons/ownership.md) · A recovery rehearsal and a working update
+- [ ] [The tests passed. You missed the show.](lessons/hour-late.md)
+- [ ] [Would you build the map?](lessons/problem.md)
+- [ ] [Did it open the file?](lessons/model-agent.md)
+- [ ] [Who actually gets the recording?](lessons/decode-a-launch.md)
+- [ ] [The cheapest message can start an expensive run](lessons/brief.md)
+- [ ] [Can you get back to the working version?](lessons/checkpoint.md)
+- [ ] [Is an unknown price free?](lessons/follow-data.md)
+- [ ] [A visitor has one hand free](lessons/design.md)
+- [ ] [Which change would you merge?](lessons/review.md)
+- [ ] [One agent or three?](lessons/delegate.md)
+- [ ] [Eight seconds for three answers](lessons/waiting.md)
+- [ ] [Who gets the last seat?](lessons/last-seat.md)
+- [ ] [The draft is hidden. Who can read it?](lessons/permissions.md)
+- [ ] [What are you willing to put online?](lessons/release.md)
+- [ ] [A good release breaks on Friday](lessons/ownership.md)
 
-## Assess the product
+## When you’re ready to ship
 
 Ask a peer to review the working version and the evidence. An agent can help run checks. Keep your own release decision.
 

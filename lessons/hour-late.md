@@ -10,7 +10,7 @@ You and a coding agent built a site that lists local events. A visitor taps **Ad
 
 Your agent replies, “All tests pass. I can replace the calendar library if you want.”
 
-**You have one more message before the agent starts editing. What do you send?** Write it down. Keep it short if you like.
+**You have one more message before the agent starts editing. What do you send?**
 
 ## Ask for the first place the time goes wrong
 
@@ -74,6 +74,6 @@ First check the stored record and the location used by the listing. The symptom 
 
 </details>
 
-**Save your work.** Keep your revised message and one sentence explaining why the original test could pass. You’re ready to move on when you can name the first wrong value and a check that would have caught it.
+The most useful next message depends on where the first wrong value appeared. That single detail can save a full rewrite.
 
 [Next lesson · Would you build the map?](problem.md)

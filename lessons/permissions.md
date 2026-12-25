@@ -35,7 +35,7 @@ Consider an imaginary practice system with two fake accounts. Grace owns the dra
 **Would you ship? Which result changes your answer?**
 
 <details>
-<summary>Write the release decision</summary>
+<summary>See the release decision</summary>
 
 Hold the release. The list correctly hides the draft, but the individual record still reaches Sam. Require a permission check on the server for each operation. Confirm that Sam receives no private fields and cannot edit the draft. Repeat the allowed case for Grace.
 
@@ -47,7 +47,7 @@ For the current board, the smallest safe change is to publish only approved list
 
 The same rule applies to secrets. An API key embedded in browser files travels to visitors. A private key needs a trusted place outside those public files. If a real secret was published, revoke or rotate it and investigate use. Deleting a line cannot recall copies.
 
-**Keep a permission check.** Add a row for an editor who lost access this morning. What should happen on the next request? Make the expected result explicit. Use fictional data and a practice environment you control.
+The same reasoning applies to an editor who lost access this morning. The next request should reflect the change, even if yesterday’s page is still open.
 
 [OWASP authorization guidance](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
 

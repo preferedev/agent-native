@@ -12,7 +12,7 @@ If the page has no listings, check that you extracted the archive and kept both 
 
 ## Build something small enough to finish
 
-A visitor has no money to spend on admission or materials. Help them find an event they can attend. Start with the [interview](../../lessons/problem.md). Write your own rules before using the [agent brief exercise](../../lessons/brief.md).
+A visitor has no money to spend on admission or materials. Help them find an event they can attend. The [visitor’s story](../../lessons/problem.md) explains the problem. Use the [example brief](../../lessons/brief.md) or give the agent your own version.
 
 Let the agent inspect the three files. Ask it to tell you where the controls, event records, and price calculation live. Check its answer in [index.html](site/index.html), [events.js](site/events.js), and [board.js](site/board.js).
 

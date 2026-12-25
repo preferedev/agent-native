@@ -8,7 +8,7 @@ id: last-seat
 
 Sketch night has one seat left. Maya and Leo tap **Reserve** on different phones. Both get a confirmation. The organizer has one chair.
 
-The agent offers to disable the button after the first tap. **Would you approve the fix?** Describe what each phone knows when the button is pressed.
+Your agent offers to disable the button after the first tap. That could stop Maya double-tapping on her phone. Leo has a different phone, with a button that still works.
 
 ## Follow the two requests
 
@@ -21,61 +21,27 @@ The *frontend* is the screen each person uses. Each phone sends a request to the
 | 3 | Writes zero and confirms | | 0 |
 | 4 | | Writes zero and confirms | 0 |
 
-**Which number makes this bug easy to miss?**
+Zero looks right. The system even passes a test that checks whether the seat count ever goes negative. Yet it issued two confirmations. Each request made a decision using a value that the other request could change.
 
-<details>
-<summary>Inspect the damage</summary>
+## Why the rule belongs in the shared system
 
-Zero looks correct. A check that the seat count never goes negative would pass. But two people have confirmations. Count the bookings too.
+For a one-seat event, at most one person can have a confirmed booking. Engineers call a rule that must always hold an *invariant*. Both phones depend on it. Neither phone can enforce it alone.
 
-Disabling a button can reduce repeated taps on one phone. Leo’s phone has its own button and can still send a request.
+The database can combine “is the seat available?” and “claim the seat” into one indivisible operation. That property is called *atomicity*. When the requests compete, one succeeds and the other learns that the seat is gone.
 
-</details>
+If claiming the seat and saving the booking involve separate changes, a *transaction* can make them succeed or fail together. The database still needs a way to prevent competing claims, such as a rule allowing only one active booking for each seat at an event. Wrapping the original steps in a transaction alone may leave the race intact.
 
-## Give the agent a rule
+## Why a convincing demo can miss the problem
 
-Write a sentence that must stay true even when both phones send requests together. Engineers call this an *invariant*. Your sentence should tell the agent how to decide whether a change worked.
+An agent might reserve the seat, wait for confirmation, and try again. The second person sees “Sold out.” Even the original broken version can pass that test. The failure depends on both requests seeing the same available seat before either finishes.
 
-<details>
-<summary>Compare with the organizer’s rule</summary>
+That gives you a precise question for a review. Did the requests actually overlap, and how many confirmed bookings were saved?
 
-> For a one-seat event, at most one person can have a confirmed booking. Only show success after the booking is saved.
+## What if the same person tries twice?
 
-One approach is to put the check and the reservation together in the shared database. The first request claims the seat only if it’s still available. A competing request must respect that claim. If saving the booking fails, the seat should become available again.
+Suppose Maya wins the seat but her phone loses the response. She taps again and sees “Sold out.” The seat rule held, but Maya still thinks she has no ticket.
 
-For a single assigned seat, the database can also enforce a rule that the same event and seat can only appear once among active bookings. You don’t need to memorize the syntax to ask which rule the database actually enforces.
-
-</details>
-
-## Test the fix
-
-Your agent reports, “I tried twice. The first person got the seat and the second saw Sold out.”
-
-**What evidence is missing?** Ask for a test that could expose the original failure, using fake accounts and a practice database.
-
-<details>
-<summary>One way to challenge the report</summary>
-
-> Start with one seat. On the old version, pause both requests after they read availability so we can reproduce the double booking. On the new version, send the requests together. Show both responses, the saved bookings and the seats left. Explain what prevents a second claim even if the timing changes.
-
-Two attempts in sequence miss the overlap. One successful concurrent run is encouraging. Understanding how the shared rule is enforced tells you why it should hold on the next run too.
-
-</details>
-
-## Change one assumption
-
-Maya gets the seat but her phone loses the response. She taps again. Her phone now says “Sold out.”
-
-What should she see? What would the service need to remember?
-
-<details>
-<summary>Think like the person holding the ticket</summary>
-
-Maya needs her original confirmation. The service could recognize the repeat request by a unique identifier and return its saved outcome to the same signed-in person. Handling a repeated request without creating another booking is an example of *idempotency*.
-
-</details>
-
-**Save your work.** Keep your rule, a test that checks it and the reason a button alone cannot protect a shared seat.
+The service can give each booking attempt an identifier. When the same signed-in person retries that attempt, it can return the saved confirmation. Retrying without creating another booking is an example of *idempotency*. The first rule protects the seat. This one protects the person retrying.
 
 [Explore database constraints in PostgreSQL](https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-UNIQUE-CONSTRAINTS)
 

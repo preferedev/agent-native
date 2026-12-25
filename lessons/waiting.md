@@ -8,7 +8,11 @@ id: waiting
 
 The starter has four events in a file. It works offline. Imagine a later version needs live listings and venue access information. Your agent wants a bigger server because the board takes eight seconds to show a parking note.
 
-First, inspect this fictional timing log. Assume no other delays.
+## Waiting and working
+
+A browser can ask a server for information and continue doing other work while it waits. That’s what *asynchronous* means here. A visitor can still type in a search field while the results are on their way.
+
+Whether two requests can make progress at the same time depends on what each one needs. Consider this fictional timing log.
 
 | Request | Takes | Needs |
 | --- | --- | --- |
@@ -16,41 +20,23 @@ First, inspect this fictional timing log. Assume no other delays.
 | Wheelchair access by venue | 4 seconds | Area |
 | Parking note for the first event | 1 second | Venue ID from the events response |
 
-The agent waits for each request to finish before starting the next. **Which requests could start together? How soon could all three results be available?**
+## Three ways to spend the same eight seconds of work
 
-<details>
-<summary>Work it out</summary>
+**Eight seconds.** The browser asks for events, waits for the response, asks for access information, waits again, and then asks for parking. Each individual call can be asynchronous while the whole sequence still makes the visitor wait.
 
-Start the first two requests together. After three seconds, the events response supplies the venue ID. Start the parking request then. Both outstanding requests finish at four seconds. If the app waits for both area responses before starting parking, the total rises to five seconds.
+**Five seconds.** Both area requests start together. The browser waits for both responses before requesting parking. Four seconds pass, then parking takes one more.
 
-The four-second result is a best case under these assumptions. Actual services can queue work or limit requests. Measure the result.
+**Four seconds.** The events arrive after three seconds. The browser now has the venue ID, so it starts the parking request immediately. Parking and access information both finish at the four-second mark.
 
-</details>
+The services did the same work in all three versions. Only the waiting changed. These estimates assume no added delay or competition for capacity.
 
-## What asynchronous work means
+## What to tell an agent
 
-A browser can start a request and keep doing useful work while it waits. That is asynchronous behavior. It makes overlap possible. If the agent starts each request only after the previous one finishes, the waits still add up.
+“Make it async” leaves an important choice open. A more useful request is “Show the event titles as soon as they arrive. Start the parking lookup once you know the venue. Let the access information finish separately.”
 
-Ask for the first useful result as well as the total time. A visitor could read event titles after three seconds. The board must make clear which details are still loading.
+That choice affects more than speed. If the access service goes down, the event names can still appear. The app should say access is unconfirmed. A visitor who needs guaranteed step-free access should never have to guess whether an empty field means “no” or “still loading.”
 
-## Break one service
-
-The accessibility request fails. A proposal says, “Show the other results and mark every venue as inaccessible.”
-
-What did you actually learn from the failure?
-
-<details>
-<summary>Handle missing evidence</summary>
-
-The service could not confirm access. Show that status and offer a retry. Do not guess that a venue is accessible or inaccessible. If a visitor asked for confirmed step-free access, keep unconfirmed venues out of that filtered result.
-
-A browser can receive an HTTP error response even if the network request itself completes. Ask the agent to check the response status. If unrelated results should survive one failure, test that behavior.
-
-</details>
-
-**Try a different failure.** A visitor selects Williamsburg and then Park Slope. The Williamsburg response arrives last. Ask your agent how it will keep the older response from replacing the current choice. A convincing test deliberately delays Williamsburg and checks that Park Slope stays on screen.
-
-Keep the file-based version until you have a reason to add these services.
+One more consequence of overlapping work is that results can arrive out of order. If a visitor switches from Williamsburg to Park Slope, an older Williamsburg response could arrive last. The app needs to remember which area the visitor chose most recently.
 
 [MDN on overlapping work and failures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all) · [MDN on checking responses](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 

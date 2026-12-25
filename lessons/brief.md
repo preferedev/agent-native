@@ -57,7 +57,7 @@ I would spend a little more to change the unknown fee to zero in a test copy. A 
 
 A second attempt edits the label but never touches the filter. Stop the run. Ask the agent to identify the exact condition that decides which events appear. If the conversation contains obsolete instructions, restart with the working files, the failing example, and your constraints. If the task is a spelling correction, a short request and a quick check may be enough.
 
-**Keep your brief.** Make a checkpoint in the next lesson before authorizing the change. Decide what result would make you stop paying for another attempt.
+If you’re following the project, you can reuse the example brief. The next lesson shows how to save a working version before authorizing edits.
 
 [Context management in practice](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) · [Codex guidance on task context](https://developers.openai.com/codex/learn/best-practices/)
 

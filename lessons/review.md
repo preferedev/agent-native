@@ -44,7 +44,7 @@ The agent changed the data and the expected result to fit the implementation. Th
 
 </details>
 
-## Practice a targeted review
+## Optional review of your own change
 
 Look at your own diff. Find where the agent decides an event is free. Ask what happens if a fee is missing. Then ask which dependency it added and what you would lose by removing it. For the supplied project the browser can do this work on its own.
 
@@ -58,7 +58,7 @@ Try her observation on this project. Suppose the first filter checks only entry 
 
 [Read the timestamped transcript](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine.md).
 
-**Keep a review comment.** Point to one decision, describe what could go wrong, and request a test or a smaller change. “Please check this” leaves a reviewer guessing what matters.
+A review comment can be short. “If materials are unknown, will the email advertise the workshop as free? Show me that case.”
 
 [Related design principles](../references/README.md) · [GitHub’s review workflow](https://docs.github.com/en/get-started/using-github/github-flow)
 

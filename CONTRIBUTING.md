@@ -1,33 +1,32 @@
 # Writing a lesson
 
-A learner should leave each lesson with a decision or a change they can defend. Start by choosing the piece of evidence they will keep.
+Start with what the learner needs to understand or be able to do when directing an agent. Choose the lesson format that fits. There is no target split between reading and practice.
 
-## Set the balance
+## Choose the right depth
 
-Aim for about four parts practice to one part explanation in learner time. A prediction, a directed change, a check, and a new case all count as practice. Watching a talk or reading an answer counts as explanation. This is an editorial target. Check it by observing a first-time learner, including time spent stuck on setup. Do not add deadlines to lessons.
+- **Concept.** If the obstacle is an unfamiliar idea, explain how it works and where it matters. A beginner can understand why a model needs a tool to read a local file without installing an agent. Finish when the idea is clear. No quiz, written answer, or lab is required.
+- **Decision.** If two choices look reasonable, show the trade-off. Give the learner the facts available to the builder, then explain which fact changes the choice. They can think it through without opening a project.
+- **Hands-on.** If the learner needs to perform or verify an action, let them do it. A description of a rollback cannot tell them whether they can recover their own working version. Use a safe copy, explain what success looks like, and show how to reset.
 
-Use books as supporting material for roughly 10 to 15 percent of the course. This is a separate question from time spent practicing. A hands-on exercise can draw on a book. A long paragraph about current tools can still be too much theory.
+A lesson can combine these approaches. The map names the main one. Keep an example in the explanation when it makes an idea click. Add an exercise only when doing it would reveal something the example cannot. Mark extra experiments as optional.
 
-## Build the exercise
+## Review the lesson
 
-1. Start with a problem a beginner can recognize. Give them enough evidence to make a first prediction.
-2. Reproduce the behavior in a small project when possible. Keep a record of the input, action, expected result, actual result, and environment. Identify fictional examples.
-3. Introduce a technical term where it helps the learner choose the next action. Move the rest into optional reading.
-4. Ask the learner to direct the agent or review a proposal. Supply a worked case for someone without a paid tool.
-5. Change one condition. A learner who memorized the first answer should have to think again.
-6. Tell them what to save. Try the lesson with a beginner and revise the first step where they need coaching.
+Ask what a beginner could still misunderstand. If they think every asynchronous request runs in parallel, explain the dependency that forces one request to wait. If they understand the dependency but cannot tell whether their app is waiting, a timing trace could help. Only ask them to build a service if building it is itself the skill.
+
+When a lesson does require a working change, reproduce the behavior. Give a learner without a paid tool enough information to follow the reasoning. Keep project work in the same copy where possible. Check the hardest step with a beginner before adding more instructions.
 
 ## Check a source
 
-Use official documentation for tool behavior and original incident reports for failures. Read the relevant part of a talk’s transcript. Link the speaker, timestamp, and source. Present the speaker’s experience as one case. Create a new exercise using the course project. Link other courses where a reader can dig deeper.
+Use official documentation for tool behavior and original incident reports for failures. Read the relevant part of a talk’s transcript. Link the speaker, timestamp, and source. Present the speaker’s experience as one case. Connect the claim to a decision a builder faces. Link other courses where a reader can dig deeper.
 
-For book references, name the edition and chapter you used. Identify excerpts and secondary summaries accurately. Keep source PDFs, transcripts, private notes, and sample credentials out of commits.
+Use books as supporting material, roughly 10 to 15 percent of the source mix. For book references, name the edition and chapter you used. Identify excerpts and secondary summaries accurately. Keep source PDFs, transcripts, private notes, and sample credentials out of commits.
 
 Put model news in a dated note. Distinguish release facts, provider claims, and reproduced results. Record a comparison method even when you lack access to the models. Keep changing rankings and prices out of the core route.
 
 ## Check the course
 
-Each lesson has a stable ID matching its filename. Add its route and evidence to the [map](CURRICULUM.md) and [notebook](PROGRESS.md). Check both neighbors. Run the following from the repository root with Python 3 and Node.js 22 or newer.
+Each lesson has a stable ID matching its filename. Add its title and place in the sequence to the [map](CURRICULUM.md) and [notebook](PROGRESS.md). Check both neighbors. Run the following from the repository root with Python 3 and Node.js 22 or newer.
 
 ```sh
 python3 tools/check-course.py
