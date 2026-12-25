@@ -58,6 +58,7 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 ### Release and ownership
 
 - [ ] [What are you willing to put online?](lessons/release.md)
+- [ ] [The new cover is live. Why do I still see the old one?](lessons/stale-release.md)
 - [ ] [The dashboard is green. Customers disagree.](lessons/signals.md)
 - [ ] [A good release breaks on Friday](lessons/ownership.md)
 - [ ] [Would you authorize Friday’s reminders?](lessons/studio.md)

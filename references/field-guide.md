@@ -45,3 +45,17 @@ An approved pull request can sit undeployed. A deployment can succeed while serv
 A slow read, an overloaded worker, and two people claiming one seat are different problems. Ask what currently fails, at which load, and how the proposed change addresses that failure.
 
 [Choose the architecture](../lessons/architecture.md) · [Follow two overlapping bookings](../lessons/last-seat.md)
+
+## “It’s fixed here, but the user still sees the old version.”
+
+First identify the page, the exact resource address it selected and the revision it should contain. Keep private request headers out of the report. Ask for the smallest observation that distinguishes two explanations.
+
+| Observation | Next check |
+| --- | --- |
+| The page still names the old file | Inspect the delivered HTML and any theme or size selection. |
+| The browser reused an earlier response | Request the same address once with the browser cache bypassed. Compare the body. |
+| A new network response still contains the old version | Check the deployed artifact and any intermediate caches. |
+| The new address returns 404 | Inspect the release folder, path and capitalization. |
+| The response contains the right value but the screen is wrong | Check what updates the displayed state and whether a later action overwrote it. |
+
+[Reproduce a stale response](../lessons/stale-release.md) · [Compare other failures](../cases/README.md)

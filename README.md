@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="lessons/hour-late.md"><strong>Start here</strong></a> &nbsp; · &nbsp;
-  <a href="CURRICULUM.md">30 lessons</a> &nbsp; · &nbsp;
+  <a href="CURRICULUM.md">31 lessons</a> &nbsp; · &nbsp;
   <a href="PROGRESS.md">Notebook</a>
 </p>
 
@@ -40,7 +40,7 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 
 ## Course map
 
-Seven parts, 30 lessons, four labs. Follow the sequence or go straight to a decision you’re facing.
+Seven parts, 31 lessons, four labs. Follow the sequence or go straight to a decision you’re facing.
 
 | Part | What you’ll learn |
 | :--- | :--- |
@@ -52,7 +52,7 @@ Seven parts, 30 lessons, four labs. Follow the sequence or go straight to a deci
 | [06 · Reliability and access](lessons/waiting.md) | Reason about slow requests, double bookings, and private data. |
 | [07 · Release and ownership](lessons/release.md) | Plan a rollout, spot a failure, and recover a working version. |
 
-[Full curriculum](CURRICULUM.md) · [Field guide](references/field-guide.md) · [Model comparison](field-notes/2026-12-25.md)
+[Full curriculum](CURRICULUM.md) · [Case library](cases/README.md) · [Field guide](references/field-guide.md) · [Model comparison](field-notes/2026-12-25.md)
 
 ## Projects
 

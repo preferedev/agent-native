@@ -1,6 +1,6 @@
 # Course map
 
-[First lesson](lessons/hour-late.md) · [Optional notebook](PROGRESS.md) · [Sources](references/README.md)
+[First lesson](lessons/hour-late.md) · [Optional notebook](PROGRESS.md) · [Case library](cases/README.md) · [Sources](references/README.md)
 
 Start at the first lesson or choose a project. The worked examples require no software installation.
 
@@ -85,6 +85,7 @@ Deliver the product, recognize failures, and take responsibility for a second sy
 | Lesson | Format | Focus |
 | --- | --- | --- |
 | [What are you willing to put online?](lessons/release.md) | Hands-on | Hand off a checked version and confirm that someone else can use it. |
+| [The new cover is live. Why do I still see the old one?](lessons/stale-release.md) | Investigation | Distinguish a cached response from a missing or outdated release. |
 | [The dashboard is green. Customers disagree.](lessons/signals.md) | Concept | Distinguish a healthy request from a trustworthy report. |
 | [A good release breaks on Friday](lessons/ownership.md) | Hands-on | Rehearse recovery and adapt a live feature to a change. |
 | [Would you authorize Friday’s reminders?](lessons/studio.md) | Decision | Audit the studio report, direct a repair, and set a release boundary. |

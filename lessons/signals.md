@@ -1,6 +1,6 @@
 # The dashboard is green. Customers disagree.
 
-[Course map](../CURRICULUM.md) · [Previous lesson](release.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](stale-release.md)
 
 The studio released a new version of its billing report. Every page request succeeded. The dashboard shows an average response time of 240 milliseconds. Maya says the review list is empty and nobody has paid since yesterday.
 

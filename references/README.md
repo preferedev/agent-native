@@ -4,6 +4,12 @@
 
 Start with a decision in the course. Use these sources to check a claim, hear a practitioner explain a mistake, or try a harder exercise. You can finish the core lessons without buying a book or watching a full talk.
 
+## Experiments you can inspect
+
+The [case library](../cases/README.md) links the test inputs and observations to each decision. The [cache experiment](../cases/cache.cjs) compares a browser’s response with requests recorded at the service. See [HTTP caching, section 4.2](https://www.rfc-editor.org/rfc/rfc9111.html#section-4.2) for freshness and [MDN on request modes](https://developer.mozilla.org/en-US/docs/Web/API/Request/cache) for the difference between bypassing and updating a stored response.
+
+The [print desk experiment](../lessons/handoff.md) separates an arithmetic mistake from a stale interface. [MDN on number inputs](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/valueAsNumber) explains why a blank field needs its own check. [W3C on form feedback](https://www.w3.org/WAI/tutorials/forms/notifications/) covers how to communicate corrections.
+
 ## Talks with transcripts
 
 Each link starts near the relevant discussion. The transcripts live with their publishers. The exercises here apply the speaker’s ideas to a different project.

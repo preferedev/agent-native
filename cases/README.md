@@ -1,0 +1,49 @@
+# Investigate a failure
+
+[Course map](../CURRICULUM.md) · [Field guide](../references/field-guide.md)
+
+Choose the symptom closest to your problem. Before opening the explanation, name one observation that would rule out your first guess.
+
+| What happened | Evidence you can inspect | Change one fact |
+| --- | --- | --- |
+| [A calendar reminder is an hour late](../lessons/hour-late.md) | [Run the exporter](../labs/calendar/README.md) for two seasons. | What if the time is already wrong on the listing? |
+| [A paid workshop appears under Free](../lessons/follow-data.md) | [Compare two filters](../labs/board/findings.md) on the same records. | The organizer confirms the missing fee is zero. |
+| [The operator ran out of paper](../lessons/handoff.md) | [Check the calculation](../labs/print-desk/README.md) separately from the form. | The estimate stays wrong after submitting again. |
+| [A published image looks old](../lessons/stale-release.md) | Inspect the browser experiment below. | The new address returns a 404. |
+| [The report recommends the wrong invoices](../lessons/studio.md) | [Review the billing candidate](../labs/studio/README.md) against the studio’s policy. | An earlier correct result is still visible after the feed goes stale. |
+
+## Reproduce the cover experiment
+
+The [recorded observations](../lessons/stale-release.md) are enough to work through the case. To repeat the measurements, use a disposable directory with Node.js 22 or newer, a compatible Chromium browser and the [experiment script](cache.cjs). The script uses the Playwright library to control a temporary browser. It opens a temporary HTTP service on the local loopback interface and closes it after the checks.
+
+We ran the script on Linux with Chromium 155.0.8059.84 and Playwright Core 1.66.1. The commands below install the library in the disposable directory and run the script. The install contacts the npm registry. The library does not install a browser.
+
+```sh
+npm install --no-save playwright-core@1.66.1
+node cache.cjs
+```
+
+The default Chromium path is `/usr/bin/chromium`. If yours differs, set the `CHROME` environment variable to the executable path before running the script. If an agent runs the experiment, ask it to report the browser version and exact output.
+
+The script uses ordinary browser requests, not a forced page refresh. It runs all reads in one browser context. It compares each response with the count of requests for the same path at the local service. A different browser policy can change the observations. Inspect any mismatch before drawing a conclusion.
+
+| Trial | Expected body | Requests |
+| --- | --- | ---: |
+| Original address before the change | A | 1 |
+| Same address after the change | A | 0 |
+| Bypass the cache once | B | 1 |
+| Original address again | A | 0 |
+| New address | B | 1 |
+| Missing address | Missing, status 404 | 1 |
+| Original address after the service switches back to A, bypassing the cache | A | 1 |
+
+To try a different policy, replace only the first `'no-store'` argument in the calls to `check` with `'reload'`. Predict which later observation will fail. The original expectation stays in place so you can see the mismatch. Start a new run with the original file to reset.
+
+<details>
+<summary>Compare the two request modes</summary>
+
+The fourth read returns B with zero new requests in our Chromium trial. The reload request updated the stored response. The ordinary read reused it. The original script expected A, so it stops at that comparison. [MDN describes both modes](https://developer.mozilla.org/en-US/docs/Web/API/Request/cache).
+
+</details>
+
+This experiment isolates a browser cache. A production incident needs its own evidence about the page, network and deployment.
