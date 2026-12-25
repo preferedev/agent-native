@@ -4,7 +4,7 @@ id: waiting
 
 # Eight seconds for three answers
 
-[Course map](../CURRICULUM.md) · [Previous lesson](delegate.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](verification.md)
 
 The starter has four events in a file. It works offline. Imagine a later version needs live listings and venue access information. Your agent wants a bigger server because the board takes eight seconds to show a parking note.
 

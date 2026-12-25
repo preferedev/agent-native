@@ -4,7 +4,7 @@ id: design
 
 # A visitor has one hand free
 
-[Course map](../CURRICULUM.md) · [Previous lesson](follow-data.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](hierarchy.md)
 
 Someone is on a bus. They have thirty seconds to find a free event in Park Slope. Give them your board and that task. Avoid saying the name of the filter.
 

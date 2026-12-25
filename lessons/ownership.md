@@ -4,7 +4,7 @@ id: ownership
 
 # A good release breaks on Friday
 
-[Course map](../CURRICULUM.md) · [Previous lesson](release.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](signals.md)
 
 The board worked yesterday. Today, visitors report that every filter combination returns no matches. Your agent wants to rebuild the search feature.
 
@@ -46,4 +46,6 @@ An organizer introduces optional donations. Someone requests a free listing for 
 
 **Finish with evidence.** Keep the working product, one feature you rejected, a trace of one record, the failed and corrected cases, and the recovery steps. Someone else should be able to repeat a check without needing your agent’s conversation.
 
-[Git revert](https://git-scm.com/docs/git-revert) · [Read the assessment guide](../PROGRESS.md)
+[Git revert](https://git-scm.com/docs/git-revert) · [Assess your release](../PROGRESS.md)
+
+[Next lesson · Would you authorize Friday’s reminders?](studio.md)

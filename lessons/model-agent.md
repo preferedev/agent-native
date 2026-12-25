@@ -4,7 +4,7 @@ id: model-agent
 
 # Did it open the file?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](problem.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](spec.md)
 
 You ask two assistants whether Sketch night is free. Both say “No, it costs $30.” The words alone give you no way to tell which assistant actually checked.
 
@@ -36,4 +36,4 @@ The software around the model that runs the loop, handles tools, and applies per
 
 [Google’s language model introduction](https://developers.google.com/machine-learning/crash-course/llm) · [How agents use tools](https://www.anthropic.com/engineering/building-effective-agents)
 
-[Next lesson · Who actually gets the recording?](decode-a-launch.md)
+[Next lesson · What a model learns from examples](learning.md)

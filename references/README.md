@@ -39,3 +39,11 @@ For new talks, browse [AI Engineer on YouTube](https://www.youtube.com/@aiDotEng
 - Martin Kleppmann and Chris Riccomini, *Designing Data-Intensive Applications*, second edition, chapter 8 on transactions, lost updates, and conditional writes. [Trace overlapping reservations](../lessons/last-seat.md).
 - Julie Dirksen, *Design for How People Learn*, second edition, chapter 4. The course revisits a decision in a changed setting. Try the [optional donation case](../lessons/ownership.md) without looking up your first answer.
 - Bookey’s summary of *Refactoring UI* by Adam Wathan and Steve Schoger, sections on hierarchy and spacing, provided secondary background for [the design exercise](../lessons/design.md). The accessibility checks use W3C sources.
+
+## Technical references for the studio case
+
+- [GOV.UK on acceptance criteria](https://www.gov.uk/service-manual/agile-delivery/writing-user-stories) informs the [report specification](../lessons/spec.md). The cutoff time, policy, and invoices are fictional.
+- [Google on evaluating classifiers](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall) and [Anthropic on evaluating agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) explain different ways to interpret an evaluation. The [100-listing comparison](../lessons/evaluation.md) uses constructed counts.
+- [PostgreSQL’s constraint documentation](https://www.postgresql.org/docs/current/ddl-constraints.html) describes the database guarantees discussed in [the architecture lesson](../lessons/architecture.md).
+- [AWS on transactional outboxes](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) and [Stripe’s idempotency contract](https://docs.stripe.com/api/idempotent_requests) illustrate why a [delivery retry](../lessons/delivery.md) needs a business identity.
+- [Google’s Site Reliability Engineering book](https://sre.google/sre-book/monitoring-distributed-systems/) and [workbook](https://sre.google/workbook/canarying-releases/) inform the [monitoring case](../lessons/signals.md). The example measurements describe a hypothetical service.

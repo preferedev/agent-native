@@ -4,7 +4,7 @@ id: follow-data
 
 # Is an unknown price free?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](checkpoint.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](delegate.md)
 
 Your agent says the filter works. You choose Park Slope and turn on the free filter. Print workshop appears under a label that says “Price unconfirmed.”
 
@@ -43,4 +43,4 @@ A builder who understands this can give a precise instruction in plain language.
 
 [MDN guide to JSON and structured data](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON)
 
-[Next lesson · A visitor has one hand free](design.md)
+[Next lesson · Where did the save go?](request.md)

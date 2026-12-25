@@ -11,21 +11,53 @@ Use the checkboxes as bookmarks. You can finish a concept lesson without writing
 
 ## Where I am
 
+### Product judgment
+
 - [ ] [The tests passed. You missed the show.](lessons/hour-late.md)
 - [ ] [Would you build the map?](lessons/problem.md)
+- [ ] [A specification that survives the first exception](lessons/spec.md)
+
+### Models and evidence
+
 - [ ] [Did it open the file?](lessons/model-agent.md)
+- [ ] [What a model learns from examples](lessons/learning.md)
 - [ ] [Who actually gets the recording?](lessons/decode-a-launch.md)
+- [ ] [Would you switch to the model with 98% accuracy?](lessons/evaluation.md)
+
+### Directing agents
+
 - [ ] [The cheapest message can start an expensive run](lessons/brief.md)
-- [ ] [Can you get back to the working version?](lessons/checkpoint.md)
+- [ ] [The second session forgot why](lessons/context.md)
+- [ ] [How much access does this task need?](lessons/tools.md)
+- [ ] [One agent or three?](lessons/delegate.md)
+
+### Software fundamentals
+
 - [ ] [Is an unknown price free?](lessons/follow-data.md)
+- [ ] [Where did the save go?](lessons/request.md)
+- [ ] [When does a file stop being enough?](lessons/architecture.md)
+- [ ] [Can you get back to the working version?](lessons/checkpoint.md)
+
+### Design and engineering review
+
+- [ ] [Which price will they remember?](lessons/hierarchy.md)
 - [ ] [A visitor has one hand free](lessons/design.md)
 - [ ] [Which change would you merge?](lessons/review.md)
-- [ ] [One agent or three?](lessons/delegate.md)
+- [ ] [All 42 tests passed. Which risk is left?](lessons/verification.md)
+
+### Reliability and access
+
 - [ ] [Eight seconds for three answers](lessons/waiting.md)
 - [ ] [Who gets the last seat?](lessons/last-seat.md)
+- [ ] [The email was sent. The request timed out.](lessons/delivery.md)
 - [ ] [The draft is hidden. Who can read it?](lessons/permissions.md)
+
+### Release and ownership
+
 - [ ] [What are you willing to put online?](lessons/release.md)
+- [ ] [The dashboard is green. Customers disagree.](lessons/signals.md)
 - [ ] [A good release breaks on Friday](lessons/ownership.md)
+- [ ] [Would you authorize Friday’s reminders?](lessons/studio.md)
 
 ## When you’re ready to ship
 
@@ -40,5 +72,9 @@ Ask a peer to review the working version and the evidence. An agent can help run
 | Can I adapt the product? | A change for optional donations that leaves the original cases working. | [Ownership](lessons/ownership.md) |
 
 If a critical check fails, hold the release. Record the reason and the smallest next check. The product is finished when the issue is resolved and someone else can use the result.
+
+## Can I apply this to a different product?
+
+Revisit [the studio case](lessons/studio.md). Explain why the report can look right while using stale information, identify who should be on the shortlist, and distinguish permission to recommend a contact from permission to send a message. The optional [offline checks](labs/studio/README.md) give you a way to challenge the proposed repair.
 
 [Return to the course map](CURRICULUM.md)

@@ -4,7 +4,7 @@ id: checkpoint
 
 # Can you get back to the working version?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](brief.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](architecture.md)
 
 Your area selector works. Your next change might break it. Before delegating that change, open the [starter](../labs/board/README.md) and pick Park Slope. Write down the two events you see.
 
@@ -45,4 +45,4 @@ On GitHub, a *pull request* lets someone inspect a proposed change before mergin
 
 [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) · [How Git records a reversal](https://git-scm.com/docs/git-revert)
 
-[Next lesson · Is an unknown price free?](follow-data.md)
+[Next lesson · Which price will they remember?](hierarchy.md)

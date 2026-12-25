@@ -4,7 +4,7 @@ id: brief
 
 # The cheapest message can start an expensive run
 
-[Course map](../CURRICULUM.md) · [Previous lesson](decode-a-launch.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](evaluation.md)
 
 “Make the events app better” fits on one line. Your agent reads the whole project, installs a map library, and rewrites the homepage. It still lists a paid workshop under Free.
 
@@ -57,8 +57,8 @@ I would spend a little more to change the unknown fee to zero in a test copy. A 
 
 A second attempt edits the label but never touches the filter. Stop the run. Ask the agent to identify the exact condition that decides which events appear. If the conversation contains obsolete instructions, restart with the working files, the failing example, and your constraints. If the task is a spelling correction, a short request and a quick check may be enough.
 
-If you’re following the project, you can reuse the example brief. The next lesson shows how to save a working version before authorizing edits.
+If you’re following the project, you can reuse the example brief. The [checkpoint lesson](checkpoint.md) shows how to save a working version before authorizing edits.
 
 [Context management in practice](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) · [Codex guidance on task context](https://developers.openai.com/codex/learn/best-practices/)
 
-[Next lesson · Can you get back to the working version?](checkpoint.md)
+[Next lesson · The second session forgot why](context.md)

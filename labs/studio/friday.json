@@ -1,0 +1,12 @@
+{
+  "today": "2026-11-20",
+  "feedAgeMinutes": 12,
+  "invoices": [
+    { "id": "A", "due": "2026-11-19", "total": 800, "paid": 0,    "state": "dispute" },
+    { "id": "B", "due": "2026-11-19", "total": 800, "paid": 500, "state": "clear" },
+    { "id": "C", "due": "2026-11-20", "total": 800, "paid": 0,    "state": "clear" },
+    { "id": "D", "due": "2026-11-19", "total": 800, "paid": 0,    "state": "pending" },
+    { "id": "E", "due": "2026-11-18", "total": 400, "paid": null, "state": "clear" },
+    { "id": "F", "due": "2026-11-17", "total": 250, "paid": 250, "state": "clear" }
+  ]
+}

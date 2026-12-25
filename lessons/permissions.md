@@ -4,7 +4,7 @@ id: permissions
 
 # The draft is hidden. Who can read it?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](last-seat.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](delivery.md)
 
 An organizer is preparing a surprise event. Only the organizer should see the draft. A teammate proposes adding every draft to the board’s data file, then hiding them unless the visitor signs in.
 

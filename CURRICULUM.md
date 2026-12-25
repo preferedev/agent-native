@@ -1,53 +1,89 @@
 # Course map
 
-[Start with the calendar incident](lessons/hour-late.md) · [Keep your place](PROGRESS.md)
+[First lesson](lessons/hour-late.md) · [Optional notebook](PROGRESS.md) · [Sources](references/README.md)
 
-Read a **concept** for understanding. Think through a **decision** using the facts on the page. Use the [events board](labs/board/README.md) for **hands-on** lessons when you want to see the result for yourself.
+The events board is the product you can build. The studio report is a second case where mistakes have different consequences. You can read both cases without installing software.
 
-You can read the concepts and decisions first. When you’re ready to build, the hands-on lessons form one project. Start with [a working copy](lessons/checkpoint.md).
+**Concept** lessons explain how a system works. **Decision** lessons put you in the reviewer’s seat. **Hands-on** lessons share a single working copy. To do the project in one pass, start at [the checkpoint](lessons/checkpoint.md), then [review the design](lessons/design.md), [release](lessons/release.md), and [recover](lessons/ownership.md).
 
-## Make a product decision
+## 01 · Product judgment
 
-| Lesson | Format | Focus |
-| --- | --- | --- |
-| [The tests passed. You missed the show.](lessons/hour-late.md) | Decision | Why can the tests pass when the product is broken? |
-| [Would you build the map?](lessons/problem.md) | Decision | Which part of a visitor’s story is worth building for? |
-
-## Understand your tools
+Work out what the person actually needs and how much authority the agent should have.
 
 | Lesson | Format | Focus |
 | --- | --- | --- |
-| [Did it open the file?](lessons/model-agent.md) | Concept | How a model, its tools, and the surrounding software work together. |
-| [Who actually gets the recording?](lessons/decode-a-launch.md) | Concept | Where GitHub, Hugging Face, Replicate, and YC fit into a product launch. |
-| [The cheapest message can start an expensive run](lessons/brief.md) | Decision | When would more context help, and when should you stop a run? |
-| [Can you get back to the working version?](lessons/checkpoint.md) | Hands-on | Save a working version, direct a change, and undo it safely. |
+| [The tests passed. You missed the show.](lessons/hour-late.md) | Decision | Find the first wrong value before approving a rewrite. |
+| [Would you build the map?](lessons/problem.md) | Decision | Use evidence from a visitor to reject a plausible feature. |
+| [A specification that survives the first exception](lessons/spec.md) | Decision | Turn an ambiguous billing request into a specification with limits. |
 
-## Direct and review the build
+## 02 · Models and evidence
 
-| Lesson | Format | Focus |
-| --- | --- | --- |
-| [Is an unknown price free?](lessons/follow-data.md) | Concept | How a program turns saved values into a visible result. |
-| [A visitor has one hand free](lessons/design.md) | Hands-on | Watch someone use the controls and check what gets in their way. |
-| [Which change would you merge?](lessons/review.md) | Decision | Which design is easier to change when a new fee appears? |
-| [One agent or three?](lessons/delegate.md) | Decision | When does a second agent help, and when will the two get in each other’s way? |
-
-## Reason about a bigger system
+Understand the difference between predicting an answer, looking up a fact, and running an action.
 
 | Lesson | Format | Focus |
 | --- | --- | --- |
-| [Eight seconds for three answers](lessons/waiting.md) | Concept | Why some requests can overlap and others must wait. |
-| [Who gets the last seat?](lessons/last-seat.md) | Concept | How two apparently valid bookings can break a shared rule. |
-| [The draft is hidden. Who can read it?](lessons/permissions.md) | Decision | Can you release if the page hides a draft but the server still sends it? |
+| [Did it open the file?](lessons/model-agent.md) | Concept | Identify what the model, tools, and workspace each contributed. |
+| [What a model learns from examples](lessons/learning.md) | Concept | Choose between a rule, better data, examples, and training. |
+| [Who actually gets the recording?](lessons/decode-a-launch.md) | Concept | Trace a model across GitHub, Hugging Face, Replicate, and YC. |
+| [Would you switch to the model with 98% accuracy?](lessons/evaluation.md) | Decision | Read the errors behind a score and compare the cost of accepted work. |
 
-## Release and take responsibility
+## 03 · Directing agents
+
+Keep control of the work when sessions get long, tools can act, and different agents disagree.
 
 | Lesson | Format | Focus |
 | --- | --- | --- |
-| [What are you willing to put online?](lessons/release.md) | Hands-on | Deliver the checked version and confirm it works for another person. |
-| [A good release breaks on Friday](lessons/ownership.md) | Hands-on | Restore the working product and adapt it to a new requirement. |
+| [The cheapest message can start an expensive run](lessons/brief.md) | Decision | Choose the context, budget, and stopping point for a change. |
+| [The second session forgot why](lessons/context.md) | Concept | Decide which information belongs in a chat, a file, or a test. |
+| [How much access does this task need?](lessons/tools.md) | Decision | Separate a procedure from the permissions it needs. |
+| [One agent or three?](lessons/delegate.md) | Decision | Recognize work that can proceed independently. |
 
-## Finish the project
+## 04 · Software fundamentals
 
-Deliver a working board or a comparable small product. Another person should be able to use it, repeat a check, and tell you where they got stuck. Handle a changed requirement and demonstrate recovery. Use the [assessment](PROGRESS.md) to identify any missing evidence.
+Follow a fact through a working product, then decide how much infrastructure the product needs.
 
-[Optional calendar lab](labs/calendar/README.md) · [Compare models on a real bug](field-notes/2026-12-25.md) · [Further practice](references/README.md)
+| Lesson | Format | Focus |
+| --- | --- | --- |
+| [Is an unknown price free?](lessons/follow-data.md) | Concept | Read a record and follow it through state, conditions, and display. |
+| [Where did the save go?](lessons/request.md) | Concept | Locate a stale value in a browser, a response, or a published revision. |
+| [When does a file stop being enough?](lessons/architecture.md) | Decision | Compare static files, databases, indexes, and shared writes. |
+| [Can you get back to the working version?](lessons/checkpoint.md) | Hands-on | Save a working version, inspect a diff, and undo an edit. |
+
+## 05 · Design and engineering review
+
+Judge the screen, the implementation, and the evidence offered for each.
+
+| Lesson | Format | Focus |
+| --- | --- | --- |
+| [Which price will they remember?](lessons/hierarchy.md) | Concept | See how type and spacing can change the apparent price. |
+| [A visitor has one hand free](lessons/design.md) | Hands-on | Watch a visitor use the board and check the controls. |
+| [Which change would you merge?](lessons/review.md) | Decision | Predict how a new fee will affect two competing designs. |
+| [All 42 tests passed. Which risk is left?](lessons/verification.md) | Decision | Choose a check that will catch the actual failure. |
+
+## 06 · Reliability and access
+
+Reason about overlapping work, shared data, missing replies, and who can act.
+
+| Lesson | Format | Focus |
+| --- | --- | --- |
+| [Eight seconds for three answers](lessons/waiting.md) | Concept | Distinguish independent waits from real dependencies. |
+| [Who gets the last seat?](lessons/last-seat.md) | Concept | Understand why two bookings can succeed for one seat. |
+| [The email was sent. The request timed out.](lessons/delivery.md) | Concept | Handle an operation that may have succeeded before a timeout. |
+| [The draft is hidden. Who can read it?](lessons/permissions.md) | Decision | Identify the privacy failure hidden by a correct-looking interface. |
+
+## 07 · Release and ownership
+
+Deliver the product, recognize failures, and take responsibility for a second system.
+
+| Lesson | Format | Focus |
+| --- | --- | --- |
+| [What are you willing to put online?](lessons/release.md) | Hands-on | Hand off a checked version and confirm that someone else can use it. |
+| [The dashboard is green. Customers disagree.](lessons/signals.md) | Concept | Distinguish a healthy request from a trustworthy report. |
+| [A good release breaks on Friday](lessons/ownership.md) | Hands-on | Rehearse recovery and adapt a live feature to a change. |
+| [Would you authorize Friday’s reminders?](lessons/studio.md) | Decision | Audit the studio report, direct a repair, and set a release boundary. |
+
+## Independent review
+
+When you can explain, change, and recover your own product, try [Friday’s accounts report](lessons/studio.md). The [offline case files](labs/studio/README.md) include a plausible implementation with faulty business rules. Judge the report before inspecting its code.
+
+[Calendar lab](labs/calendar/README.md) · [Events board](labs/board/README.md) · [Assessment](PROGRESS.md) · [Model comparison](field-notes/2026-12-25.md)

@@ -57,4 +57,4 @@ One finding could change the whole plan. If organizers never know materials cost
 
 [Further reading on observing a task](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) · [Interview sources](../references/README.md)
 
-[Next lesson · Did it open the file?](model-agent.md)
+[Next lesson · A specification that survives the first exception](spec.md)

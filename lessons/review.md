@@ -62,4 +62,4 @@ A review comment can be short. “If materials are unknown, will the email adver
 
 [Related design principles](../references/README.md) · [GitHub’s review workflow](https://docs.github.com/en/get-started/using-github/github-flow)
 
-[Next lesson · One agent or three?](delegate.md)
+[Next lesson · All 42 tests passed. Which risk is left?](verification.md)

@@ -8,11 +8,13 @@ Your agent says the app is ready. The tests pass. A visitor taps **Add to calend
 
 The first lesson works here on GitHub. You can start without a coding background, an account, or a paid model. Work at your own pace.
 
-## One project connects the lessons
+## Two products, different stakes
 
 A visitor in Brooklyn has no money for entry or materials. A drawing class offers free entry but requires $30 for materials. Your job is to help them find something they can attend.
 
 The [practice project](labs/board/README.md) opens in a browser without a server. It starts with an area selector. You decide what qualifies as free, direct the change, and check the result with someone else. Then a new fee rule arrives.
+
+In [the studio case](lessons/spec.md), a billing team needs a private list of overdue invoices. Follow that requirement through data design, permissions, delivery, and monitoring. Then review a [candidate report](lessons/studio.md) that could put the wrong customers on a contact list.
 
 ## Pick a starting point
 
@@ -26,7 +28,7 @@ Some lessons explain a concept. You can read about [asynchronous work](lessons/w
 
 Use the project for skills that depend on seeing what happens. Have your agent make a small change, check it, and restore the working version. You can work through the [project](labs/board/README.md) alongside the lessons or come back to it when you’re ready to ship.
 
-The [notebook](PROGRESS.md) is optional. The main project runs in a browser. The optional calendar lab uses Node.js.
+The [notebook](PROGRESS.md) is optional. The main project runs in a browser. The optional calendar and studio labs use Node.js.
 
 If you want an agent to tutor you, try this request.
 

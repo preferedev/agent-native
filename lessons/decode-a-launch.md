@@ -4,7 +4,7 @@ id: decode-a-launch
 
 # Who actually gets the recording?
 
-[Course map](../CURRICULUM.md) · [Previous lesson](model-agent.md)
+[Course map](../CURRICULUM.md) · [Previous lesson](learning.md)
 
 You open X and see this fictional launch post.
 
@@ -36,4 +36,4 @@ The launch post gives her a good reason to pause. A promise that the cloud provi
 
 If the founder offers an offline mode, a successful test with Wi-Fi turned off settles only part of the question. An app can queue uploads and send them when the laptop reconnects. That’s why a useful agent investigation would follow a synthetic recording through capture, storage, and reconnection before anyone trusts the app with real interviews.
 
-[Next lesson · The cheapest message can start an expensive run](brief.md)
+[Next lesson · Would you switch to the model with 98% accuracy?](evaluation.md)
