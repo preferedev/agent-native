@@ -1,8 +1,8 @@
 <h1 align="center">
   <a href="lessons/hour-late.md">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/cover-dark.png">
-      <img src="assets/cover.png" width="100%" alt="Agent Native · Build software with AI agents">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/terminal-dark.png">
+      <img src="assets/readme/terminal-light.png" width="100%" alt="Agent Native · Build software with AI agents">
     </picture>
   </a>
 </h1>
@@ -33,9 +33,9 @@ In July, 6 pm in New York is 10 pm UTC. The file says 11 pm UTC. The phone is re
 </details>
 
 <p align="center">
-  <a href="lessons/hour-late.md"><img width="32%" alt="An hour late" src="assets/readme/debug.png"></a>
-  <a href="lessons/decode-a-launch.md"><img width="32%" alt="Who gets the audio?" src="assets/readme/privacy.png"></a>
-  <a href="lessons/last-seat.md"><img width="32%" alt="One seat, two tickets" src="assets/readme/seats.png"></a>
+  <a href="lessons/hour-late.md"><img width="32%" alt="An hour late" src="assets/readme/clock.png"></a>
+  <a href="lessons/decode-a-launch.md"><img width="32%" alt="Who gets the audio?" src="assets/readme/mic.png"></a>
+  <a href="lessons/last-seat.md"><img width="32%" alt="One seat, two tickets" src="assets/readme/chair.png"></a>
 </p>
 
 ## Course map

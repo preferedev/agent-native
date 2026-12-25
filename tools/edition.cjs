@@ -103,18 +103,18 @@ async function frontPage(save){
   for(const dark of [false,true]){
     const bg = dark ? Moss : Cream
     const fg = dark ? Cream : Ink
-    await save(dark?'readme/cover-dark':'cover',1040,414,`<main style="background:${bg};color:${fg}">
+    await save(dark?'readme/terminal-dark':'readme/terminal-light',1040,414,`<main style="background:${bg};color:${fg}">
       <div style="position:absolute;left:55px;top:143px;font:460 97px/1 Newsreader;word-spacing:.018em;letter-spacing:-.061em">Agent Native</div>
       <div style="position:absolute;top:253px;left:59px;font:500 34px/1 InterTight;letter-spacing:-.037em">Build software with AI agents.</div>
       <img src="${drawing('terminal')}" style="position:absolute;width:444px;right:29px;top:21px">
     </main>`)
   }
-  for(const [name,art,bg,fg,title] of [
-    ['debug','clock',Cream,Ink,'An hour late'],
-    ['privacy','mic',Moss,Cream,'Who gets the audio?'],
-    ['seats','chair',Fog,Ink,'One seat, two tickets']
+  for(const [art,bg,fg,title] of [
+    ['clock',Cream,Ink,'An hour late'],
+    ['mic',Moss,Cream,'Who gets the audio?'],
+    ['chair',Fog,Ink,'One seat, two tickets']
   ]){
-    await save('readme/'+name,400,324,`<main style="background:${bg};color:${fg};text-align:center">
+    await save('readme/'+art,400,324,`<main style="background:${bg};color:${fg};text-align:center">
       <img src="${drawing(art)}" style="height:221px;margin:18px auto 7px;display:block">
       <div style="font:580 34px/1.1 InterTight;letter-spacing:-.035em">${title}</div>
     </main>`)
