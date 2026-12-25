@@ -75,11 +75,7 @@ async function render(){
       })
       await page.screenshot({path:path.join(root,'assets',name+'.png')})
     }
-    await save('cover',1040,406,`<main style="padding:43px 50px">
-      <img src="${asset('artwork/field-guide.webp')}" style="width:431px;position:absolute;right:18px;top:-16px">
-      <img src="${asset('logos/horizontal-ink.svg')}" width="224">
-      <div class="serif" style="position:absolute;left:48px;top:146px;font-size:77px;line-height:.96">Building software<br>with AI agents.</div>
-      <div class="label" style="position:absolute;bottom:39px;left:51px;width:482px;border-top:1.5px solid;padding-top:14px;display:flex;justify-content:space-between"><span>Field guide</span><span>Edition 01</span></div></main>`)
+    await frontPage(save)
     const map=fs.readFileSync(path.join(root,'CURRICULUM.md'),'utf8')
     let part=0, position=0, variant=0
     for(const line of map.split('\n')){
@@ -152,4 +148,28 @@ async function figures(save){
   await save('figures/delivery',850,428,`<main class="figure">${head('06','A lost reply')}
     <div class="row" style="align-items:flex-start">${stages([['10:00:00','Request','The studio asks the provider to send a reminder.'],['10:00:02','Accepted','The provider accepts the job. Its reply never arrives.'],['10:00:10','Timeout','The studio stops waiting. It cannot tell what happened.']])}</div>
     <div style="position:absolute;bottom:31px;background:${Moss};color:${Paper};padding:16px 20px;width:770px">A new send could produce a second email.</div></main>`)
+}
+
+async function frontPage(save){
+  for(const dark of [false,true]){
+    const bg=dark?Moss:Cream, fg=dark?Cream:Ink
+    await save(dark?'readme/cover-dark':'cover',1040,426,`<main style="padding:44px 50px;background:${bg};color:${fg}">
+      <img src="${asset('artwork/field-guide.webp')}" style="width:462px;position:absolute;right:9px;top:-19px">
+      <img src="${asset('logos/horizontal-'+(dark?'cream':'ink')+'.svg')}" width="256">
+      <div class="serif" style="position:absolute;left:48px;top:147px;font-size:83px;line-height:.96">Build software<br>with AI agents.</div>
+      <div class="label" style="position:absolute;bottom:39px;left:51px;width:485px;border-top:1.5px solid;padding-top:15px;display:flex;justify-content:space-between;font-size:18px"><span>Field guide &nbsp; / &nbsp; 01</span><span>Self-paced</span></div></main>`)
+  }
+  for(const [name,plate,bg,fg,topic,line] of [
+    ['debug','rise',Cream,Ink,'Debugging','The tests<br>passed.'],
+    ['privacy','turn',Ink,Cream,'Privacy','Who gets<br>the audio?'],
+    ['seats','step',Moss,Cream,'Concurrency','One seat,<br>two tickets.']
+  ]){
+    await save('readme/'+name,400,435,`<main style="background:${bg};color:${fg};padding:26px 28px">
+      <div class="row label rule" style="font-size:21px;margin-bottom:21px">${topic}<span style="font:500 28px/.85 InterTight">↗</span></div>
+      <div style="font:620 60px/.96 InterTight;letter-spacing:-.055em">${line}</div>
+      <img style="width:169px;position:absolute;bottom:22px;left:115px" src="${asset('artwork/'+plate+'.svg')}">
+    </main>`)
+  }
+  await save('readme/colophon',1040,155,`<main style="background:center/100% 100% no-repeat url('${asset('artwork/strata.webp')}');display:grid;place-items:center">
+    <img src="${asset('logos/mark-ink.svg')}" width="57"></main>`)
 }

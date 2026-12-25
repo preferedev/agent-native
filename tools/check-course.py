@@ -29,6 +29,8 @@ check(bool(route) and len(route) == len(lessons) and set(route) == lessons,
       "The map must include each lesson exactly once.")
 check(route == notes, "Notebook and map have different lesson orders.")
 
+home = docs[root / "README.md"]
+check(f">{len(route)} lessons</a>" in home, "Update the lesson count on the cover.")
 for i, slug in enumerate(route):
     text = docs.get(root / "lessons" / (slug + ".md"), "")
     check(text.startswith(f"![](../assets/lessons/{slug}.png)\n"), f"{slug}: check the lesson header")
@@ -40,10 +42,12 @@ for i, slug in enumerate(route):
 links = 0
 for path, text in docs.items():
     name = path.relative_to(root)
-    check(len(re.findall(r"^# ", text, re.M)) == 1, f"{name}: expected one title")
+    check(len(re.findall(r"^(?:# |<h1\b)", text, re.M)) == 1, f"{name}: expected one title")
     check(text.count("<details>") == text.count("</details>") == text.count("<summary>"),
           f"{name}: check the answer sections")
-    for link in re.findall(r"\]\(([^)]+)\)", text):
+    targets = re.findall(r"\]\(([^)]+)\)", text)
+    targets.extend(re.findall(r'<(?:a|img|source)\b[^>]*?\b(?:href|src|srcset)="([^"]+)"', text))
+    for link in targets:
         if link.startswith(("https://", "http://", "#")):
             continue
         target = (path.parent / link.split("#")[0]).resolve()
